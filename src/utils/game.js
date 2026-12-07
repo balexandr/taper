@@ -53,7 +53,15 @@ export function canReachGoal(puzzle, word) {
 }
 
 // A letter to pluck from `word` that keeps the goal reachable, or null.
+// On the stored solution (common words only), hints follow it; elsewhere
+// any letter that still reaches the goal.
 export function hintIndex(puzzle, word) {
+  const k = puzzle.solution ? puzzle.solution.indexOf(word) : -1;
+  if (k >= 0 && k < puzzle.solution.length - 1) {
+    const next = puzzle.solution[k + 1];
+    const i = [...word].findIndex((_, j) => pluck(word, j) === next);
+    if (i >= 0) return i;
+  }
   const n = nextWords(puzzle, word).find((x) => canReachGoal(puzzle, x.word));
   return n ? n.i : null;
 }

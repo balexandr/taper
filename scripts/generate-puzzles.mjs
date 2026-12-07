@@ -11,11 +11,12 @@
 // Append-only: dates already in src/data/puzzles.json are never rewritten
 // (a played date must not change, see Sequence CONTENT.md).
 import { readFileSync, writeFileSync, existsSync } from 'fs';
-import { WORDS, COMMON, isBlocked } from './words.mjs';
+import { WORDS, COMMON, FAIR, isBlocked } from './words.mjs';
 
 const OUT = new URL('../src/data/puzzles.json', import.meta.url);
 const REVIEW = new URL('./review-words.txt', import.meta.url);
 export const EPOCH = '2026-12-08';
+const REPEAT_AFTER = 350; // days before a start word may come back (about a year)
 
 const args = Object.fromEntries(process.argv.slice(2).map((a) => { const [k, v] = a.replace(/^--/, '').split('='); return [k, v ?? true]; }));
 
@@ -41,6 +42,16 @@ export function kids(x) {
   return out;
 }
 
+// Shortest length reachable using only fair (common) words.
+const fairMemo = new Map();
+function fairBest(x) {
+  if (fairMemo.has(x)) return fairMemo.get(x);
+  const k = kids(x).filter((y) => FAIR.has(y));
+  const r = k.length ? Math.min(...k.map(fairBest)) : x.length;
+  fairMemo.set(x, r);
+  return r;
+}
+
 const memo = new Map();
 export function best(x) {
   if (memo.has(x)) return memo.get(x);
@@ -61,8 +72,9 @@ function analyze(start) {
   while (st.length) { const x = st.pop(); for (const y of kids(x)) if (!reach.has(y)) { reach.add(y); st.push(y); } }
   const rnd = rng(start); let wins = 0; const T = 600;
   for (let t = 0; t < T; t++) { let x = start; for (;;) { const k = kids(x); if (!k.length) break; x = k[Math.floor(rnd() * k.length)]; } if (x.length === goal) wins++; }
+  // The stored solution (also what hints follow) uses common words only.
   const solution = [start];
-  while (solution.at(-1).length > goal) solution.push(kids(solution.at(-1)).find((y) => best(y) === goal));
+  while (solution.at(-1).length > goal) solution.push(kids(solution.at(-1)).find((y) => FAIR.has(y) && fairBest(y) === goal));
   const deadEnds = [...reach].filter((x) => x.length > goal && !kids(x).length).length;
   return { start, goal, rate: wins / T, words: [...reach].sort(), solution, deadEnds };
 }
@@ -70,11 +82,13 @@ function analyze(start) {
 function candidates() {
   const out = [];
   for (const s of COMMON) {
-    if ((s.length < 6 || s.length > 9) || isBlocked(s) || !WORDS.has(s)) continue;
+    if ((s.length < 6 || s.length > 10) || isBlocked(s) || !WORDS.has(s)) continue;
     const goal = best(s);
-    if (s.length - goal < 4) continue; // at least 4 plucks
+    if (s.length - goal < 3) continue; // at least 3 plucks
+    // The start word is common, and the goal is reachable with common words.
+    if (!FAIR.has(s) || fairBest(s) !== goal) continue;
     const a = analyze(s);
-    if (a.words.length < 7 || a.deadEnds < 1 || a.rate > 0.75) continue; // >75% random success is no puzzle
+    if (a.words.length < 7 || a.deadEnds < 1 || a.rate > 0.85) continue; // >85% random success is no puzzle
     out.push(a);
   }
   return out;
@@ -117,7 +131,7 @@ if (args.stats) {
 
 const existing = existsSync(OUT) ? JSON.parse(readFileSync(OUT, 'utf8')) : {};
 const to = args.to || '2028-03-31';
-const used = Object.values(existing).map((p) => ({ start: p.start, words: p.words }));
+const used = Object.entries(existing).map(([date, p]) => ({ date, start: p.start, words: p.words, band: p.band, goal: p.goal, solution: p.solution }));
 const rnd = rng('taper');
 const shuffled = [...pool].sort((a, b) => a.start.localeCompare(b.start)).sort(() => rnd() - 0.5);
 
@@ -126,10 +140,22 @@ for (let d = EPOCH; d <= to; d = addDays(d, 1)) {
   if (existing[d]) continue;
   const want = DAY_BAND[weekday(d)];
   // If today's band is used up, borrow from the nearest band.
-  const pick = FALLBACK[want].map((band) => shuffled.find((a) => a.band === band
-    && !used.some((u) => u.start === a.start || overlap(a, u) > 0.5))).find(Boolean);
+  let pick = FALLBACK[want].map((band) => shuffled.find((a) => a.band === band
+    && !used.some((u) => u.start === a.start || overlap(a, u) > 0.7))).find(Boolean);
+  // Fresh puzzles used up: replay one first played at least REPEAT_AFTER
+  // days ago (oldest first), unless it's nearly the same as anything in the
+  // last 30 days. User call 2026-12-07: repeats after a year are fine.
+  if (!pick) {
+    const recent = used.filter((u) => u.date > addDays(d, -30));
+    const lastPlayed = new Map(used.map((u) => [u.start, u.date]));
+    const old = [...lastPlayed].filter(([, date]) => date <= addDays(d, -REPEAT_AFTER)).sort((a, b) => a[1].localeCompare(b[1]));
+    for (const band of FALLBACK[want]) {
+      const hit = old.map(([start]) => used.find((u) => u.start === start)).find((u) => u.band === band && !recent.some((r) => overlap(u, r) > 0.8));
+      if (hit) { pick = hit; break; }
+    }
+  }
   if (!pick) { missing.push(d); break; } // keep dates contiguous: stop here
-  used.push(pick);
+  used.push({ ...pick, date: d });
   existing[d] = { start: pick.start, goal: pick.goal, band: pick.band, words: pick.words, solution: pick.solution };
   added++;
 }

@@ -5,7 +5,7 @@
 import { describe, it, expect } from 'vitest';
 import puzzles from '../src/data/puzzles.json';
 import { EPOCH, addDays } from '../src/utils/game';
-import { WORDS, isBlocked } from '../scripts/words.mjs';
+import { WORDS, FAIR, isBlocked } from '../scripts/words.mjs';
 
 const entries = Object.entries(puzzles);
 
@@ -33,21 +33,27 @@ describe('puzzle calendar', () => {
     entries.forEach(([d], k) => expect(d).toBe(addDays(EPOCH, k)));
   });
 
-  it('runs at least six months', () => {
-    expect(entries.length).toBeGreaterThanOrEqual(180);
+  it('runs through 2028-03-31, the same end date as every NoodleGame', () => {
+    expect(entries.at(-1)[0]).toBe('2028-03-31');
   });
 
-  it('never repeats a start word', () => {
-    const starts = entries.map(([, p]) => p.start);
-    expect(new Set(starts).size).toBe(starts.length);
+  it('only repeats a start word after about a year (350+ days)', () => {
+    const last = new Map();
+    for (const [d, p] of entries) {
+      if (last.has(p.start)) {
+        const gap = (new Date(d) - new Date(last.get(p.start))) / 86400000;
+        expect(gap).toBeGreaterThanOrEqual(350);
+      }
+      last.set(p.start, d);
+    }
   });
 });
 
 describe.each(entries)('%s', (date, p) => {
   it('is a well-formed puzzle', () => {
-    expect(p.start).toMatch(/^[a-z]{6,9}$/);
+    expect(p.start).toMatch(/^[a-z]{6,10}$/);
     expect(['easy', 'medium', 'hard', 'brutal']).toContain(p.band);
-    expect(p.start.length - p.goal).toBeGreaterThanOrEqual(4);
+    expect(p.start.length - p.goal).toBeGreaterThanOrEqual(3);
   });
 
   it('has the true shortest goal and exactly the reachable words', () => {
@@ -66,6 +72,11 @@ describe.each(entries)('%s', (date, p) => {
       expect(ok).toBe(true);
       expect(p.words).toContain(s[k]);
     }
+  });
+
+  it('can be finished with common words only (the stored solution)', () => {
+    expect(FAIR.has(p.start)).toBe(true);
+    for (const w of p.solution) expect(FAIR.has(w)).toBe(true);
   });
 
   it('uses only clean dictionary words', () => {

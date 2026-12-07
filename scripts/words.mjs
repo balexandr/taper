@@ -19,7 +19,7 @@ export const SHORT = new Set('a i am an as at be by do go he hi if in is it me m
 
 // Words ruled out anywhere in a puzzle. Matched as whole words or word
 // starts, so CLASS, SHELL, NIGHT, SKILL and GRAPE stay in.
-const BLOCK_START = /^(sex|ass$|asses$|hell$|hells$|damn|rape$|raped$|rapes$|rapist|nazi|slut|whore|bitch|crap|piss|dick$|dicks$|cock$|cocks$|tit$|tits$|titty|fag|scrot|genital|anal$|anus|porn|kill|dead|die$|died$|dies$|murder|suicid|gun$|guns$|gunned|drug|bomb|corpse|nude|naked|breast|penis|vagin|sperm|semen|cum$|poop|turd|fart|puke|vomit|booze|drunk|beer|wine$|wines$|cigar|weed$|hooker|pimp|fetish|kink|lust$|lusts$|lusty|horny|bra$|bras$|bust$|busts$)/;
+const BLOCK_START = /^(sex|ass$|asses$|hell$|hells$|damn|rape$|raped$|rapes$|rapist|nazi|slut|whore|bitch|crap|piss|dick$|dicks$|cock$|cocks$|tit$|tits$|titty|fag|scrot|genital|anal$|anus|porn|kill|dead|die$|died$|dies$|murder|suicid|gun$|guns$|gunned|drug|bomb|corpse|nude|naked|breast|penis|vagin|sperm|semen|cum$|poop|turd|fart|puke|vomit|booze|drunk|beer|wine$|wines$|cigar|weed$|hooker|pimp|fetish|kink|lust$|lusts$|lusty|horny|bra$|bras$|bust$|busts$|wank|spic$|spics$|coon$|coons$|arse$|arses$|arsed$|barf|frack)/;
 const BLOCK_ANY = /(fuck|shit|cunt|nigger|whore|slut|porn|bitch|penis|vagina|dildo|faggot)/;
 const blocked = (x) => BLOCK_START.test(x) || BLOCK_ANY.test(x);
 
@@ -29,10 +29,16 @@ const cut = new Set(
     .split(/\s+/).map((x) => x.trim().toLowerCase()).filter(Boolean),
 );
 
-const raw = tier([10, 20, 35]);
+const raw = tier([10, 20, 35, 40, 50, 55]);
 export const WORDS = new Set([...raw].filter((x) => x.length >= 3 && !blocked(x) && !cut.has(x)));
 for (const s of SHORT) WORDS.add(s);
 
-// Start words come from the most common tiers only.
-export const COMMON = tier([10, 20, 35]);
+// Start words: any accepted word (the fair-path rule keeps them friendly).
+export const COMMON = tier([10, 20, 35, 40, 50, 55]);
+
+// Fair words: every puzzle must reach its goal using only these (tiers
+// <= 50), so nobody needs an obscure word to finish. Rarer words above are
+// still accepted when a player lands on one.
+export const FAIR = new Set([...tier([10, 20, 35, 40, 50])].filter((x) => WORDS.has(x)));
+for (const s of SHORT) FAIR.add(s);
 export const isBlocked = (x) => blocked(x) || cut.has(x);

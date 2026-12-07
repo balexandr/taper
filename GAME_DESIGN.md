@@ -44,25 +44,35 @@ before the rename.
 ## Puzzles (scripts/generate-puzzles.mjs)
 
 - Dictionary (scripts/words.mjs): SCOWL via npm `wordlist-english`
-  (tiers 10-35, English + American), hand list of 1-2 letter words, a
-  whole-word blocklist (crude, grim, alcohol) and a hand-read cut list
-  (scripts/words-cut.txt: abbreviations, archaic, jargon).
-- Start words: tiers 10-35, 6-9 letters, at least 4 plucks to the goal,
-  7+ reachable words, at least one dead end, and a random never-undo player
-  succeeds at most 75% of the time.
+  (tiers 10-55, English + American), hand list of 1-2 letter words, a
+  whole-word blocklist (crude, slurs, grim, alcohol) and a hand-read cut
+  list (scripts/words-cut.txt). Every tier 40+ word a puzzle uses is read
+  by hand: kept in scripts/words-approved.txt or cut. `node
+  scripts/review-new.mjs` lists any not yet read; it must print 0.
+- Fair words = tiers 10-50. Every start word is fair, and every puzzle's
+  goal is reachable through fair words only; the stored solution (which
+  hints follow) uses fair words only. Rarer words are still accepted when a
+  player lands on one.
+- Start words: 6-10 letters, at least 3 plucks to the goal, 7+ reachable
+  words, at least one dead end, and a random never-undo player succeeds at
+  most 85% of the time.
 - Difficulty by weekday from that random-success rate, rank-based so every
   band has supply: Mon/Tue easy, Wed/Thu medium, Fri/Sat hard, Sun "tough".
   If a band runs out it borrows the nearest band.
-- Near-twins (PLEASED/PLEASES) are skipped: two puzzles may share at most
-  half of their 4+ letter words.
+- Near-twins are skipped: two fresh puzzles may share at most 70% of their
+  4+ letter words.
+- Runs to 2028-03-31 like every NoodleGame (user ask 2026-12-07). Unique
+  puzzles run out around 2027-11-30, so after that a start word may come
+  back once it's 350+ days old (user picked "repeat after a year"; 350 not
+  365 so the first weeks of the overlap can be filled). 480 days, ~123 of
+  them repeats.
 - Append-only, contiguous: never rewrites a date; stops at the first date
-  it can't fill.
-- Supply: 185 puzzles, 2026-12-08 to 2027-06-10. The common-word pool is
-  the limit. To extend: hand-approve words from tier 40/50 into the
-  dictionary, then re-run with --to.
+  it can't fill. (The whole calendar was regenerated once on 2026-12-07,
+  before puzzle #1 was ever played, when the dictionary widened.)
 - tests/puzzles.test.js re-explores every puzzle with separate code: goal
   is the true minimum, the stored word list is exactly what's reachable,
-  the solution is legal, every word is in the dictionary.
+  the solution is legal and fair, every word is in the dictionary, repeats
+  are 350+ days apart, and the calendar ends 2028-03-31.
 
 ## As built
 

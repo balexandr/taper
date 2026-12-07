@@ -1,424 +1,37 @@
 {
  "2026-12-08": {
-  "start": "snowing",
-  "goal": 1,
+  "start": "scored",
+  "goal": 2,
   "band": "easy",
   "words": [
-   "i",
-   "in",
-   "owing",
-   "sin",
-   "sing",
-   "snowing",
-   "sowing",
-   "swing",
-   "wig",
-   "win",
-   "wing"
+   "cod",
+   "coed",
+   "cord",
+   "core",
+   "cored",
+   "or",
+   "ore",
+   "score",
+   "scored",
+   "sore"
   ],
   "solution": [
-   "snowing",
-   "sowing",
-   "owing",
-   "wing",
-   "win",
-   "in",
-   "i"
+   "scored",
+   "cored",
+   "core",
+   "ore",
+   "or"
   ]
  },
  "2026-12-09": {
-  "start": "writhe",
-  "goal": 1,
-  "band": "medium",
-  "words": [
-   "i",
-   "it",
-   "rite",
-   "wit",
-   "writ",
-   "write",
-   "writhe"
-  ],
-  "solution": [
-   "writhe",
-   "write",
-   "writ",
-   "wit",
-   "it",
-   "i"
-  ]
- },
- "2026-12-10": {
-  "start": "started",
-  "goal": 3,
-  "band": "medium",
-  "words": [
-   "star",
-   "stare",
-   "stared",
-   "started",
-   "state",
-   "stated",
-   "tar"
-  ],
-  "solution": [
-   "started",
-   "stared",
-   "stare",
-   "star",
-   "tar"
-  ]
- },
- "2026-12-11": {
-  "start": "twinged",
-  "goal": 1,
-  "band": "hard",
-  "words": [
-   "i",
-   "in",
-   "tin",
-   "tinge",
-   "tinged",
-   "twin",
-   "twine",
-   "twined",
-   "twinge",
-   "twinged",
-   "win",
-   "winged"
-  ],
-  "solution": [
-   "twinged",
-   "twined",
-   "twine",
-   "twin",
-   "win",
-   "in",
-   "i"
-  ]
- },
- "2026-12-12": {
-  "start": "waddled",
-  "goal": 3,
-  "band": "hard",
-  "words": [
-   "added",
-   "wad",
-   "wadded",
-   "waddle",
-   "waddled",
-   "wade",
-   "waded"
-  ],
-  "solution": [
-   "waddled",
-   "wadded",
-   "waded",
-   "wade",
-   "wad"
-  ]
- },
- "2026-12-13": {
-  "start": "threes",
-  "goal": 2,
-  "band": "brutal",
-  "words": [
-   "he",
-   "tee",
-   "tees",
-   "the",
-   "thee",
-   "three",
-   "threes",
-   "tree",
-   "trees"
-  ],
-  "solution": [
-   "threes",
-   "three",
-   "thee",
-   "the",
-   "he"
-  ]
- },
- "2026-12-14": {
-  "start": "planes",
-  "goal": 1,
-  "band": "easy",
-  "words": [
-   "a",
-   "an",
-   "as",
-   "lane",
-   "lanes",
-   "pan",
-   "pane",
-   "panes",
-   "pans",
-   "pas",
-   "plan",
-   "plane",
-   "planes",
-   "plans"
-  ],
-  "solution": [
-   "planes",
-   "panes",
-   "pans",
-   "pas",
-   "as",
-   "a"
-  ]
- },
- "2026-12-15": {
-  "start": "prawns",
-  "goal": 1,
-  "band": "easy",
-  "words": [
-   "a",
-   "an",
-   "as",
-   "pan",
-   "pans",
-   "pas",
-   "paw",
-   "pawn",
-   "pawns",
-   "paws",
-   "prawn",
-   "prawns"
-  ],
-  "solution": [
-   "prawns",
-   "pawns",
-   "pans",
-   "pas",
-   "as",
-   "a"
-  ]
- },
- "2026-12-16": {
-  "start": "starting",
-  "goal": 1,
-  "band": "medium",
-  "words": [
-   "i",
-   "in",
-   "sin",
-   "sing",
-   "staring",
-   "starting",
-   "stating",
-   "sting",
-   "string"
-  ],
-  "solution": [
-   "starting",
-   "staring",
-   "string",
-   "sting",
-   "sing",
-   "sin",
-   "in",
-   "i"
-  ]
- },
- "2026-12-17": {
-  "start": "stands",
-  "goal": 1,
-  "band": "medium",
-  "words": [
-   "a",
-   "an",
-   "and",
-   "sad",
-   "sand",
-   "sands",
-   "stand",
-   "stands"
-  ],
-  "solution": [
-   "stands",
-   "sands",
-   "sand",
-   "and",
-   "an",
-   "a"
-  ]
- },
- "2026-12-18": {
-  "start": "prickled",
-  "goal": 3,
-  "band": "hard",
-  "words": [
-   "ice",
-   "picked",
-   "pickle",
-   "pickled",
-   "pie",
-   "pike",
-   "piked",
-   "price",
-   "priced",
-   "pricked",
-   "prickle",
-   "prickled",
-   "pried",
-   "rice"
-  ],
-  "solution": [
-   "prickled",
-   "pickled",
-   "picked",
-   "piked",
-   "pike",
-   "pie"
-  ]
- },
- "2026-12-19": {
-  "start": "plumps",
-  "goal": 2,
-  "band": "hard",
-  "words": [
-   "lump",
-   "lumps",
-   "plum",
-   "plump",
-   "plumps",
-   "plums",
-   "plus",
-   "pump",
-   "pumps",
-   "pup",
-   "pups",
-   "up",
-   "ups",
-   "us"
-  ],
-  "solution": [
-   "plumps",
-   "pumps",
-   "pups",
-   "ups",
-   "us"
-  ]
- },
- "2026-12-20": {
-  "start": "sparser",
-  "goal": 1,
-  "band": "brutal",
-  "words": [
-   "a",
-   "are",
-   "as",
-   "par",
-   "pare",
-   "parse",
-   "parser",
-   "pas",
-   "spa",
-   "spar",
-   "spare",
-   "sparer",
-   "spars",
-   "sparse",
-   "sparser",
-   "spas"
-  ],
-  "solution": [
-   "sparser",
-   "sparse",
-   "spars",
-   "spas",
-   "pas",
-   "as",
-   "a"
-  ]
- },
- "2026-12-21": {
-  "start": "stripped",
-  "goal": 3,
-  "band": "easy",
-  "words": [
-   "rip",
-   "ripe",
-   "ripped",
-   "strip",
-   "stripe",
-   "striped",
-   "stripped",
-   "tip",
-   "tipped",
-   "trip",
-   "tripe",
-   "tripped"
-  ],
-  "solution": [
-   "stripped",
-   "striped",
-   "stripe",
-   "tripe",
-   "ripe",
-   "rip"
-  ]
- },
- "2026-12-22": {
-  "start": "phoniest",
-  "goal": 2,
-  "band": "easy",
-  "words": [
-   "he",
-   "hoe",
-   "hoes",
-   "hone",
-   "hones",
-   "on",
-   "one",
-   "ones",
-   "phone",
-   "phones",
-   "phonies",
-   "phoniest",
-   "ponies"
-  ],
-  "solution": [
-   "phoniest",
-   "phonies",
-   "phones",
-   "hones",
-   "ones",
-   "one",
-   "on"
-  ]
- },
- "2026-12-23": {
-  "start": "thorny",
-  "goal": 2,
-  "band": "medium",
-  "words": [
-   "horn",
-   "on",
-   "thorn",
-   "thorny",
-   "to",
-   "ton",
-   "torn"
-  ],
-  "solution": [
-   "thorny",
-   "thorn",
-   "torn",
-   "ton",
-   "on"
-  ]
- },
- "2026-12-24": {
   "start": "spited",
   "goal": 1,
   "band": "medium",
   "words": [
    "i",
    "it",
+   "pie",
+   "pied",
    "pit",
    "sit",
    "site",
@@ -437,56 +50,420 @@
    "i"
   ]
  },
- "2026-12-25": {
-  "start": "shopped",
-  "goal": 2,
-  "band": "hard",
+ "2026-12-10": {
+  "start": "minced",
+  "goal": 3,
+  "band": "medium",
   "words": [
-   "he",
-   "hoe",
-   "hoed",
-   "hop",
-   "hope",
-   "hoped",
-   "hopped",
-   "shopped",
-   "sopped"
+   "ice",
+   "mice",
+   "mid",
+   "mince",
+   "minced",
+   "mind",
+   "mine",
+   "mined"
   ],
   "solution": [
-   "shopped",
-   "hopped",
-   "hoped",
-   "hoed",
-   "hoe",
-   "he"
+   "minced",
+   "mined",
+   "mind",
+   "mid"
   ]
  },
- "2026-12-26": {
-  "start": "oranges",
+ "2026-12-11": {
+  "start": "pleats",
   "goal": 1,
   "band": "hard",
   "words": [
    "a",
-   "age",
-   "ages",
-   "an",
-   "orange",
-   "oranges",
-   "rag",
-   "rage",
-   "rages",
-   "rags",
-   "ran",
-   "rang",
-   "range",
-   "ranges"
+   "as",
+   "at",
+   "eat",
+   "pas",
+   "pat",
+   "pea",
+   "peas",
+   "peat",
+   "pet",
+   "plea",
+   "pleas",
+   "pleat",
+   "pleats"
   ],
   "solution": [
-   "oranges",
-   "ranges",
-   "range",
-   "rang",
-   "ran",
+   "pleats",
+   "pleas",
+   "peas",
+   "pas",
+   "as",
+   "a"
+  ]
+ },
+ "2026-12-12": {
+  "start": "rouses",
+  "goal": 2,
+  "band": "hard",
+  "words": [
+   "roe",
+   "roes",
+   "rose",
+   "roses",
+   "rouse",
+   "rouses",
+   "rue",
+   "rues",
+   "ruse",
+   "ruses",
+   "us",
+   "use",
+   "uses"
+  ],
+  "solution": [
+   "rouses",
+   "ruses",
+   "uses",
+   "use",
+   "us"
+  ]
+ },
+ "2026-12-13": {
+  "start": "painted",
+  "goal": 1,
+  "band": "brutal",
+  "words": [
+   "i",
+   "in",
+   "pained",
+   "painted",
+   "panted",
+   "pie",
+   "pied",
+   "pin",
+   "pine",
+   "pined"
+  ],
+  "solution": [
+   "painted",
+   "pained",
+   "pined",
+   "pine",
+   "pin",
+   "in",
+   "i"
+  ]
+ },
+ "2026-12-14": {
+  "start": "marchers",
+  "goal": 3,
+  "band": "easy",
+  "words": [
+   "ace",
+   "aces",
+   "ache",
+   "aches",
+   "archer",
+   "archers",
+   "arches",
+   "marcher",
+   "marchers",
+   "marches"
+  ],
+  "solution": [
+   "marchers",
+   "archers",
+   "arches",
+   "aches",
+   "aces",
+   "ace"
+  ]
+ },
+ "2026-12-15": {
+  "start": "musses",
+  "goal": 2,
+  "band": "easy",
+  "words": [
+   "muse",
+   "muses",
+   "muss",
+   "musses",
+   "us",
+   "use",
+   "uses"
+  ],
+  "solution": [
+   "musses",
+   "muses",
+   "uses",
+   "use",
+   "us"
+  ]
+ },
+ "2026-12-16": {
+  "start": "platter",
+  "goal": 1,
+  "band": "medium",
+  "words": [
+   "a",
+   "at",
+   "ate",
+   "late",
+   "later",
+   "latte",
+   "latter",
+   "patter",
+   "platter"
+  ],
+  "solution": [
+   "platter",
+   "latter",
+   "later",
+   "late",
+   "ate",
+   "at",
+   "a"
+  ]
+ },
+ "2026-12-17": {
+  "start": "overplays",
+  "goal": 6,
+  "band": "medium",
+  "words": [
+   "overlay",
+   "overlays",
+   "overly",
+   "overpay",
+   "overpays",
+   "overplay",
+   "overplays"
+  ],
+  "solution": [
+   "overplays",
+   "overlays",
+   "overlay",
+   "overly"
+  ]
+ },
+ "2026-12-18": {
+  "start": "preachers",
+  "goal": 3,
+  "band": "hard",
+  "words": [
+   "ace",
+   "aces",
+   "pace",
+   "paces",
+   "peace",
+   "peaces",
+   "peaches",
+   "preacher",
+   "preachers",
+   "preaches",
+   "reaches"
+  ],
+  "solution": [
+   "preachers",
+   "preaches",
+   "peaches",
+   "peaces",
+   "paces",
+   "aces",
+   "ace"
+  ]
+ },
+ "2026-12-19": {
+  "start": "roadsters",
+  "goal": 5,
+  "band": "hard",
+  "words": [
+   "aster",
+   "raster",
+   "roadster",
+   "roadsters",
+   "roaster",
+   "roasters",
+   "roster",
+   "rosters"
+  ],
+  "solution": [
+   "roadsters",
+   "roasters",
+   "roaster",
+   "raster",
+   "aster"
+  ]
+ },
+ "2026-12-20": {
+  "start": "pleased",
+  "goal": 1,
+  "band": "brutal",
+  "words": [
+   "a",
+   "as",
+   "ease",
+   "eased",
+   "lease",
+   "leased",
+   "pas",
+   "pea",
+   "peas",
+   "plea",
+   "pleas",
+   "please",
+   "pleased"
+  ],
+  "solution": [
+   "pleased",
+   "please",
+   "pleas",
+   "peas",
+   "pas",
+   "as",
+   "a"
+  ]
+ },
+ "2026-12-21": {
+  "start": "realms",
+  "goal": 1,
+  "band": "easy",
+  "words": [
+   "a",
+   "am",
+   "ram",
+   "rams",
+   "real",
+   "realm",
+   "realms",
+   "ream",
+   "reams"
+  ],
+  "solution": [
+   "realms",
+   "reams",
+   "rams",
+   "ram",
+   "am",
+   "a"
+  ]
+ },
+ "2026-12-22": {
+  "start": "tweeds",
+  "goal": 2,
+  "band": "easy",
+  "words": [
+   "tee",
+   "teed",
+   "twee",
+   "tweed",
+   "tweeds",
+   "we",
+   "wed",
+   "weds",
+   "wee",
+   "weeds"
+  ],
+  "solution": [
+   "tweeds",
+   "weeds",
+   "weds",
+   "wed",
+   "we"
+  ]
+ },
+ "2026-12-23": {
+  "start": "starved",
+  "goal": 3,
+  "band": "medium",
+  "words": [
+   "save",
+   "saved",
+   "star",
+   "stare",
+   "stared",
+   "starve",
+   "starved",
+   "stave",
+   "staved",
+   "tar"
+  ],
+  "solution": [
+   "starved",
+   "stared",
+   "stare",
+   "star",
+   "tar"
+  ]
+ },
+ "2026-12-24": {
+  "start": "refuses",
+  "goal": 2,
+  "band": "medium",
+  "words": [
+   "refuse",
+   "refuses",
+   "reuse",
+   "reuses",
+   "rue",
+   "rues",
+   "ruse",
+   "ruses",
+   "us",
+   "use",
+   "uses"
+  ],
+  "solution": [
+   "refuses",
+   "reuses",
+   "ruses",
+   "uses",
+   "use",
+   "us"
+  ]
+ },
+ "2026-12-25": {
+  "start": "raping",
+  "goal": 1,
+  "band": "hard",
+  "words": [
+   "aping",
+   "i",
+   "in",
+   "pig",
+   "pin",
+   "ping",
+   "raping"
+  ],
+  "solution": [
+   "raping",
+   "aping",
+   "ping",
+   "pin",
+   "in",
+   "i"
+  ]
+ },
+ "2026-12-26": {
+  "start": "meanly",
+  "goal": 1,
+  "band": "hard",
+  "words": [
+   "a",
+   "an",
+   "any",
+   "man",
+   "manly",
+   "many",
+   "may",
+   "meal",
+   "mealy",
+   "meanly",
+   "my"
+  ],
+  "solution": [
+   "meanly",
+   "manly",
+   "many",
+   "any",
    "an",
    "a"
   ]
@@ -522,1757 +499,29 @@
   ]
  },
  "2026-12-28": {
-  "start": "flours",
-  "goal": 2,
+  "start": "sports",
+  "goal": 3,
   "band": "easy",
   "words": [
-   "flour",
-   "flours",
-   "for",
-   "four",
-   "fours",
-   "fur",
-   "furs",
-   "or",
-   "our",
-   "ours"
+   "port",
+   "ports",
+   "pot",
+   "pots",
+   "sort",
+   "sorts",
+   "sport",
+   "sports",
+   "spot",
+   "spots"
   ],
   "solution": [
-   "flours",
-   "fours",
-   "ours",
-   "our",
-   "or"
+   "sports",
+   "ports",
+   "pots",
+   "pot"
   ]
  },
  "2026-12-29": {
-  "start": "chaired",
-  "goal": 3,
-  "band": "easy",
-  "words": [
-   "aired",
-   "are",
-   "chaired",
-   "had",
-   "haired",
-   "hard",
-   "hare",
-   "hared",
-   "hire",
-   "hired",
-   "ire"
-  ],
-  "solution": [
-   "chaired",
-   "haired",
-   "hired",
-   "hire",
-   "ire"
-  ]
- },
- "2026-12-30": {
-  "start": "twitch",
-  "goal": 1,
-  "band": "medium",
-  "words": [
-   "i",
-   "it",
-   "itch",
-   "twitch",
-   "wit",
-   "witch",
-   "with"
-  ],
-  "solution": [
-   "twitch",
-   "witch",
-   "with",
-   "wit",
-   "it",
-   "i"
-  ]
- },
- "2026-12-31": {
-  "start": "shovels",
-  "goal": 2,
-  "band": "medium",
-  "words": [
-   "he",
-   "hoe",
-   "hoes",
-   "hovel",
-   "hovels",
-   "she",
-   "shoe",
-   "shoes",
-   "shove",
-   "shovel",
-   "shovels",
-   "shoves"
-  ],
-  "solution": [
-   "shovels",
-   "shoves",
-   "shoes",
-   "hoes",
-   "hoe",
-   "he"
-  ]
- },
- "2027-01-01": {
-  "start": "painted",
-  "goal": 1,
-  "band": "hard",
-  "words": [
-   "i",
-   "in",
-   "pained",
-   "painted",
-   "panted",
-   "pie",
-   "pin",
-   "pine",
-   "pined"
-  ],
-  "solution": [
-   "painted",
-   "pained",
-   "pined",
-   "pine",
-   "pin",
-   "in",
-   "i"
-  ]
- },
- "2027-01-02": {
-  "start": "twinges",
-  "goal": 1,
-  "band": "hard",
-  "words": [
-   "i",
-   "in",
-   "tin",
-   "tinge",
-   "tinges",
-   "tins",
-   "twin",
-   "twine",
-   "twines",
-   "twinge",
-   "twinges",
-   "twins",
-   "win",
-   "wins"
-  ],
-  "solution": [
-   "twinges",
-   "twines",
-   "twins",
-   "wins",
-   "win",
-   "in",
-   "i"
-  ]
- },
- "2027-01-03": {
-  "start": "carouse",
-  "goal": 2,
-  "band": "brutal",
-  "words": [
-   "arose",
-   "arouse",
-   "carouse",
-   "roe",
-   "rose",
-   "rouse",
-   "rue",
-   "ruse",
-   "us",
-   "use"
-  ],
-  "solution": [
-   "carouse",
-   "arouse",
-   "rouse",
-   "ruse",
-   "use",
-   "us"
-  ]
- },
- "2027-01-04": {
-  "start": "forage",
-  "goal": 2,
-  "band": "easy",
-  "words": [
-   "foe",
-   "for",
-   "forage",
-   "fore",
-   "forge",
-   "or",
-   "ore"
-  ],
-  "solution": [
-   "forage",
-   "forge",
-   "fore",
-   "ore",
-   "or"
-  ]
- },
- "2027-01-05": {
-  "start": "mushes",
-  "goal": 2,
-  "band": "easy",
-  "words": [
-   "muse",
-   "muses",
-   "mushes",
-   "muss",
-   "us",
-   "use",
-   "uses"
-  ],
-  "solution": [
-   "mushes",
-   "muses",
-   "uses",
-   "use",
-   "us"
-  ]
- },
- "2027-01-06": {
-  "start": "haunts",
-  "goal": 1,
-  "band": "medium",
-  "words": [
-   "a",
-   "an",
-   "ant",
-   "ants",
-   "at",
-   "aunt",
-   "aunts",
-   "haunt",
-   "haunts",
-   "hunt",
-   "hunts",
-   "hut",
-   "huts"
-  ],
-  "solution": [
-   "haunts",
-   "aunts",
-   "ants",
-   "ant",
-   "at",
-   "a"
-  ]
- },
- "2027-01-07": {
-  "start": "stilted",
-  "goal": 3,
-  "band": "medium",
-  "words": [
-   "silted",
-   "stilted",
-   "tie",
-   "tied",
-   "tile",
-   "tiled",
-   "tilted"
-  ],
-  "solution": [
-   "stilted",
-   "tilted",
-   "tiled",
-   "tied",
-   "tie"
-  ]
- },
- "2027-01-08": {
-  "start": "mangled",
-  "goal": 1,
-  "band": "hard",
-  "words": [
-   "a",
-   "an",
-   "angle",
-   "angled",
-   "man",
-   "mane",
-   "mange",
-   "mangle",
-   "mangled"
-  ],
-  "solution": [
-   "mangled",
-   "mangle",
-   "mange",
-   "mane",
-   "man",
-   "an",
-   "a"
-  ]
- },
- "2027-01-09": {
-  "start": "tramps",
-  "goal": 1,
-  "band": "hard",
-  "words": [
-   "a",
-   "am",
-   "amp",
-   "amps",
-   "ram",
-   "ramp",
-   "ramps",
-   "rams",
-   "rap",
-   "raps",
-   "tap",
-   "taps",
-   "tramp",
-   "tramps",
-   "trap",
-   "traps"
-  ],
-  "solution": [
-   "tramps",
-   "ramps",
-   "amps",
-   "amp",
-   "am",
-   "a"
-  ]
- },
- "2027-01-10": {
-  "start": "please",
-  "goal": 1,
-  "band": "brutal",
-  "words": [
-   "a",
-   "as",
-   "ease",
-   "lease",
-   "pas",
-   "pea",
-   "peas",
-   "plea",
-   "pleas",
-   "please"
-  ],
-  "solution": [
-   "please",
-   "pleas",
-   "peas",
-   "pas",
-   "as",
-   "a"
-  ]
- },
- "2027-01-11": {
-  "start": "parity",
-  "goal": 1,
-  "band": "easy",
-  "words": [
-   "a",
-   "art",
-   "at",
-   "par",
-   "parity",
-   "part",
-   "party",
-   "pat"
-  ],
-  "solution": [
-   "parity",
-   "party",
-   "part",
-   "art",
-   "at",
-   "a"
-  ]
- },
- "2027-01-12": {
-  "start": "crowed",
-  "goal": 2,
-  "band": "easy",
-  "words": [
-   "cow",
-   "cowed",
-   "crow",
-   "crowd",
-   "crowed",
-   "owe",
-   "owed",
-   "row",
-   "rowed",
-   "we",
-   "wed"
-  ],
-  "solution": [
-   "crowed",
-   "rowed",
-   "owed",
-   "wed",
-   "we"
-  ]
- },
- "2027-01-13": {
-  "start": "charms",
-  "goal": 1,
-  "band": "medium",
-  "words": [
-   "a",
-   "am",
-   "arm",
-   "arms",
-   "as",
-   "car",
-   "cars",
-   "char",
-   "charm",
-   "charms",
-   "chars",
-   "ham",
-   "hams",
-   "harm",
-   "harms",
-   "has"
-  ],
-  "solution": [
-   "charms",
-   "harms",
-   "arms",
-   "arm",
-   "am",
-   "a"
-  ]
- },
- "2027-01-14": {
-  "start": "heaviest",
-  "goal": 3,
-  "band": "medium",
-  "words": [
-   "eave",
-   "eaves",
-   "eve",
-   "eves",
-   "have",
-   "haves",
-   "heave",
-   "heaves",
-   "heavies",
-   "heaviest"
-  ],
-  "solution": [
-   "heaviest",
-   "heavies",
-   "heaves",
-   "eaves",
-   "eves",
-   "eve"
-  ]
- },
- "2027-01-15": {
-  "start": "flatters",
-  "goal": 1,
-  "band": "hard",
-  "words": [
-   "a",
-   "at",
-   "ate",
-   "fatter",
-   "flatter",
-   "flatters",
-   "late",
-   "later",
-   "latter"
-  ],
-  "solution": [
-   "flatters",
-   "flatter",
-   "latter",
-   "later",
-   "late",
-   "ate",
-   "at",
-   "a"
-  ]
- },
- "2027-01-16": {
-  "start": "crackling",
-  "goal": 5,
-  "band": "hard",
-  "words": [
-   "acing",
-   "cackling",
-   "cracking",
-   "crackling",
-   "racing",
-   "racking",
-   "raking"
-  ],
-  "solution": [
-   "crackling",
-   "cracking",
-   "racking",
-   "racing",
-   "acing"
-  ]
- },
- "2027-01-17": {
-  "start": "palest",
-  "goal": 1,
-  "band": "brutal",
-  "words": [
-   "a",
-   "ale",
-   "ales",
-   "as",
-   "pal",
-   "pale",
-   "pales",
-   "palest",
-   "pals",
-   "pas"
-  ],
-  "solution": [
-   "palest",
-   "pales",
-   "pals",
-   "pas",
-   "as",
-   "a"
-  ]
- },
- "2027-01-18": {
-  "start": "planted",
-  "goal": 1,
-  "band": "easy",
-  "words": [
-   "a",
-   "an",
-   "at",
-   "ate",
-   "lane",
-   "late",
-   "pan",
-   "pane",
-   "panted",
-   "plan",
-   "plane",
-   "planed",
-   "planted",
-   "plate",
-   "plated"
-  ],
-  "solution": [
-   "planted",
-   "plated",
-   "plate",
-   "late",
-   "ate",
-   "at",
-   "a"
-  ]
- },
- "2027-01-19": {
-  "start": "gushers",
-  "goal": 2,
-  "band": "easy",
-  "words": [
-   "gusher",
-   "gushers",
-   "gushes",
-   "us",
-   "use",
-   "user",
-   "users",
-   "uses",
-   "usher",
-   "ushers"
-  ],
-  "solution": [
-   "gushers",
-   "ushers",
-   "users",
-   "uses",
-   "use",
-   "us"
-  ]
- },
- "2027-01-20": {
-  "start": "glowing",
-  "goal": 1,
-  "band": "medium",
-  "words": [
-   "glowing",
-   "i",
-   "in",
-   "lowing",
-   "owing",
-   "wig",
-   "win",
-   "wing"
-  ],
-  "solution": [
-   "glowing",
-   "lowing",
-   "owing",
-   "wing",
-   "win",
-   "in",
-   "i"
-  ]
- },
- "2027-01-21": {
-  "start": "brushed",
-  "goal": 2,
-  "band": "medium",
-  "words": [
-   "brushed",
-   "bused",
-   "bushed",
-   "rushed",
-   "us",
-   "use",
-   "used"
-  ],
-  "solution": [
-   "brushed",
-   "bushed",
-   "bused",
-   "used",
-   "use",
-   "us"
-  ]
- },
- "2027-01-22": {
-  "start": "cutters",
-  "goal": 3,
-  "band": "hard",
-  "words": [
-   "cue",
-   "cut",
-   "cute",
-   "cuter",
-   "cutter",
-   "cutters",
-   "utter",
-   "utters"
-  ],
-  "solution": [
-   "cutters",
-   "cutter",
-   "cuter",
-   "cute",
-   "cue"
-  ]
- },
- "2027-01-23": {
-  "start": "brewed",
-  "goal": 2,
-  "band": "hard",
-  "words": [
-   "be",
-   "bed",
-   "bred",
-   "breed",
-   "brewed",
-   "red",
-   "reed"
-  ],
-  "solution": [
-   "brewed",
-   "breed",
-   "bred",
-   "bed",
-   "be"
-  ]
- },
- "2027-01-24": {
-  "start": "aboard",
-  "goal": 2,
-  "band": "brutal",
-  "words": [
-   "aboard",
-   "bad",
-   "bar",
-   "bard",
-   "boa",
-   "boar",
-   "board",
-   "oar",
-   "or"
-  ],
-  "solution": [
-   "aboard",
-   "board",
-   "boar",
-   "oar",
-   "or"
-  ]
- },
- "2027-01-25": {
-  "start": "starves",
-  "goal": 3,
-  "band": "easy",
-  "words": [
-   "save",
-   "saves",
-   "star",
-   "stare",
-   "stares",
-   "stars",
-   "starve",
-   "starves",
-   "stave",
-   "staves",
-   "tar",
-   "tars"
-  ],
-  "solution": [
-   "starves",
-   "stares",
-   "stars",
-   "tars",
-   "tar"
-  ]
- },
- "2027-01-26": {
-  "start": "fiends",
-  "goal": 1,
-  "band": "easy",
-  "words": [
-   "end",
-   "ends",
-   "fed",
-   "feds",
-   "fen",
-   "fend",
-   "fends",
-   "fiend",
-   "fiends",
-   "fin",
-   "find",
-   "finds",
-   "fins",
-   "i",
-   "in"
-  ],
-  "solution": [
-   "fiends",
-   "finds",
-   "fins",
-   "fin",
-   "in",
-   "i"
-  ]
- },
- "2027-01-27": {
-  "start": "avowing",
-  "goal": 1,
-  "band": "medium",
-  "words": [
-   "avowing",
-   "i",
-   "in",
-   "owing",
-   "vowing",
-   "wig",
-   "win",
-   "wing"
-  ],
-  "solution": [
-   "avowing",
-   "vowing",
-   "owing",
-   "wing",
-   "win",
-   "in",
-   "i"
-  ]
- },
- "2027-01-28": {
-  "start": "cleans",
-  "goal": 1,
-  "band": "medium",
-  "words": [
-   "a",
-   "an",
-   "can",
-   "cans",
-   "clan",
-   "clans",
-   "clean",
-   "cleans",
-   "lean",
-   "leans",
-   "lens"
-  ],
-  "solution": [
-   "cleans",
-   "clans",
-   "cans",
-   "can",
-   "an",
-   "a"
-  ]
- },
- "2027-01-29": {
-  "start": "grouses",
-  "goal": 2,
-  "band": "hard",
-  "words": [
-   "grouse",
-   "grouses",
-   "roe",
-   "roes",
-   "rose",
-   "roses",
-   "rouse",
-   "rouses",
-   "rue",
-   "rues",
-   "ruse",
-   "ruses",
-   "us",
-   "use",
-   "uses"
-  ],
-  "solution": [
-   "grouses",
-   "rouses",
-   "ruses",
-   "uses",
-   "use",
-   "us"
-  ]
- },
- "2027-01-30": {
-  "start": "solids",
-  "goal": 2,
-  "band": "hard",
-  "words": [
-   "lid",
-   "old",
-   "slid",
-   "so",
-   "sod",
-   "sold",
-   "solid",
-   "solids"
-  ],
-  "solution": [
-   "solids",
-   "solid",
-   "sold",
-   "sod",
-   "so"
-  ]
- },
- "2027-01-31": {
-  "start": "balded",
-  "goal": 2,
-  "band": "brutal",
-  "words": [
-   "ale",
-   "bad",
-   "bald",
-   "balded",
-   "bale",
-   "baled",
-   "be",
-   "bed",
-   "bled",
-   "led"
-  ],
-  "solution": [
-   "balded",
-   "baled",
-   "bled",
-   "bed",
-   "be"
-  ]
- },
- "2027-02-01": {
-  "start": "campus",
-  "goal": 1,
-  "band": "easy",
-  "words": [
-   "a",
-   "am",
-   "amp",
-   "amps",
-   "cam",
-   "camp",
-   "camps",
-   "campus",
-   "cap",
-   "caps"
-  ],
-  "solution": [
-   "campus",
-   "camps",
-   "amps",
-   "amp",
-   "am",
-   "a"
-  ]
- },
- "2027-02-02": {
-  "start": "slopped",
-  "goal": 3,
-  "band": "easy",
-  "words": [
-   "lop",
-   "lope",
-   "loped",
-   "lopped",
-   "slop",
-   "slope",
-   "sloped",
-   "slopped",
-   "sopped"
-  ],
-  "solution": [
-   "slopped",
-   "lopped",
-   "loped",
-   "lope",
-   "lop"
-  ]
- },
- "2027-02-03": {
-  "start": "awoken",
-  "goal": 2,
-  "band": "medium",
-  "words": [
-   "awoke",
-   "awoken",
-   "we",
-   "woe",
-   "wok",
-   "woke",
-   "woken"
-  ],
-  "solution": [
-   "awoken",
-   "woken",
-   "woke",
-   "woe",
-   "we"
-  ]
- },
- "2027-02-04": {
-  "start": "sweeps",
-  "goal": 2,
-  "band": "medium",
-  "words": [
-   "see",
-   "seep",
-   "seeps",
-   "sees",
-   "sweep",
-   "sweeps",
-   "we",
-   "wee",
-   "weep",
-   "weeps"
-  ],
-  "solution": [
-   "sweeps",
-   "weeps",
-   "weep",
-   "wee",
-   "we"
-  ]
- },
- "2027-02-05": {
-  "start": "curdled",
-  "goal": 3,
-  "band": "hard",
-  "words": [
-   "cue",
-   "cued",
-   "curd",
-   "curdle",
-   "curdled",
-   "cure",
-   "cured",
-   "curled"
-  ],
-  "solution": [
-   "curdled",
-   "curled",
-   "cured",
-   "cued",
-   "cue"
-  ]
- },
- "2027-02-06": {
-  "start": "tryout",
-  "goal": 2,
-  "band": "hard",
-  "words": [
-   "out",
-   "rot",
-   "rout",
-   "rut",
-   "to",
-   "tot",
-   "tout",
-   "trot",
-   "trout",
-   "tryout"
-  ],
-  "solution": [
-   "tryout",
-   "trout",
-   "tout",
-   "tot",
-   "to"
-  ]
- },
- "2027-02-07": {
-  "start": "ranged",
-  "goal": 1,
-  "band": "brutal",
-  "words": [
-   "a",
-   "age",
-   "aged",
-   "an",
-   "rag",
-   "rage",
-   "raged",
-   "ran",
-   "rang",
-   "range",
-   "ranged"
-  ],
-  "solution": [
-   "ranged",
-   "range",
-   "rang",
-   "ran",
-   "an",
-   "a"
-  ]
- },
- "2027-02-08": {
-  "start": "manager",
-  "goal": 1,
-  "band": "easy",
-  "words": [
-   "a",
-   "an",
-   "anger",
-   "man",
-   "manage",
-   "manager",
-   "mane",
-   "mange",
-   "manger"
-  ],
-  "solution": [
-   "manager",
-   "manger",
-   "mange",
-   "mane",
-   "man",
-   "an",
-   "a"
-  ]
- },
- "2027-02-09": {
-  "start": "sweaty",
-  "goal": 1,
-  "band": "easy",
-  "words": [
-   "a",
-   "at",
-   "eat",
-   "sat",
-   "sea",
-   "seat",
-   "set",
-   "swat",
-   "sweat",
-   "sweaty"
-  ],
-  "solution": [
-   "sweaty",
-   "sweat",
-   "seat",
-   "eat",
-   "at",
-   "a"
-  ]
- },
- "2027-02-10": {
-  "start": "bearding",
-  "goal": 3,
-  "band": "medium",
-  "words": [
-   "baring",
-   "beading",
-   "bearding",
-   "bearing",
-   "bring",
-   "rig",
-   "ring"
-  ],
-  "solution": [
-   "bearding",
-   "bearing",
-   "baring",
-   "bring",
-   "ring",
-   "rig"
-  ]
- },
- "2027-02-11": {
-  "start": "copiers",
-  "goal": 3,
-  "band": "medium",
-  "words": [
-   "cop",
-   "cope",
-   "copes",
-   "copier",
-   "copiers",
-   "copies",
-   "cops"
-  ],
-  "solution": [
-   "copiers",
-   "copies",
-   "copes",
-   "cops",
-   "cop"
-  ]
- },
- "2027-02-12": {
-  "start": "prattled",
-  "goal": 1,
-  "band": "hard",
-  "words": [
-   "a",
-   "at",
-   "ate",
-   "prattle",
-   "prattled",
-   "rat",
-   "rate",
-   "rated",
-   "ratted",
-   "rattle",
-   "rattled"
-  ],
-  "solution": [
-   "prattled",
-   "rattled",
-   "ratted",
-   "rated",
-   "rate",
-   "ate",
-   "at",
-   "a"
-  ]
- },
- "2027-02-13": {
-  "start": "abounded",
-  "goal": 2,
-  "band": "hard",
-  "words": [
-   "abounded",
-   "bode",
-   "boded",
-   "bond",
-   "bonded",
-   "bone",
-   "boned",
-   "bounded",
-   "ode",
-   "on",
-   "one"
-  ],
-  "solution": [
-   "abounded",
-   "bounded",
-   "bonded",
-   "boned",
-   "bone",
-   "one",
-   "on"
-  ]
- },
- "2027-02-14": {
-  "start": "sharked",
-  "goal": 2,
-  "band": "brutal",
-  "words": [
-   "are",
-   "had",
-   "hard",
-   "hare",
-   "hared",
-   "harked",
-   "he",
-   "share",
-   "shared",
-   "sharked",
-   "she",
-   "shed",
-   "shred"
-  ],
-  "solution": [
-   "sharked",
-   "shared",
-   "shred",
-   "shed",
-   "she",
-   "he"
-  ]
- },
- "2027-02-15": {
-  "start": "brushes",
-  "goal": 2,
-  "band": "easy",
-  "words": [
-   "brushes",
-   "buses",
-   "bushes",
-   "rue",
-   "rues",
-   "ruse",
-   "ruses",
-   "rushes",
-   "us",
-   "use",
-   "uses"
-  ],
-  "solution": [
-   "brushes",
-   "rushes",
-   "ruses",
-   "uses",
-   "use",
-   "us"
-  ]
- },
- "2027-02-16": {
-  "start": "mainly",
-  "goal": 1,
-  "band": "easy",
-  "words": [
-   "a",
-   "an",
-   "any",
-   "mainly",
-   "man",
-   "manly",
-   "many",
-   "may",
-   "my"
-  ],
-  "solution": [
-   "mainly",
-   "manly",
-   "many",
-   "any",
-   "an",
-   "a"
-  ]
- },
- "2027-02-17": {
-  "start": "hearse",
-  "goal": 2,
-  "band": "medium",
-  "words": [
-   "ear",
-   "ears",
-   "he",
-   "hear",
-   "hears",
-   "hearse",
-   "her",
-   "hers"
-  ],
-  "solution": [
-   "hearse",
-   "hears",
-   "hers",
-   "her",
-   "he"
-  ]
- },
- "2027-02-18": {
-  "start": "crowing",
-  "goal": 1,
-  "band": "medium",
-  "words": [
-   "cowing",
-   "crowing",
-   "i",
-   "in",
-   "owing",
-   "rowing",
-   "wig",
-   "win",
-   "wing"
-  ],
-  "solution": [
-   "crowing",
-   "rowing",
-   "owing",
-   "wing",
-   "win",
-   "in",
-   "i"
-  ]
- },
- "2027-02-19": {
-  "start": "suppliers",
-  "goal": 5,
-  "band": "hard",
-  "words": [
-   "super",
-   "supper",
-   "supple",
-   "suppler",
-   "supplier",
-   "suppliers",
-   "supplies",
-   "upper"
-  ],
-  "solution": [
-   "suppliers",
-   "supplier",
-   "suppler",
-   "supper",
-   "upper"
-  ]
- },
- "2027-02-20": {
-  "start": "scoured",
-  "goal": 2,
-  "band": "hard",
-  "words": [
-   "cod",
-   "cord",
-   "core",
-   "cored",
-   "or",
-   "ore",
-   "score",
-   "scored",
-   "scoured",
-   "sore",
-   "soured"
-  ],
-  "solution": [
-   "scoured",
-   "scored",
-   "cored",
-   "core",
-   "ore",
-   "or"
-  ]
- },
- "2027-02-21": {
-  "start": "awards",
-  "goal": 1,
-  "band": "brutal",
-  "words": [
-   "a",
-   "ads",
-   "as",
-   "award",
-   "awards",
-   "wad",
-   "wads",
-   "war",
-   "ward",
-   "wards",
-   "wars",
-   "was"
-  ],
-  "solution": [
-   "awards",
-   "wards",
-   "wads",
-   "ads",
-   "as",
-   "a"
-  ]
- },
- "2027-02-22": {
-  "start": "carats",
-  "goal": 1,
-  "band": "easy",
-  "words": [
-   "a",
-   "art",
-   "arts",
-   "at",
-   "car",
-   "carat",
-   "carats",
-   "cars",
-   "cart",
-   "carts",
-   "cat",
-   "cats"
-  ],
-  "solution": [
-   "carats",
-   "carts",
-   "arts",
-   "art",
-   "at",
-   "a"
-  ]
- },
- "2027-02-23": {
-  "start": "themes",
-  "goal": 2,
-  "band": "easy",
-  "words": [
-   "he",
-   "hem",
-   "tee",
-   "the",
-   "thee",
-   "them",
-   "theme",
-   "themes"
-  ],
-  "solution": [
-   "themes",
-   "theme",
-   "thee",
-   "the",
-   "he"
-  ]
- },
- "2027-02-24": {
-  "start": "bragged",
-  "goal": 3,
-  "band": "medium",
-  "words": [
-   "age",
-   "aged",
-   "bagged",
-   "bragged",
-   "rag",
-   "rage",
-   "raged",
-   "ragged"
-  ],
-  "solution": [
-   "bragged",
-   "ragged",
-   "raged",
-   "aged",
-   "age"
-  ]
- },
- "2027-02-25": {
-  "start": "coasts",
-  "goal": 1,
-  "band": "medium",
-  "words": [
-   "a",
-   "at",
-   "cast",
-   "casts",
-   "cat",
-   "cats",
-   "coast",
-   "coasts",
-   "coat",
-   "coats",
-   "cost",
-   "costs",
-   "cot",
-   "cots"
-  ],
-  "solution": [
-   "coasts",
-   "casts",
-   "cats",
-   "cat",
-   "at",
-   "a"
-  ]
- },
- "2027-02-26": {
-  "start": "breads",
-  "goal": 2,
-  "band": "hard",
-  "words": [
-   "bad",
-   "be",
-   "bead",
-   "beads",
-   "bed",
-   "beds",
-   "bread",
-   "breads",
-   "bred",
-   "read",
-   "reads",
-   "red",
-   "reds"
-  ],
-  "solution": [
-   "breads",
-   "beads",
-   "beds",
-   "bed",
-   "be"
-  ]
- },
- "2027-02-27": {
-  "start": "platters",
-  "goal": 1,
-  "band": "hard",
-  "words": [
-   "a",
-   "at",
-   "ate",
-   "late",
-   "later",
-   "latter",
-   "patter",
-   "patters",
-   "platter",
-   "platters"
-  ],
-  "solution": [
-   "platters",
-   "platter",
-   "latter",
-   "later",
-   "late",
-   "ate",
-   "at",
-   "a"
-  ]
- },
- "2027-02-28": {
-  "start": "garbles",
-  "goal": 1,
-  "band": "brutal",
-  "words": [
-   "a",
-   "able",
-   "ale",
-   "ales",
-   "as",
-   "gable",
-   "gables",
-   "gal",
-   "gale",
-   "gales",
-   "gals",
-   "garble",
-   "garbles",
-   "gas"
-  ],
-  "solution": [
-   "garbles",
-   "gables",
-   "gales",
-   "gals",
-   "gas",
-   "as",
-   "a"
-  ]
- },
- "2027-03-01": {
-  "start": "shames",
-  "goal": 1,
-  "band": "easy",
-  "words": [
-   "a",
-   "am",
-   "as",
-   "ham",
-   "hams",
-   "has",
-   "same",
-   "sames",
-   "sham",
-   "shame",
-   "shames",
-   "shams"
-  ],
-  "solution": [
-   "shames",
-   "shams",
-   "hams",
-   "has",
-   "as",
-   "a"
-  ]
- },
- "2027-03-02": {
-  "start": "meowed",
-  "goal": 2,
-  "band": "easy",
-  "words": [
-   "meowed",
-   "mewed",
-   "mowed",
-   "owe",
-   "owed",
-   "we",
-   "wed"
-  ],
-  "solution": [
-   "meowed",
-   "mowed",
-   "owed",
-   "wed",
-   "we"
-  ]
- },
- "2027-03-03": {
-  "start": "tracked",
-  "goal": 3,
-  "band": "medium",
-  "words": [
-   "ace",
-   "aced",
-   "race",
-   "raced",
-   "racked",
-   "rake",
-   "raked",
-   "tacked",
-   "trace",
-   "traced",
-   "tracked"
-  ],
-  "solution": [
-   "tracked",
-   "racked",
-   "raced",
-   "aced",
-   "ace"
-  ]
- },
- "2027-03-04": {
-  "start": "castle",
-  "goal": 1,
-  "band": "medium",
-  "words": [
-   "a",
-   "at",
-   "case",
-   "cast",
-   "caste",
-   "castle",
-   "cat"
-  ],
-  "solution": [
-   "castle",
-   "caste",
-   "cast",
-   "cat",
-   "at",
-   "a"
-  ]
- },
- "2027-03-05": {
-  "start": "weavers",
-  "goal": 3,
-  "band": "hard",
-  "words": [
-   "eave",
-   "eaves",
-   "eve",
-   "eves",
-   "wave",
-   "waver",
-   "wavers",
-   "waves",
-   "weave",
-   "weaver",
-   "weavers",
-   "weaves"
-  ],
-  "solution": [
-   "weavers",
-   "weaves",
-   "eaves",
-   "eves",
-   "eve"
-  ]
- },
- "2027-03-06": {
-  "start": "shinned",
-  "goal": 1,
-  "band": "hard",
-  "words": [
-   "he",
-   "i",
-   "in",
-   "she",
-   "shed",
-   "shied",
-   "shin",
-   "shine",
-   "shined",
-   "shinned",
-   "sin",
-   "sinned"
-  ],
-  "solution": [
-   "shinned",
-   "shined",
-   "shine",
-   "shin",
-   "sin",
-   "in",
-   "i"
-  ]
- },
- "2027-03-07": {
-  "start": "sparks",
-  "goal": 1,
-  "band": "brutal",
-  "words": [
-   "a",
-   "ark",
-   "arks",
-   "as",
-   "par",
-   "park",
-   "parks",
-   "pas",
-   "spa",
-   "spar",
-   "spark",
-   "sparks",
-   "spars",
-   "spas"
-  ],
-  "solution": [
-   "sparks",
-   "spars",
-   "spas",
-   "pas",
-   "as",
-   "a"
-  ]
- },
- "2027-03-08": {
   "start": "shines",
   "goal": 1,
   "band": "easy",
@@ -2296,52 +545,177 @@
    "i"
   ]
  },
- "2027-03-09": {
-  "start": "fusses",
-  "goal": 2,
-  "band": "easy",
+ "2026-12-30": {
+  "start": "switch",
+  "goal": 1,
+  "band": "medium",
   "words": [
-   "fuse",
-   "fuses",
-   "fuss",
-   "fusses",
-   "us",
-   "use",
-   "uses"
+   "i",
+   "it",
+   "itch",
+   "switch",
+   "wit",
+   "witch",
+   "with"
   ],
   "solution": [
-   "fusses",
-   "fuses",
-   "uses",
-   "use",
-   "us"
+   "switch",
+   "witch",
+   "with",
+   "wit",
+   "it",
+   "i"
   ]
  },
- "2027-03-10": {
-  "start": "preaches",
+ "2026-12-31": {
+  "start": "gripped",
   "goal": 3,
   "band": "medium",
   "words": [
-   "ace",
-   "aces",
-   "pace",
-   "paces",
-   "peace",
-   "peaces",
-   "peaches",
-   "preaches",
-   "reaches"
+   "grip",
+   "gripe",
+   "griped",
+   "gripped",
+   "rip",
+   "ripe",
+   "ripped"
   ],
   "solution": [
-   "preaches",
-   "peaches",
-   "peaces",
-   "paces",
-   "aces",
-   "ace"
+   "gripped",
+   "griped",
+   "gripe",
+   "ripe",
+   "rip"
   ]
  },
- "2027-03-11": {
+ "2027-01-01": {
+  "start": "meowing",
+  "goal": 1,
+  "band": "hard",
+  "words": [
+   "i",
+   "in",
+   "meowing",
+   "mewing",
+   "mowing",
+   "owing",
+   "wig",
+   "win",
+   "wing"
+  ],
+  "solution": [
+   "meowing",
+   "mowing",
+   "owing",
+   "wing",
+   "win",
+   "in",
+   "i"
+  ]
+ },
+ "2027-01-02": {
+  "start": "doling",
+  "goal": 1,
+  "band": "hard",
+  "words": [
+   "dig",
+   "din",
+   "ding",
+   "doing",
+   "doling",
+   "i",
+   "in"
+  ],
+  "solution": [
+   "doling",
+   "doing",
+   "ding",
+   "din",
+   "in",
+   "i"
+  ]
+ },
+ "2027-01-03": {
+  "start": "rangers",
+  "goal": 1,
+  "band": "brutal",
+  "words": [
+   "a",
+   "age",
+   "ages",
+   "an",
+   "anger",
+   "angers",
+   "rag",
+   "rage",
+   "rages",
+   "rags",
+   "ran",
+   "rang",
+   "range",
+   "ranger",
+   "rangers",
+   "ranges"
+  ],
+  "solution": [
+   "rangers",
+   "ranges",
+   "range",
+   "rang",
+   "ran",
+   "an",
+   "a"
+  ]
+ },
+ "2027-01-04": {
+  "start": "foregoes",
+  "goal": 2,
+  "band": "easy",
+  "words": [
+   "foe",
+   "foes",
+   "for",
+   "fore",
+   "foregoes",
+   "fores",
+   "forge",
+   "forges",
+   "forgoes",
+   "or",
+   "ore",
+   "ores"
+  ],
+  "solution": [
+   "foregoes",
+   "forgoes",
+   "forges",
+   "fores",
+   "ores",
+   "ore",
+   "or"
+  ]
+ },
+ "2027-01-05": {
+  "start": "guests",
+  "goal": 3,
+  "band": "easy",
+  "words": [
+   "guess",
+   "guest",
+   "guests",
+   "gust",
+   "gusts",
+   "gut",
+   "guts"
+  ],
+  "solution": [
+   "guests",
+   "gusts",
+   "guts",
+   "gut"
+  ]
+ },
+ "2027-01-06": {
   "start": "facets",
   "goal": 1,
   "band": "medium",
@@ -2370,181 +744,325 @@
    "a"
   ]
  },
- "2027-03-12": {
-  "start": "wrings",
+ "2027-01-07": {
+  "start": "drying",
   "goal": 1,
-  "band": "hard",
+  "band": "medium",
   "words": [
+   "dig",
+   "din",
+   "ding",
+   "drying",
+   "dying",
    "i",
-   "in",
-   "rig",
-   "rigs",
-   "ring",
-   "rings",
-   "wig",
-   "wigs",
-   "win",
-   "wing",
-   "wings",
-   "wins",
-   "wring",
-   "wrings"
+   "in"
   ],
   "solution": [
-   "wrings",
-   "wings",
-   "wins",
-   "win",
+   "drying",
+   "dying",
+   "ding",
+   "din",
    "in",
    "i"
   ]
  },
- "2027-03-13": {
-  "start": "ascents",
+ "2027-01-08": {
+  "start": "dousing",
+  "goal": 1,
+  "band": "hard",
+  "words": [
+   "dig",
+   "din",
+   "ding",
+   "doing",
+   "dosing",
+   "dousing",
+   "i",
+   "in"
+  ],
+  "solution": [
+   "dousing",
+   "dosing",
+   "doing",
+   "ding",
+   "din",
+   "in",
+   "i"
+  ]
+ },
+ "2027-01-09": {
+  "start": "startled",
   "goal": 3,
   "band": "hard",
   "words": [
-   "ascent",
-   "ascents",
-   "cent",
-   "cents",
-   "scent",
-   "scents",
-   "sent",
-   "set"
+   "star",
+   "stare",
+   "stared",
+   "started",
+   "startle",
+   "startled",
+   "state",
+   "stated",
+   "tar"
   ],
   "solution": [
-   "ascents",
-   "scents",
-   "scent",
-   "sent",
-   "set"
+   "startled",
+   "started",
+   "stared",
+   "stare",
+   "star",
+   "tar"
   ]
  },
- "2027-03-14": {
-  "start": "speaks",
+ "2027-01-10": {
+  "start": "ranged",
   "goal": 1,
   "band": "brutal",
   "words": [
    "a",
-   "as",
-   "pas",
-   "pea",
-   "peak",
-   "peaks",
-   "peas",
-   "speak",
-   "speaks"
+   "age",
+   "aged",
+   "an",
+   "rag",
+   "rage",
+   "raged",
+   "ran",
+   "rang",
+   "range",
+   "ranged"
   ],
   "solution": [
-   "speaks",
-   "peaks",
-   "peas",
-   "pas",
-   "as",
+   "ranged",
+   "range",
+   "rang",
+   "ran",
+   "an",
    "a"
   ]
  },
- "2027-03-15": {
-  "start": "swings",
+ "2027-01-11": {
+  "start": "grainy",
   "goal": 1,
   "band": "easy",
   "words": [
-   "i",
-   "in",
-   "sin",
-   "sing",
-   "sings",
-   "sins",
-   "swigs",
-   "swing",
-   "swings",
-   "wig",
-   "wigs",
-   "win",
-   "wing",
-   "wings",
-   "wins"
+   "a",
+   "an",
+   "gain",
+   "grain",
+   "grainy",
+   "gran",
+   "grin",
+   "rain",
+   "rainy",
+   "ran"
   ],
   "solution": [
-   "swings",
-   "wings",
-   "wins",
-   "win",
-   "in",
-   "i"
+   "grainy",
+   "rainy",
+   "rain",
+   "ran",
+   "an",
+   "a"
   ]
  },
- "2027-03-16": {
-  "start": "forceps",
-  "goal": 2,
+ "2027-01-12": {
+  "start": "sweats",
+  "goal": 1,
   "band": "easy",
   "words": [
-   "foe",
-   "foes",
-   "for",
-   "force",
-   "forceps",
-   "forces",
-   "fore",
-   "fores",
-   "or",
-   "ore",
-   "ores"
+   "a",
+   "at",
+   "eat",
+   "eats",
+   "sat",
+   "sea",
+   "seas",
+   "seat",
+   "seats",
+   "set",
+   "sets",
+   "swat",
+   "swats",
+   "sweat",
+   "sweats"
   ],
   "solution": [
-   "forceps",
-   "forces",
-   "fores",
-   "ores",
-   "ore",
-   "or"
+   "sweats",
+   "seats",
+   "eats",
+   "eat",
+   "at",
+   "a"
   ]
  },
- "2027-03-17": {
-  "start": "cranked",
+ "2027-01-13": {
+  "start": "darted",
   "goal": 1,
   "band": "medium",
   "words": [
    "a",
-   "an",
-   "can",
-   "cane",
-   "caned",
-   "crane",
-   "craned",
-   "cranked",
-   "rake",
-   "raked",
-   "ranked"
+   "are",
+   "at",
+   "ate",
+   "dare",
+   "dared",
+   "darted",
+   "date",
+   "dated"
   ],
   "solution": [
-   "cranked",
-   "craned",
-   "caned",
-   "cane",
-   "can",
-   "an",
+   "darted",
+   "dated",
+   "date",
+   "ate",
+   "at",
    "a"
   ]
  },
- "2027-03-18": {
-  "start": "downing",
-  "goal": 1,
+ "2027-01-14": {
+  "start": "learns",
+  "goal": 3,
   "band": "medium",
   "words": [
-   "downing",
+   "ear",
+   "earn",
+   "earns",
+   "ears",
+   "lean",
+   "leans",
+   "learn",
+   "learns",
+   "lens"
+  ],
+  "solution": [
+   "learns",
+   "earns",
+   "ears",
+   "ear"
+  ]
+ },
+ "2027-01-15": {
+  "start": "doping",
+  "goal": 1,
+  "band": "hard",
+  "words": [
+   "dig",
+   "din",
+   "ding",
+   "doing",
+   "doping",
+   "i",
+   "in"
+  ],
+  "solution": [
+   "doping",
+   "doing",
+   "ding",
+   "din",
+   "in",
+   "i"
+  ]
+ },
+ "2027-01-16": {
+  "start": "grasps",
+  "goal": 1,
+  "band": "hard",
+  "words": [
+   "a",
+   "as",
+   "asp",
+   "asps",
+   "gap",
+   "gaps",
+   "gas",
+   "gasp",
+   "gasps",
+   "grasp",
+   "grasps",
+   "grass",
+   "rap",
+   "raps",
+   "rasp",
+   "rasps"
+  ],
+  "solution": [
+   "grasps",
+   "rasps",
+   "asps",
+   "asp",
+   "as",
+   "a"
+  ]
+ },
+ "2027-01-17": {
+  "start": "grouts",
+  "goal": 2,
+  "band": "brutal",
+  "words": [
+   "go",
+   "got",
+   "gout",
+   "grout",
+   "grouts",
+   "gut",
+   "out",
+   "outs",
+   "rot",
+   "rots",
+   "rout",
+   "routs",
+   "rut",
+   "ruts"
+  ],
+  "solution": [
+   "grouts",
+   "grout",
+   "gout",
+   "got",
+   "go"
+  ]
+ },
+ "2027-01-18": {
+  "start": "steamy",
+  "goal": 3,
+  "band": "easy",
+  "words": [
+   "sea",
+   "seam",
+   "steam",
+   "steamy",
+   "stem",
+   "tea",
+   "team"
+  ],
+  "solution": [
+   "steamy",
+   "steam",
+   "team",
+   "tea"
+  ]
+ },
+ "2027-01-19": {
+  "start": "stowing",
+  "goal": 1,
+  "band": "easy",
+  "words": [
    "i",
    "in",
    "owing",
-   "owning",
+   "sin",
+   "sing",
+   "sowing",
+   "stowing",
+   "swing",
+   "towing",
    "wig",
    "win",
    "wing"
   ],
   "solution": [
-   "downing",
-   "owning",
+   "stowing",
+   "towing",
    "owing",
    "wing",
    "win",
@@ -2552,10 +1070,10 @@
    "i"
   ]
  },
- "2027-03-19": {
-  "start": "twangs",
+ "2027-01-20": {
+  "start": "tangos",
   "goal": 1,
-  "band": "hard",
+  "band": "medium",
   "words": [
    "a",
    "an",
@@ -2563,13 +1081,13 @@
    "tags",
    "tan",
    "tang",
+   "tango",
+   "tangos",
    "tangs",
-   "tans",
-   "twang",
-   "twangs"
+   "tans"
   ],
   "solution": [
-   "twangs",
+   "tangos",
    "tangs",
    "tans",
    "tan",
@@ -2577,7 +1095,1024 @@
    "a"
   ]
  },
- "2027-03-20": {
+ "2027-01-21": {
+  "start": "shined",
+  "goal": 1,
+  "band": "medium",
+  "words": [
+   "he",
+   "i",
+   "in",
+   "she",
+   "shed",
+   "shied",
+   "shin",
+   "shine",
+   "shined",
+   "sin"
+  ],
+  "solution": [
+   "shined",
+   "shine",
+   "shin",
+   "sin",
+   "in",
+   "i"
+  ]
+ },
+ "2027-01-22": {
+  "start": "strapped",
+  "goal": 3,
+  "band": "hard",
+  "words": [
+   "ape",
+   "aped",
+   "rapped",
+   "strapped",
+   "tap",
+   "tape",
+   "taped",
+   "tapped",
+   "trapped"
+  ],
+  "solution": [
+   "strapped",
+   "trapped",
+   "tapped",
+   "taped",
+   "aped",
+   "ape"
+  ]
+ },
+ "2027-01-23": {
+  "start": "heavens",
+  "goal": 3,
+  "band": "hard",
+  "words": [
+   "eave",
+   "eaves",
+   "eve",
+   "eves",
+   "have",
+   "haven",
+   "havens",
+   "haves",
+   "heave",
+   "heaven",
+   "heavens",
+   "heaves"
+  ],
+  "solution": [
+   "heavens",
+   "heaves",
+   "eaves",
+   "eves",
+   "eve"
+  ]
+ },
+ "2027-01-24": {
+  "start": "stolider",
+  "goal": 3,
+  "band": "brutal",
+  "words": [
+   "lid",
+   "older",
+   "side",
+   "slid",
+   "slide",
+   "slider",
+   "slier",
+   "solder",
+   "solider",
+   "stolider"
+  ],
+  "solution": [
+   "stolider",
+   "solider",
+   "slider",
+   "slide",
+   "slid",
+   "lid"
+  ]
+ },
+ "2027-01-25": {
+  "start": "drivels",
+  "goal": 4,
+  "band": "easy",
+  "words": [
+   "dive",
+   "dives",
+   "dries",
+   "drive",
+   "drivel",
+   "drivels",
+   "drives"
+  ],
+  "solution": [
+   "drivels",
+   "drives",
+   "dives",
+   "dive"
+  ]
+ },
+ "2027-01-26": {
+  "start": "haired",
+  "goal": 3,
+  "band": "easy",
+  "words": [
+   "aired",
+   "are",
+   "had",
+   "haired",
+   "hard",
+   "hare",
+   "hared",
+   "hire",
+   "hired",
+   "ire"
+  ],
+  "solution": [
+   "haired",
+   "hired",
+   "hire",
+   "ire"
+  ]
+ },
+ "2027-01-27": {
+  "start": "mangier",
+  "goal": 1,
+  "band": "medium",
+  "words": [
+   "a",
+   "an",
+   "anger",
+   "man",
+   "mane",
+   "mange",
+   "manger",
+   "mangier"
+  ],
+  "solution": [
+   "mangier",
+   "manger",
+   "mange",
+   "mane",
+   "man",
+   "an",
+   "a"
+  ]
+ },
+ "2027-01-28": {
+  "start": "cashed",
+  "goal": 2,
+  "band": "medium",
+  "words": [
+   "ashed",
+   "case",
+   "cased",
+   "cashed",
+   "he",
+   "she",
+   "shed"
+  ],
+  "solution": [
+   "cashed",
+   "ashed",
+   "shed",
+   "she",
+   "he"
+  ]
+ },
+ "2027-01-29": {
+  "start": "glands",
+  "goal": 1,
+  "band": "hard",
+  "words": [
+   "a",
+   "ads",
+   "an",
+   "and",
+   "as",
+   "glad",
+   "glads",
+   "gland",
+   "glands",
+   "lad",
+   "lads",
+   "land",
+   "lands"
+  ],
+  "solution": [
+   "glands",
+   "lands",
+   "lads",
+   "ads",
+   "as",
+   "a"
+  ]
+ },
+ "2027-01-30": {
+  "start": "cutters",
+  "goal": 3,
+  "band": "hard",
+  "words": [
+   "cue",
+   "cut",
+   "cute",
+   "cuter",
+   "cutter",
+   "cutters",
+   "utter",
+   "utters"
+  ],
+  "solution": [
+   "cutters",
+   "cutter",
+   "cuter",
+   "cute",
+   "cue"
+  ]
+ },
+ "2027-01-31": {
+  "start": "swaddled",
+  "goal": 3,
+  "band": "brutal",
+  "words": [
+   "added",
+   "addle",
+   "addled",
+   "saddle",
+   "saddled",
+   "swaddle",
+   "swaddled",
+   "wad",
+   "wadded",
+   "waddle",
+   "waddled",
+   "wade",
+   "waded"
+  ],
+  "solution": [
+   "swaddled",
+   "waddled",
+   "wadded",
+   "waded",
+   "wade",
+   "wad"
+  ]
+ },
+ "2027-02-01": {
+  "start": "gushers",
+  "goal": 2,
+  "band": "easy",
+  "words": [
+   "gusher",
+   "gushers",
+   "gushes",
+   "us",
+   "use",
+   "user",
+   "users",
+   "uses",
+   "usher",
+   "ushers"
+  ],
+  "solution": [
+   "gushers",
+   "ushers",
+   "users",
+   "uses",
+   "use",
+   "us"
+  ]
+ },
+ "2027-02-02": {
+  "start": "crumbled",
+  "goal": 3,
+  "band": "easy",
+  "words": [
+   "crumbed",
+   "crumble",
+   "crumbled",
+   "rub",
+   "rube",
+   "ruble",
+   "rue",
+   "rule",
+   "rumble",
+   "rumbled"
+  ],
+  "solution": [
+   "crumbled",
+   "rumbled",
+   "rumble",
+   "ruble",
+   "rule",
+   "rue"
+  ]
+ },
+ "2027-02-03": {
+  "start": "morons",
+  "goal": 3,
+  "band": "medium",
+  "words": [
+   "moo",
+   "moon",
+   "moons",
+   "moos",
+   "morn",
+   "morns",
+   "moron",
+   "morons"
+  ],
+  "solution": [
+   "morons",
+   "moons",
+   "moos",
+   "moo"
+  ]
+ },
+ "2027-02-04": {
+  "start": "doming",
+  "goal": 1,
+  "band": "medium",
+  "words": [
+   "dig",
+   "din",
+   "ding",
+   "doing",
+   "doming",
+   "i",
+   "in"
+  ],
+  "solution": [
+   "doming",
+   "doing",
+   "ding",
+   "din",
+   "in",
+   "i"
+  ]
+ },
+ "2027-02-05": {
+  "start": "failed",
+  "goal": 3,
+  "band": "hard",
+  "words": [
+   "ailed",
+   "failed",
+   "fed",
+   "file",
+   "filed",
+   "fled",
+   "led"
+  ],
+  "solution": [
+   "failed",
+   "filed",
+   "fled",
+   "led"
+  ]
+ },
+ "2027-02-06": {
+  "start": "stacked",
+  "goal": 4,
+  "band": "hard",
+  "words": [
+   "sacked",
+   "sake",
+   "stacked",
+   "stake",
+   "staked",
+   "tacked",
+   "take"
+  ],
+  "solution": [
+   "stacked",
+   "staked",
+   "stake",
+   "take"
+  ]
+ },
+ "2027-02-07": {
+  "start": "arouse",
+  "goal": 2,
+  "band": "brutal",
+  "words": [
+   "arose",
+   "arouse",
+   "roe",
+   "rose",
+   "rouse",
+   "rue",
+   "ruse",
+   "us",
+   "use"
+  ],
+  "solution": [
+   "arouse",
+   "rouse",
+   "ruse",
+   "use",
+   "us"
+  ]
+ },
+ "2027-02-08": {
+  "start": "sported",
+  "goal": 2,
+  "band": "easy",
+  "words": [
+   "or",
+   "ore",
+   "pore",
+   "pored",
+   "ported",
+   "sorted",
+   "sported"
+  ],
+  "solution": [
+   "sported",
+   "ported",
+   "pored",
+   "pore",
+   "ore",
+   "or"
+  ]
+ },
+ "2027-02-09": {
+  "start": "taunts",
+  "goal": 1,
+  "band": "easy",
+  "words": [
+   "a",
+   "an",
+   "ant",
+   "ants",
+   "at",
+   "aunt",
+   "aunts",
+   "taunt",
+   "taunts",
+   "taut"
+  ],
+  "solution": [
+   "taunts",
+   "aunts",
+   "ants",
+   "ant",
+   "at",
+   "a"
+  ]
+ },
+ "2027-02-10": {
+  "start": "salves",
+  "goal": 3,
+  "band": "medium",
+  "words": [
+   "ale",
+   "ales",
+   "sale",
+   "sales",
+   "salve",
+   "salves",
+   "save",
+   "saves"
+  ],
+  "solution": [
+   "salves",
+   "sales",
+   "ales",
+   "ale"
+  ]
+ },
+ "2027-02-11": {
+  "start": "lances",
+  "goal": 3,
+  "band": "medium",
+  "words": [
+   "ace",
+   "aces",
+   "lace",
+   "laces",
+   "lance",
+   "lances",
+   "lane",
+   "lanes"
+  ],
+  "solution": [
+   "lances",
+   "laces",
+   "aces",
+   "ace"
+  ]
+ },
+ "2027-02-12": {
+  "start": "strikes",
+  "goal": 3,
+  "band": "hard",
+  "words": [
+   "strike",
+   "strikes",
+   "tie",
+   "ties",
+   "tries",
+   "trike",
+   "trikes"
+  ],
+  "solution": [
+   "strikes",
+   "trikes",
+   "tries",
+   "ties",
+   "tie"
+  ]
+ },
+ "2027-02-13": {
+  "start": "shorts",
+  "goal": 3,
+  "band": "hard",
+  "words": [
+   "hot",
+   "short",
+   "shorts",
+   "shot",
+   "shots",
+   "sort",
+   "sorts"
+  ],
+  "solution": [
+   "shorts",
+   "shots",
+   "shot",
+   "hot"
+  ]
+ },
+ "2027-02-14": {
+  "start": "pinked",
+  "goal": 1,
+  "band": "brutal",
+  "words": [
+   "i",
+   "in",
+   "inked",
+   "pie",
+   "pied",
+   "pike",
+   "piked",
+   "pin",
+   "pine",
+   "pined",
+   "pinked"
+  ],
+  "solution": [
+   "pinked",
+   "pined",
+   "pine",
+   "pin",
+   "in",
+   "i"
+  ]
+ },
+ "2027-02-15": {
+  "start": "planked",
+  "goal": 1,
+  "band": "easy",
+  "words": [
+   "a",
+   "an",
+   "lane",
+   "pan",
+   "pane",
+   "plan",
+   "plane",
+   "planed",
+   "planked"
+  ],
+  "solution": [
+   "planked",
+   "planed",
+   "plane",
+   "pane",
+   "pan",
+   "an",
+   "a"
+  ]
+ },
+ "2027-02-16": {
+  "start": "planet",
+  "goal": 1,
+  "band": "easy",
+  "words": [
+   "a",
+   "an",
+   "ant",
+   "at",
+   "lane",
+   "pan",
+   "pane",
+   "pant",
+   "pat",
+   "plan",
+   "plane",
+   "planet",
+   "plant"
+  ],
+  "solution": [
+   "planet",
+   "plant",
+   "pant",
+   "ant",
+   "at",
+   "a"
+  ]
+ },
+ "2027-02-17": {
+  "start": "marshy",
+  "goal": 1,
+  "band": "medium",
+  "words": [
+   "a",
+   "as",
+   "ash",
+   "mar",
+   "mars",
+   "marsh",
+   "marshy",
+   "mash"
+  ],
+  "solution": [
+   "marshy",
+   "marsh",
+   "mash",
+   "ash",
+   "as",
+   "a"
+  ]
+ },
+ "2027-02-18": {
+  "start": "vowing",
+  "goal": 1,
+  "band": "medium",
+  "words": [
+   "i",
+   "in",
+   "owing",
+   "vowing",
+   "wig",
+   "win",
+   "wing"
+  ],
+  "solution": [
+   "vowing",
+   "owing",
+   "wing",
+   "win",
+   "in",
+   "i"
+  ]
+ },
+ "2027-02-19": {
+  "start": "tamping",
+  "goal": 1,
+  "band": "hard",
+  "words": [
+   "aping",
+   "i",
+   "in",
+   "pig",
+   "pin",
+   "ping",
+   "taming",
+   "tamping",
+   "taping"
+  ],
+  "solution": [
+   "tamping",
+   "taping",
+   "aping",
+   "ping",
+   "pin",
+   "in",
+   "i"
+  ]
+ },
+ "2027-02-20": {
+  "start": "stamps",
+  "goal": 1,
+  "band": "hard",
+  "words": [
+   "a",
+   "am",
+   "amp",
+   "amps",
+   "stamp",
+   "stamps",
+   "tamp",
+   "tamps",
+   "tap",
+   "taps"
+  ],
+  "solution": [
+   "stamps",
+   "tamps",
+   "amps",
+   "amp",
+   "am",
+   "a"
+  ]
+ },
+ "2027-02-21": {
+  "start": "barged",
+  "goal": 2,
+  "band": "brutal",
+  "words": [
+   "are",
+   "bad",
+   "bar",
+   "bard",
+   "bare",
+   "bared",
+   "barge",
+   "barged",
+   "be",
+   "bed",
+   "bred",
+   "red"
+  ],
+  "solution": [
+   "barged",
+   "bared",
+   "bred",
+   "bed",
+   "be"
+  ]
+ },
+ "2027-02-22": {
+  "start": "campus",
+  "goal": 1,
+  "band": "easy",
+  "words": [
+   "a",
+   "am",
+   "amp",
+   "amps",
+   "cam",
+   "camp",
+   "camps",
+   "campus",
+   "cams",
+   "cap",
+   "caps"
+  ],
+  "solution": [
+   "campus",
+   "camps",
+   "amps",
+   "amp",
+   "am",
+   "a"
+  ]
+ },
+ "2027-02-23": {
+  "start": "themes",
+  "goal": 2,
+  "band": "easy",
+  "words": [
+   "he",
+   "hem",
+   "tee",
+   "the",
+   "thee",
+   "them",
+   "theme",
+   "themes"
+  ],
+  "solution": [
+   "themes",
+   "theme",
+   "thee",
+   "the",
+   "he"
+  ]
+ },
+ "2027-02-24": {
+  "start": "castled",
+  "goal": 1,
+  "band": "medium",
+  "words": [
+   "a",
+   "at",
+   "case",
+   "cast",
+   "caste",
+   "castle",
+   "castled",
+   "cat"
+  ],
+  "solution": [
+   "castled",
+   "castle",
+   "caste",
+   "cast",
+   "cat",
+   "at",
+   "a"
+  ]
+ },
+ "2027-02-25": {
+  "start": "flumes",
+  "goal": 3,
+  "band": "medium",
+  "words": [
+   "flu",
+   "flue",
+   "flues",
+   "flume",
+   "flumes",
+   "fume",
+   "fumes"
+  ],
+  "solution": [
+   "flumes",
+   "flues",
+   "flue",
+   "flu"
+  ]
+ },
+ "2027-02-26": {
+  "start": "hearses",
+  "goal": 2,
+  "band": "hard",
+  "words": [
+   "ear",
+   "ears",
+   "he",
+   "hear",
+   "hears",
+   "hearse",
+   "hearses",
+   "her",
+   "hers"
+  ],
+  "solution": [
+   "hearses",
+   "hearse",
+   "hears",
+   "hers",
+   "her",
+   "he"
+  ]
+ },
+ "2027-02-27": {
+  "start": "farmed",
+  "goal": 3,
+  "band": "hard",
+  "words": [
+   "are",
+   "armed",
+   "fame",
+   "famed",
+   "far",
+   "fare",
+   "fared",
+   "farmed"
+  ],
+  "solution": [
+   "farmed",
+   "fared",
+   "fare",
+   "are"
+  ]
+ },
+ "2027-02-28": {
+  "start": "gabbles",
+  "goal": 1,
+  "band": "brutal",
+  "words": [
+   "a",
+   "able",
+   "ale",
+   "ales",
+   "as",
+   "gabble",
+   "gabbles",
+   "gable",
+   "gables",
+   "gal",
+   "gale",
+   "gales",
+   "gals",
+   "gas"
+  ],
+  "solution": [
+   "gabbles",
+   "gables",
+   "gales",
+   "gals",
+   "gas",
+   "as",
+   "a"
+  ]
+ },
+ "2027-03-01": {
+  "start": "weaned",
+  "goal": 1,
+  "band": "easy",
+  "words": [
+   "a",
+   "an",
+   "and",
+   "wad",
+   "wan",
+   "wand",
+   "wane",
+   "waned",
+   "weaned"
+  ],
+  "solution": [
+   "weaned",
+   "waned",
+   "wand",
+   "and",
+   "an",
+   "a"
+  ]
+ },
+ "2027-03-02": {
+  "start": "dinghy",
+  "goal": 1,
+  "band": "easy",
+  "words": [
+   "dig",
+   "din",
+   "ding",
+   "dinghy",
+   "dingy",
+   "i",
+   "in"
+  ],
+  "solution": [
+   "dinghy",
+   "dingy",
+   "ding",
+   "din",
+   "in",
+   "i"
+  ]
+ },
+ "2027-03-03": {
+  "start": "ashamed",
+  "goal": 1,
+  "band": "medium",
+  "words": [
+   "a",
+   "am",
+   "ashamed",
+   "ham",
+   "same",
+   "sham",
+   "shame",
+   "shamed"
+  ],
+  "solution": [
+   "ashamed",
+   "shamed",
+   "shame",
+   "sham",
+   "ham",
+   "am",
+   "a"
+  ]
+ },
+ "2027-03-04": {
+  "start": "tampers",
+  "goal": 3,
+  "band": "medium",
+  "words": [
+   "ape",
+   "apes",
+   "tame",
+   "tamer",
+   "tamers",
+   "tames",
+   "tamper",
+   "tampers",
+   "tap",
+   "tape",
+   "taper",
+   "tapers",
+   "tapes",
+   "taps"
+  ],
+  "solution": [
+   "tampers",
+   "tapers",
+   "tapes",
+   "apes",
+   "ape"
+  ]
+ },
+ "2027-03-05": {
   "start": "leashed",
   "goal": 2,
   "band": "hard",
@@ -2602,7 +2137,1278 @@
    "he"
   ]
  },
+ "2027-03-06": {
+  "start": "chaster",
+  "goal": 1,
+  "band": "hard",
+  "words": [
+   "a",
+   "aster",
+   "at",
+   "ate",
+   "case",
+   "cast",
+   "caste",
+   "caster",
+   "cat",
+   "cater",
+   "chase",
+   "chaser",
+   "chaste",
+   "chaster",
+   "haste",
+   "hat",
+   "hate"
+  ],
+  "solution": [
+   "chaster",
+   "caster",
+   "caste",
+   "cast",
+   "cat",
+   "at",
+   "a"
+  ]
+ },
+ "2027-03-07": {
+  "start": "sharked",
+  "goal": 2,
+  "band": "brutal",
+  "words": [
+   "are",
+   "had",
+   "hard",
+   "hare",
+   "hared",
+   "harked",
+   "he",
+   "shard",
+   "share",
+   "shared",
+   "sharked",
+   "she",
+   "shed",
+   "shred"
+  ],
+  "solution": [
+   "sharked",
+   "shared",
+   "shred",
+   "shed",
+   "she",
+   "he"
+  ]
+ },
+ "2027-03-08": {
+  "start": "spites",
+  "goal": 1,
+  "band": "easy",
+  "words": [
+   "i",
+   "is",
+   "it",
+   "its",
+   "pie",
+   "pies",
+   "pit",
+   "pits",
+   "sit",
+   "site",
+   "sites",
+   "sits",
+   "spies",
+   "spit",
+   "spite",
+   "spites",
+   "spits"
+  ],
+  "solution": [
+   "spites",
+   "sites",
+   "sits",
+   "its",
+   "is",
+   "i"
+  ]
+ },
+ "2027-03-09": {
+  "start": "blanks",
+  "goal": 1,
+  "band": "easy",
+  "words": [
+   "a",
+   "an",
+   "ban",
+   "bank",
+   "banks",
+   "bans",
+   "blank",
+   "blanks",
+   "lank"
+  ],
+  "solution": [
+   "blanks",
+   "banks",
+   "bans",
+   "ban",
+   "an",
+   "a"
+  ]
+ },
+ "2027-03-10": {
+  "start": "crowned",
+  "goal": 2,
+  "band": "medium",
+  "words": [
+   "cod",
+   "coed",
+   "cow",
+   "cowed",
+   "crow",
+   "crowd",
+   "crowed",
+   "crowned",
+   "owe",
+   "owed",
+   "row",
+   "rowed",
+   "we",
+   "wed"
+  ],
+  "solution": [
+   "crowned",
+   "crowed",
+   "rowed",
+   "owed",
+   "wed",
+   "we"
+  ]
+ },
+ "2027-03-11": {
+  "start": "shovel",
+  "goal": 2,
+  "band": "medium",
+  "words": [
+   "he",
+   "hoe",
+   "hovel",
+   "she",
+   "shoe",
+   "shove",
+   "shovel"
+  ],
+  "solution": [
+   "shovel",
+   "shove",
+   "shoe",
+   "hoe",
+   "he"
+  ]
+ },
+ "2027-03-12": {
+  "start": "cleanser",
+  "goal": 1,
+  "band": "hard",
+  "words": [
+   "a",
+   "an",
+   "can",
+   "cans",
+   "clan",
+   "clans",
+   "clean",
+   "cleaner",
+   "cleans",
+   "cleanse",
+   "cleanser",
+   "lean",
+   "leaner",
+   "leans",
+   "lens"
+  ],
+  "solution": [
+   "cleanser",
+   "cleanse",
+   "cleans",
+   "clans",
+   "cans",
+   "can",
+   "an",
+   "a"
+  ]
+ },
+ "2027-03-13": {
+  "start": "erasers",
+  "goal": 3,
+  "band": "hard",
+  "words": [
+   "ease",
+   "eases",
+   "era",
+   "eras",
+   "erase",
+   "eraser",
+   "erasers",
+   "erases"
+  ],
+  "solution": [
+   "erasers",
+   "erases",
+   "erase",
+   "eras",
+   "era"
+  ]
+ },
+ "2027-03-14": {
+  "start": "palest",
+  "goal": 1,
+  "band": "brutal",
+  "words": [
+   "a",
+   "ale",
+   "ales",
+   "as",
+   "pal",
+   "pale",
+   "pales",
+   "palest",
+   "pals",
+   "pas"
+  ],
+  "solution": [
+   "palest",
+   "pales",
+   "pals",
+   "pas",
+   "as",
+   "a"
+  ]
+ },
+ "2027-03-15": {
+  "start": "hooped",
+  "goal": 2,
+  "band": "easy",
+  "words": [
+   "he",
+   "hoe",
+   "hoed",
+   "hooped",
+   "hop",
+   "hope",
+   "hoped"
+  ],
+  "solution": [
+   "hooped",
+   "hoped",
+   "hoed",
+   "hoe",
+   "he"
+  ]
+ },
+ "2027-03-16": {
+  "start": "clanks",
+  "goal": 1,
+  "band": "easy",
+  "words": [
+   "a",
+   "an",
+   "can",
+   "cans",
+   "clan",
+   "clank",
+   "clanks",
+   "clans",
+   "lank"
+  ],
+  "solution": [
+   "clanks",
+   "clans",
+   "cans",
+   "can",
+   "an",
+   "a"
+  ]
+ },
+ "2027-03-17": {
+  "start": "theaters",
+  "goal": 1,
+  "band": "medium",
+  "words": [
+   "a",
+   "as",
+   "at",
+   "ate",
+   "eater",
+   "eaters",
+   "has",
+   "hat",
+   "hate",
+   "hater",
+   "haters",
+   "hates",
+   "hats",
+   "heater",
+   "heaters",
+   "theater",
+   "theaters"
+  ],
+  "solution": [
+   "theaters",
+   "heaters",
+   "haters",
+   "hates",
+   "hats",
+   "has",
+   "as",
+   "a"
+  ]
+ },
+ "2027-03-18": {
+  "start": "rattled",
+  "goal": 1,
+  "band": "medium",
+  "words": [
+   "a",
+   "at",
+   "ate",
+   "rat",
+   "rate",
+   "rated",
+   "ratted",
+   "rattle",
+   "rattled"
+  ],
+  "solution": [
+   "rattled",
+   "ratted",
+   "rated",
+   "rate",
+   "ate",
+   "at",
+   "a"
+  ]
+ },
+ "2027-03-19": {
+  "start": "trailed",
+  "goal": 3,
+  "band": "hard",
+  "words": [
+   "ailed",
+   "railed",
+   "rile",
+   "riled",
+   "tailed",
+   "tie",
+   "tied",
+   "tile",
+   "tiled",
+   "trailed"
+  ],
+  "solution": [
+   "trailed",
+   "tailed",
+   "tiled",
+   "tied",
+   "tie"
+  ]
+ },
+ "2027-03-20": {
+  "start": "shorted",
+  "goal": 2,
+  "band": "hard",
+  "words": [
+   "he",
+   "hoe",
+   "or",
+   "ore",
+   "she",
+   "shed",
+   "shoe",
+   "shore",
+   "shored",
+   "shorted",
+   "shred",
+   "sore",
+   "sorted"
+  ],
+  "solution": [
+   "shorted",
+   "shored",
+   "shred",
+   "shed",
+   "she",
+   "he"
+  ]
+ },
  "2027-03-21": {
+  "start": "aboard",
+  "goal": 2,
+  "band": "brutal",
+  "words": [
+   "aboard",
+   "bad",
+   "bar",
+   "bard",
+   "boa",
+   "boar",
+   "board",
+   "oar",
+   "or"
+  ],
+  "solution": [
+   "aboard",
+   "board",
+   "boar",
+   "oar",
+   "or"
+  ]
+ },
+ "2027-03-22": {
+  "start": "scarves",
+  "goal": 3,
+  "band": "easy",
+  "words": [
+   "are",
+   "car",
+   "care",
+   "cares",
+   "cars",
+   "carve",
+   "carves",
+   "cave",
+   "caves",
+   "scar",
+   "scare",
+   "scares",
+   "scars",
+   "scarves"
+  ],
+  "solution": [
+   "scarves",
+   "carves",
+   "cares",
+   "cars",
+   "car"
+  ]
+ },
+ "2027-03-23": {
+  "start": "tweaks",
+  "goal": 3,
+  "band": "easy",
+  "words": [
+   "tea",
+   "teak",
+   "teaks",
+   "teas",
+   "tweak",
+   "tweaks",
+   "weak"
+  ],
+  "solution": [
+   "tweaks",
+   "teaks",
+   "teas",
+   "tea"
+  ]
+ },
+ "2027-03-24": {
+  "start": "stilted",
+  "goal": 3,
+  "band": "medium",
+  "words": [
+   "silted",
+   "stilted",
+   "tie",
+   "tied",
+   "tile",
+   "tiled",
+   "tilted"
+  ],
+  "solution": [
+   "stilted",
+   "tilted",
+   "tiled",
+   "tied",
+   "tie"
+  ]
+ },
+ "2027-03-25": {
+  "start": "bustled",
+  "goal": 2,
+  "band": "medium",
+  "words": [
+   "bused",
+   "busted",
+   "bustle",
+   "bustled",
+   "us",
+   "use",
+   "used"
+  ],
+  "solution": [
+   "bustled",
+   "busted",
+   "bused",
+   "used",
+   "use",
+   "us"
+  ]
+ },
+ "2027-03-26": {
+  "start": "beards",
+  "goal": 2,
+  "band": "hard",
+  "words": [
+   "bad",
+   "bar",
+   "bard",
+   "bards",
+   "bars",
+   "be",
+   "bead",
+   "beads",
+   "bear",
+   "beard",
+   "beards",
+   "bears",
+   "bed",
+   "beds",
+   "ear",
+   "ears"
+  ],
+  "solution": [
+   "beards",
+   "beads",
+   "beds",
+   "bed",
+   "be"
+  ]
+ },
+ "2027-03-27": {
+  "start": "abashed",
+  "goal": 2,
+  "band": "hard",
+  "words": [
+   "abase",
+   "abased",
+   "abashed",
+   "ashed",
+   "base",
+   "based",
+   "bashed",
+   "he",
+   "she",
+   "shed"
+  ],
+  "solution": [
+   "abashed",
+   "bashed",
+   "ashed",
+   "shed",
+   "she",
+   "he"
+  ]
+ },
+ "2027-03-28": {
+  "start": "glades",
+  "goal": 1,
+  "band": "brutal",
+  "words": [
+   "a",
+   "ads",
+   "as",
+   "glad",
+   "glade",
+   "glades",
+   "glads",
+   "lad",
+   "lads"
+  ],
+  "solution": [
+   "glades",
+   "glads",
+   "lads",
+   "ads",
+   "as",
+   "a"
+  ]
+ },
+ "2027-03-29": {
+  "start": "shoots",
+  "goal": 3,
+  "band": "easy",
+  "words": [
+   "hoot",
+   "hoots",
+   "hot",
+   "shoo",
+   "shoos",
+   "shoot",
+   "shoots",
+   "shot",
+   "shots",
+   "soot"
+  ],
+  "solution": [
+   "shoots",
+   "hoots",
+   "hoot",
+   "hot"
+  ]
+ },
+ "2027-03-30": {
+  "start": "howled",
+  "goal": 2,
+  "band": "easy",
+  "words": [
+   "he",
+   "hoe",
+   "hoed",
+   "hold",
+   "hole",
+   "holed",
+   "howled",
+   "old"
+  ],
+  "solution": [
+   "howled",
+   "holed",
+   "hoed",
+   "hoe",
+   "he"
+  ]
+ },
+ "2027-03-31": {
+  "start": "haunts",
+  "goal": 1,
+  "band": "medium",
+  "words": [
+   "a",
+   "an",
+   "ant",
+   "ants",
+   "at",
+   "aunt",
+   "aunts",
+   "haunt",
+   "haunts",
+   "hunt",
+   "hunts",
+   "hut",
+   "huts"
+  ],
+  "solution": [
+   "haunts",
+   "aunts",
+   "ants",
+   "ant",
+   "at",
+   "a"
+  ]
+ },
+ "2027-04-01": {
+  "start": "tamped",
+  "goal": 3,
+  "band": "medium",
+  "words": [
+   "ape",
+   "aped",
+   "tame",
+   "tamed",
+   "tamped",
+   "tap",
+   "tape",
+   "taped"
+  ],
+  "solution": [
+   "tamped",
+   "taped",
+   "aped",
+   "ape"
+  ]
+ },
+ "2027-04-02": {
+  "start": "thorns",
+  "goal": 2,
+  "band": "hard",
+  "words": [
+   "horn",
+   "horns",
+   "on",
+   "thorn",
+   "thorns",
+   "to",
+   "ton",
+   "torn"
+  ],
+  "solution": [
+   "thorns",
+   "thorn",
+   "torn",
+   "ton",
+   "on"
+  ]
+ },
+ "2027-04-03": {
+  "start": "busying",
+  "goal": 1,
+  "band": "hard",
+  "words": [
+   "busing",
+   "busying",
+   "buying",
+   "i",
+   "in",
+   "sin",
+   "sing",
+   "using"
+  ],
+  "solution": [
+   "busying",
+   "busing",
+   "using",
+   "sing",
+   "sin",
+   "in",
+   "i"
+  ]
+ },
+ "2027-04-04": {
+  "start": "splays",
+  "goal": 1,
+  "band": "brutal",
+  "words": [
+   "a",
+   "as",
+   "lay",
+   "lays",
+   "pas",
+   "pay",
+   "pays",
+   "play",
+   "plays",
+   "ply",
+   "say",
+   "says",
+   "slay",
+   "slays",
+   "sly",
+   "splay",
+   "splays"
+  ],
+  "solution": [
+   "splays",
+   "plays",
+   "pays",
+   "pas",
+   "as",
+   "a"
+  ]
+ },
+ "2027-04-05": {
+  "start": "planes",
+  "goal": 1,
+  "band": "easy",
+  "words": [
+   "a",
+   "an",
+   "as",
+   "lane",
+   "lanes",
+   "pan",
+   "pane",
+   "panes",
+   "pans",
+   "pas",
+   "plan",
+   "plane",
+   "planes",
+   "plans"
+  ],
+  "solution": [
+   "planes",
+   "panes",
+   "pans",
+   "pas",
+   "as",
+   "a"
+  ]
+ },
+ "2027-04-06": {
+  "start": "dotting",
+  "goal": 1,
+  "band": "easy",
+  "words": [
+   "dig",
+   "din",
+   "ding",
+   "doing",
+   "doting",
+   "dotting",
+   "i",
+   "in"
+  ],
+  "solution": [
+   "dotting",
+   "doting",
+   "doing",
+   "ding",
+   "din",
+   "in",
+   "i"
+  ]
+ },
+ "2027-04-07": {
+  "start": "goodly",
+  "goal": 2,
+  "band": "medium",
+  "words": [
+   "go",
+   "god",
+   "godly",
+   "goo",
+   "good",
+   "goodly",
+   "goody"
+  ],
+  "solution": [
+   "goodly",
+   "goody",
+   "good",
+   "god",
+   "go"
+  ]
+ },
+ "2027-04-08": {
+  "start": "twinge",
+  "goal": 1,
+  "band": "medium",
+  "words": [
+   "i",
+   "in",
+   "tin",
+   "tinge",
+   "twin",
+   "twine",
+   "twinge",
+   "win"
+  ],
+  "solution": [
+   "twinge",
+   "twine",
+   "twin",
+   "win",
+   "in",
+   "i"
+  ]
+ },
+ "2027-04-09": {
+  "start": "rudders",
+  "goal": 3,
+  "band": "hard",
+  "words": [
+   "rudder",
+   "rudders",
+   "rude",
+   "ruder",
+   "rue",
+   "udder",
+   "udders"
+  ],
+  "solution": [
+   "rudders",
+   "rudder",
+   "ruder",
+   "rude",
+   "rue"
+  ]
+ },
+ "2027-04-10": {
+  "start": "abounded",
+  "goal": 2,
+  "band": "hard",
+  "words": [
+   "abounded",
+   "bode",
+   "boded",
+   "bond",
+   "bonded",
+   "bone",
+   "boned",
+   "bounded",
+   "ode",
+   "on",
+   "one"
+  ],
+  "solution": [
+   "abounded",
+   "bounded",
+   "bonded",
+   "boned",
+   "bone",
+   "one",
+   "on"
+  ]
+ },
+ "2027-04-11": {
+  "start": "threes",
+  "goal": 2,
+  "band": "brutal",
+  "words": [
+   "he",
+   "tee",
+   "tees",
+   "the",
+   "thee",
+   "three",
+   "threes",
+   "tree",
+   "trees"
+  ],
+  "solution": [
+   "threes",
+   "three",
+   "thee",
+   "the",
+   "he"
+  ]
+ },
+ "2027-04-12": {
+  "start": "trusts",
+  "goal": 3,
+  "band": "easy",
+  "words": [
+   "rust",
+   "rusts",
+   "rut",
+   "ruts",
+   "truss",
+   "trust",
+   "trusts"
+  ],
+  "solution": [
+   "trusts",
+   "rusts",
+   "ruts",
+   "rut"
+  ]
+ },
+ "2027-04-13": {
+  "start": "pintos",
+  "goal": 1,
+  "band": "easy",
+  "words": [
+   "i",
+   "in",
+   "into",
+   "is",
+   "it",
+   "its",
+   "pin",
+   "pins",
+   "pint",
+   "pinto",
+   "pintos",
+   "pints",
+   "pit",
+   "pits"
+  ],
+  "solution": [
+   "pintos",
+   "pints",
+   "pits",
+   "its",
+   "is",
+   "i"
+  ]
+ },
+ "2027-04-14": {
+  "start": "starving",
+  "goal": 1,
+  "band": "medium",
+  "words": [
+   "i",
+   "in",
+   "saving",
+   "sin",
+   "sing",
+   "staring",
+   "starving",
+   "staving",
+   "sting",
+   "string"
+  ],
+  "solution": [
+   "starving",
+   "staring",
+   "string",
+   "sting",
+   "sing",
+   "sin",
+   "in",
+   "i"
+  ]
+ },
+ "2027-04-15": {
+  "start": "strand",
+  "goal": 1,
+  "band": "medium",
+  "words": [
+   "a",
+   "an",
+   "and",
+   "sad",
+   "sand",
+   "stand",
+   "strand"
+  ],
+  "solution": [
+   "strand",
+   "stand",
+   "sand",
+   "and",
+   "an",
+   "a"
+  ]
+ },
+ "2027-04-16": {
+  "start": "anodes",
+  "goal": 2,
+  "band": "hard",
+  "words": [
+   "anode",
+   "anodes",
+   "no",
+   "nod",
+   "node",
+   "nodes",
+   "nods",
+   "noes",
+   "ode",
+   "odes"
+  ],
+  "solution": [
+   "anodes",
+   "nodes",
+   "nods",
+   "nod",
+   "no"
+  ]
+ },
+ "2027-04-17": {
+  "start": "mangle",
+  "goal": 1,
+  "band": "hard",
+  "words": [
+   "a",
+   "an",
+   "angle",
+   "man",
+   "mane",
+   "mange",
+   "mangle"
+  ],
+  "solution": [
+   "mangle",
+   "mange",
+   "mane",
+   "man",
+   "an",
+   "a"
+  ]
+ },
+ "2027-04-18": {
+  "start": "sprays",
+  "goal": 1,
+  "band": "brutal",
+  "words": [
+   "a",
+   "as",
+   "pas",
+   "pay",
+   "pays",
+   "pray",
+   "prays",
+   "pry",
+   "ray",
+   "rays",
+   "spray",
+   "sprays",
+   "spry",
+   "spy"
+  ],
+  "solution": [
+   "sprays",
+   "prays",
+   "pays",
+   "pas",
+   "as",
+   "a"
+  ]
+ },
+ "2027-04-19": {
+  "start": "grinds",
+  "goal": 3,
+  "band": "easy",
+  "words": [
+   "grid",
+   "grids",
+   "grin",
+   "grind",
+   "grinds",
+   "grins",
+   "rid",
+   "rids",
+   "rind",
+   "rinds"
+  ],
+  "solution": [
+   "grinds",
+   "rinds",
+   "rids",
+   "rid"
+  ]
+ },
+ "2027-04-20": {
+  "start": "dinners",
+  "goal": 1,
+  "band": "easy",
+  "words": [
+   "din",
+   "dine",
+   "diner",
+   "diners",
+   "dines",
+   "dinner",
+   "dinners",
+   "dins",
+   "dis",
+   "i",
+   "in",
+   "inner",
+   "is"
+  ],
+  "solution": [
+   "dinners",
+   "diners",
+   "dines",
+   "dins",
+   "dis",
+   "is",
+   "i"
+  ]
+ },
+ "2027-04-21": {
+  "start": "halters",
+  "goal": 1,
+  "band": "medium",
+  "words": [
+   "a",
+   "alter",
+   "alters",
+   "as",
+   "at",
+   "ate",
+   "halter",
+   "halters",
+   "has",
+   "hat",
+   "hate",
+   "hater",
+   "haters",
+   "hates",
+   "hats"
+  ],
+  "solution": [
+   "halters",
+   "haters",
+   "hates",
+   "hats",
+   "has",
+   "as",
+   "a"
+  ]
+ },
+ "2027-04-22": {
+  "start": "downing",
+  "goal": 1,
+  "band": "medium",
+  "words": [
+   "downing",
+   "i",
+   "in",
+   "owing",
+   "owning",
+   "wig",
+   "win",
+   "wing"
+  ],
+  "solution": [
+   "downing",
+   "owning",
+   "owing",
+   "wing",
+   "win",
+   "in",
+   "i"
+  ]
+ },
+ "2027-04-23": {
+  "start": "coupes",
+  "goal": 2,
+  "band": "hard",
+  "words": [
+   "cop",
+   "cope",
+   "copes",
+   "cops",
+   "coup",
+   "coupe",
+   "coupes",
+   "coups",
+   "cup",
+   "cups",
+   "up",
+   "ups",
+   "us"
+  ],
+  "solution": [
+   "coupes",
+   "coups",
+   "cups",
+   "ups",
+   "us"
+  ]
+ },
+ "2027-04-24": {
+  "start": "sheaves",
+  "goal": 3,
+  "band": "hard",
+  "words": [
+   "eave",
+   "eaves",
+   "eve",
+   "eves",
+   "have",
+   "haves",
+   "heave",
+   "heaves",
+   "save",
+   "saves",
+   "shave",
+   "shaves",
+   "sheave",
+   "sheaves"
+  ],
+  "solution": [
+   "sheaves",
+   "heaves",
+   "eaves",
+   "eves",
+   "eve"
+  ]
+ },
+ "2027-04-25": {
   "start": "pearls",
   "goal": 1,
   "band": "brutal",
@@ -2636,398 +3442,1430 @@
    "a"
   ]
  },
- "2027-03-22": {
-  "start": "glances",
+ "2027-04-26": {
+  "start": "shires",
   "goal": 3,
   "band": "easy",
   "words": [
-   "ace",
-   "aces",
-   "glance",
-   "glances",
-   "lace",
-   "laces",
-   "lance",
-   "lances",
-   "lane",
-   "lanes"
+   "hire",
+   "hires",
+   "ire",
+   "shies",
+   "shire",
+   "shires",
+   "sir",
+   "sire",
+   "sires",
+   "sirs"
   ],
   "solution": [
-   "glances",
-   "lances",
-   "laces",
-   "aces",
-   "ace"
+   "shires",
+   "hires",
+   "hire",
+   "ire"
   ]
  },
- "2027-03-23": {
-  "start": "snorted",
-  "goal": 2,
+ "2027-04-27": {
+  "start": "gloats",
+  "goal": 1,
   "band": "easy",
   "words": [
-   "or",
-   "ore",
-   "snore",
-   "snored",
-   "snorted",
-   "sore",
-   "sorted"
+   "a",
+   "at",
+   "gloat",
+   "gloats",
+   "go",
+   "goat",
+   "goats",
+   "got",
+   "oat",
+   "oats"
   ],
   "solution": [
-   "snorted",
-   "snored",
-   "snore",
-   "sore",
-   "ore",
-   "or"
+   "gloats",
+   "goats",
+   "oats",
+   "oat",
+   "at",
+   "a"
   ]
  },
- "2027-03-24": {
-  "start": "amends",
-  "goal": 2,
-  "band": "medium",
-  "words": [
-   "amen",
-   "amend",
-   "amends",
-   "end",
-   "ends",
-   "me",
-   "men",
-   "mend",
-   "mends"
-  ],
-  "solution": [
-   "amends",
-   "mends",
-   "mend",
-   "men",
-   "me"
-  ]
- },
- "2027-03-25": {
-  "start": "cashed",
-  "goal": 2,
-  "band": "medium",
-  "words": [
-   "ashed",
-   "case",
-   "cased",
-   "cashed",
-   "he",
-   "she",
-   "shed"
-  ],
-  "solution": [
-   "cashed",
-   "ashed",
-   "shed",
-   "she",
-   "he"
-  ]
- },
- "2027-03-26": {
-  "start": "grains",
+ "2027-04-28": {
+  "start": "rowing",
   "goal": 1,
+  "band": "medium",
+  "words": [
+   "i",
+   "in",
+   "owing",
+   "rowing",
+   "wig",
+   "win",
+   "wing"
+  ],
+  "solution": [
+   "rowing",
+   "owing",
+   "wing",
+   "win",
+   "in",
+   "i"
+  ]
+ },
+ "2027-04-29": {
+  "start": "bearding",
+  "goal": 3,
+  "band": "medium",
+  "words": [
+   "baring",
+   "beading",
+   "bearding",
+   "bearing",
+   "big",
+   "brig",
+   "bring",
+   "rig",
+   "ring"
+  ],
+  "solution": [
+   "bearding",
+   "bearing",
+   "baring",
+   "bring",
+   "ring",
+   "rig"
+  ]
+ },
+ "2027-04-30": {
+  "start": "groused",
+  "goal": 2,
   "band": "hard",
+  "words": [
+   "grouse",
+   "groused",
+   "roe",
+   "rose",
+   "rouse",
+   "roused",
+   "rue",
+   "ruse",
+   "us",
+   "use"
+  ],
+  "solution": [
+   "groused",
+   "roused",
+   "rouse",
+   "ruse",
+   "use",
+   "us"
+  ]
+ },
+ "2027-05-01": {
+  "start": "splaying",
+  "goal": 5,
+  "band": "hard",
+  "words": [
+   "laying",
+   "lying",
+   "paying",
+   "playing",
+   "plying",
+   "saying",
+   "slaying",
+   "spaying",
+   "splaying",
+   "spying"
+  ],
+  "solution": [
+   "splaying",
+   "playing",
+   "laying",
+   "lying"
+  ]
+ },
+ "2027-05-02": {
+  "start": "barked",
+  "goal": 2,
+  "band": "brutal",
+  "words": [
+   "are",
+   "bad",
+   "bake",
+   "baked",
+   "bar",
+   "bard",
+   "bare",
+   "bared",
+   "barked",
+   "be",
+   "bed",
+   "bred",
+   "red"
+  ],
+  "solution": [
+   "barked",
+   "bared",
+   "bred",
+   "bed",
+   "be"
+  ]
+ },
+ "2027-05-03": {
+  "start": "failings",
+  "goal": 5,
+  "band": "easy",
+  "words": [
+   "ailing",
+   "failing",
+   "failings",
+   "filing",
+   "filings",
+   "fling",
+   "flings"
+  ],
+  "solution": [
+   "failings",
+   "filings",
+   "flings",
+   "fling"
+  ]
+ },
+ "2027-05-04": {
+  "start": "charts",
+  "goal": 1,
+  "band": "easy",
+  "words": [
+   "a",
+   "art",
+   "arts",
+   "as",
+   "at",
+   "car",
+   "cars",
+   "cart",
+   "carts",
+   "cat",
+   "cats",
+   "char",
+   "chars",
+   "chart",
+   "charts",
+   "chat",
+   "chats",
+   "has",
+   "hat",
+   "hats"
+  ],
+  "solution": [
+   "charts",
+   "carts",
+   "arts",
+   "art",
+   "at",
+   "a"
+  ]
+ },
+ "2027-05-05": {
+  "start": "barker",
+  "goal": 3,
+  "band": "medium",
+  "words": [
+   "are",
+   "bake",
+   "baker",
+   "bar",
+   "bare",
+   "barer",
+   "barker"
+  ],
+  "solution": [
+   "barker",
+   "barer",
+   "bare",
+   "are"
+  ]
+ },
+ "2027-05-06": {
+  "start": "gaping",
+  "goal": 1,
+  "band": "medium",
+  "words": [
+   "aping",
+   "gaping",
+   "i",
+   "in",
+   "pig",
+   "pin",
+   "ping"
+  ],
+  "solution": [
+   "gaping",
+   "aping",
+   "ping",
+   "pin",
+   "in",
+   "i"
+  ]
+ },
+ "2027-05-07": {
+  "start": "couplet",
+  "goal": 2,
+  "band": "hard",
+  "words": [
+   "cop",
+   "cope",
+   "coup",
+   "coupe",
+   "couple",
+   "couplet",
+   "cup",
+   "up"
+  ],
+  "solution": [
+   "couplet",
+   "couple",
+   "coupe",
+   "coup",
+   "cup",
+   "up"
+  ]
+ },
+ "2027-05-08": {
+  "start": "coddled",
+  "goal": 3,
+  "band": "hard",
+  "words": [
+   "cod",
+   "codded",
+   "coddle",
+   "coddled",
+   "code",
+   "coded",
+   "coed",
+   "ode"
+  ],
+  "solution": [
+   "coddled",
+   "codded",
+   "coded",
+   "coed",
+   "cod"
+  ]
+ },
+ "2027-05-09": {
+  "start": "scolds",
+  "goal": 2,
+  "band": "brutal",
+  "words": [
+   "cod",
+   "cods",
+   "cold",
+   "colds",
+   "old",
+   "scold",
+   "scolds",
+   "so",
+   "sod",
+   "sold"
+  ],
+  "solution": [
+   "scolds",
+   "scold",
+   "sold",
+   "sod",
+   "so"
+  ]
+ },
+ "2027-05-10": {
+  "start": "abridge",
+  "goal": 3,
+  "band": "easy",
+  "words": [
+   "abridge",
+   "bid",
+   "bide",
+   "bride",
+   "bridge",
+   "brie",
+   "rid",
+   "ride",
+   "ridge"
+  ],
+  "solution": [
+   "abridge",
+   "bridge",
+   "ridge",
+   "ride",
+   "rid"
+  ]
+ },
+ "2027-05-11": {
+  "start": "swanks",
+  "goal": 1,
+  "band": "easy",
   "words": [
    "a",
    "an",
-   "gain",
-   "gains",
-   "grain",
-   "grains",
-   "grin",
-   "grins",
-   "rain",
-   "rains",
-   "ran"
+   "sank",
+   "swan",
+   "swank",
+   "swanks",
+   "swans",
+   "wan"
   ],
   "solution": [
-   "grains",
-   "rains",
+   "swanks",
+   "swans",
+   "swan",
+   "wan",
+   "an",
+   "a"
+  ]
+ },
+ "2027-05-12": {
+  "start": "agreed",
+  "goal": 3,
+  "band": "medium",
+  "words": [
+   "agree",
+   "agreed",
+   "gee",
+   "geed",
+   "greed",
+   "red",
+   "reed"
+  ],
+  "solution": [
+   "agreed",
+   "greed",
+   "reed",
+   "red"
+  ]
+ },
+ "2027-05-13": {
+  "start": "cracked",
+  "goal": 3,
+  "band": "medium",
+  "words": [
+   "ace",
+   "aced",
+   "cracked",
+   "race",
+   "raced",
+   "racked",
+   "rake",
+   "raked"
+  ],
+  "solution": [
+   "cracked",
+   "racked",
+   "raced",
+   "aced",
+   "ace"
+  ]
+ },
+ "2027-05-14": {
+  "start": "shears",
+  "goal": 2,
+  "band": "hard",
+  "words": [
+   "ear",
+   "ears",
+   "he",
+   "hear",
+   "hears",
+   "her",
+   "hers",
+   "sea",
+   "sear",
+   "sears",
+   "seas",
+   "shear",
+   "shears"
+  ],
+  "solution": [
+   "shears",
+   "hears",
+   "hers",
+   "her",
+   "he"
+  ]
+ },
+ "2027-05-15": {
+  "start": "ascents",
+  "goal": 3,
+  "band": "hard",
+  "words": [
+   "ascent",
+   "ascents",
+   "cent",
+   "cents",
+   "scent",
+   "scents",
+   "sent",
+   "set"
+  ],
+  "solution": [
+   "ascents",
+   "scents",
+   "scent",
+   "sent",
+   "set"
+  ]
+ },
+ "2027-05-16": {
+  "start": "teasers",
+  "goal": 3,
+  "band": "brutal",
+  "words": [
+   "ease",
+   "eases",
+   "taser",
+   "tasers",
+   "tea",
+   "teas",
+   "tease",
+   "teaser",
+   "teasers",
+   "teases"
+  ],
+  "solution": [
+   "teasers",
+   "teases",
+   "tease",
+   "teas",
+   "tea"
+  ]
+ },
+ "2027-05-17": {
+  "start": "strewing",
+  "goal": 1,
+  "band": "easy",
+  "words": [
+   "i",
+   "in",
+   "sewing",
+   "sin",
+   "sing",
+   "stewing",
+   "strewing",
+   "swing",
+   "wig",
+   "win",
+   "wing"
+  ],
+  "solution": [
+   "strewing",
+   "stewing",
+   "sewing",
+   "swing",
+   "wing",
+   "win",
+   "in",
+   "i"
+  ]
+ },
+ "2027-05-18": {
+  "start": "gabbled",
+  "goal": 3,
+  "band": "easy",
+  "words": [
+   "able",
+   "ale",
+   "gabbed",
+   "gabble",
+   "gabbled",
+   "gable",
+   "gabled",
+   "gal",
+   "gale"
+  ],
+  "solution": [
+   "gabbled",
+   "gabled",
+   "gable",
+   "able",
+   "ale"
+  ]
+ },
+ "2027-05-19": {
+  "start": "stands",
+  "goal": 1,
+  "band": "medium",
+  "words": [
+   "a",
+   "an",
+   "and",
+   "sad",
+   "sand",
+   "sands",
+   "stand",
+   "stands"
+  ],
+  "solution": [
+   "stands",
+   "sands",
+   "sand",
+   "and",
+   "an",
+   "a"
+  ]
+ },
+ "2027-05-20": {
+  "start": "bather",
+  "goal": 1,
+  "band": "medium",
+  "words": [
+   "a",
+   "at",
+   "bah",
+   "bat",
+   "bath",
+   "bathe",
+   "bather"
+  ],
+  "solution": [
+   "bather",
+   "bathe",
+   "bath",
+   "bat",
+   "at",
+   "a"
+  ]
+ },
+ "2027-05-21": {
+  "start": "friends",
+  "goal": 1,
+  "band": "hard",
+  "words": [
+   "end",
+   "ends",
+   "fed",
+   "feds",
+   "fen",
+   "fend",
+   "fends",
+   "fens",
+   "fiend",
+   "fiends",
+   "fin",
+   "find",
+   "finds",
+   "fins",
+   "fried",
+   "friend",
+   "friends",
+   "i",
+   "in"
+  ],
+  "solution": [
+   "friends",
+   "fiends",
+   "finds",
+   "fins",
+   "fin",
+   "in",
+   "i"
+  ]
+ },
+ "2027-05-22": {
+  "start": "suppliers",
+  "goal": 5,
+  "band": "hard",
+  "words": [
+   "super",
+   "supper",
+   "supple",
+   "suppler",
+   "supplier",
+   "suppliers",
+   "supplies",
+   "upper"
+  ],
+  "solution": [
+   "suppliers",
+   "supplier",
+   "suppler",
+   "supper",
+   "upper"
+  ]
+ },
+ "2027-05-23": {
+  "start": "balked",
+  "goal": 2,
+  "band": "brutal",
+  "words": [
+   "ale",
+   "bad",
+   "bake",
+   "baked",
+   "bald",
+   "bale",
+   "baled",
+   "balked",
+   "be",
+   "bed",
+   "bled",
+   "led"
+  ],
+  "solution": [
+   "balked",
+   "baled",
+   "bled",
+   "bed",
+   "be"
+  ]
+ },
+ "2027-05-24": {
+  "start": "pushers",
+  "goal": 2,
+  "band": "easy",
+  "words": [
+   "pusher",
+   "pushers",
+   "pushes",
+   "us",
+   "use",
+   "user",
+   "users",
+   "uses",
+   "usher",
+   "ushers"
+  ],
+  "solution": [
+   "pushers",
+   "ushers",
+   "users",
+   "uses",
+   "use",
+   "us"
+  ]
+ },
+ "2027-05-25": {
+  "start": "doings",
+  "goal": 1,
+  "band": "easy",
+  "words": [
+   "dig",
+   "digs",
+   "din",
+   "ding",
+   "dings",
+   "dins",
+   "dis",
+   "doing",
+   "doings",
+   "i",
+   "in",
+   "is"
+  ],
+  "solution": [
+   "doings",
+   "dings",
+   "digs",
+   "dis",
+   "is",
+   "i"
+  ]
+ },
+ "2027-05-26": {
+  "start": "asides",
+  "goal": 3,
+  "band": "medium",
+  "words": [
+   "aid",
+   "aide",
+   "aides",
+   "aside",
+   "asides",
+   "side",
+   "sides"
+  ],
+  "solution": [
+   "asides",
+   "aides",
+   "aide",
+   "aid"
+  ]
+ },
+ "2027-05-27": {
+  "start": "pickled",
+  "goal": 3,
+  "band": "medium",
+  "words": [
+   "picked",
+   "pickle",
+   "pickled",
+   "pie",
+   "pied",
+   "pike",
+   "piked"
+  ],
+  "solution": [
+   "pickled",
+   "picked",
+   "piked",
+   "pied",
+   "pie"
+  ]
+ },
+ "2027-05-28": {
+  "start": "startling",
+  "goal": 1,
+  "band": "hard",
+  "words": [
+   "i",
+   "in",
+   "sin",
+   "sing",
+   "staling",
+   "staring",
+   "starling",
+   "starting",
+   "startling",
+   "stating",
+   "sting",
+   "string"
+  ],
+  "solution": [
+   "startling",
+   "starling",
+   "staring",
+   "string",
+   "sting",
+   "sing",
+   "sin",
+   "in",
+   "i"
+  ]
+ },
+ "2027-05-29": {
+  "start": "shacks",
+  "goal": 3,
+  "band": "hard",
+  "words": [
+   "hack",
+   "hacks",
+   "sac",
+   "sack",
+   "sacks",
+   "sacs",
+   "shack",
+   "shacks"
+  ],
+  "solution": [
+   "shacks",
+   "sacks",
+   "sacs",
+   "sac"
+  ]
+ },
+ "2027-05-30": {
+  "start": "awards",
+  "goal": 1,
+  "band": "brutal",
+  "words": [
+   "a",
+   "ads",
+   "as",
+   "award",
+   "awards",
+   "wad",
+   "wads",
+   "war",
+   "ward",
+   "wards",
+   "wars",
+   "was"
+  ],
+  "solution": [
+   "awards",
+   "wards",
+   "wads",
+   "ads",
+   "as",
+   "a"
+  ]
+ },
+ "2027-05-31": {
+  "start": "batches",
+  "goal": 1,
+  "band": "easy",
+  "words": [
+   "a",
+   "at",
+   "bah",
+   "bat",
+   "batches",
+   "bath",
+   "bathe",
+   "bathes",
+   "baths",
+   "bats"
+  ],
+  "solution": [
+   "batches",
+   "bathes",
+   "baths",
+   "bats",
+   "bat",
+   "at",
+   "a"
+  ]
+ },
+ "2027-06-01": {
+  "start": "linked",
+  "goal": 3,
+  "band": "easy",
+  "words": [
+   "inked",
+   "led",
+   "lid",
+   "lie",
+   "lied",
+   "like",
+   "liked",
+   "line",
+   "lined",
+   "linked"
+  ],
+  "solution": [
+   "linked",
+   "liked",
+   "lied",
+   "led"
+  ]
+ },
+ "2027-06-02": {
+  "start": "chattier",
+  "goal": 1,
+  "band": "medium",
+  "words": [
+   "a",
+   "at",
+   "ate",
+   "cattier",
+   "chatter",
+   "chattier",
+   "hat",
+   "hate",
+   "hater",
+   "hatter"
+  ],
+  "solution": [
+   "chattier",
+   "chatter",
+   "hatter",
+   "hater",
+   "hate",
+   "ate",
+   "at",
+   "a"
+  ]
+ },
+ "2027-06-03": {
+  "start": "strain",
+  "goal": 1,
+  "band": "medium",
+  "words": [
+   "a",
+   "an",
+   "rain",
+   "ran",
+   "stain",
+   "strain",
+   "train"
+  ],
+  "solution": [
+   "strain",
+   "train",
    "rain",
    "ran",
    "an",
    "a"
   ]
  },
- "2027-03-27": {
-  "start": "archers",
-  "goal": 3,
+ "2027-06-04": {
+  "start": "barons",
+  "goal": 1,
   "band": "hard",
+  "words": [
+   "a",
+   "an",
+   "ban",
+   "bans",
+   "bar",
+   "barn",
+   "barns",
+   "baron",
+   "barons",
+   "bars"
+  ],
+  "solution": [
+   "barons",
+   "barns",
+   "bans",
+   "ban",
+   "an",
+   "a"
+  ]
+ },
+ "2027-06-05": {
+  "start": "opined",
+  "goal": 1,
+  "band": "hard",
+  "words": [
+   "i",
+   "in",
+   "opine",
+   "opined",
+   "pie",
+   "pied",
+   "pin",
+   "pine",
+   "pined"
+  ],
+  "solution": [
+   "opined",
+   "pined",
+   "pine",
+   "pin",
+   "in",
+   "i"
+  ]
+ },
+ "2027-06-06": {
+  "start": "threats",
+  "goal": 1,
+  "band": "brutal",
+  "words": [
+   "a",
+   "at",
+   "eat",
+   "eats",
+   "tea",
+   "teas",
+   "teats",
+   "threat",
+   "threats",
+   "treat",
+   "treats"
+  ],
+  "solution": [
+   "threats",
+   "treats",
+   "teats",
+   "eats",
+   "eat",
+   "at",
+   "a"
+  ]
+ },
+ "2027-06-07": {
+  "start": "flours",
+  "goal": 2,
+  "band": "easy",
+  "words": [
+   "flour",
+   "flours",
+   "for",
+   "four",
+   "fours",
+   "fur",
+   "furs",
+   "or",
+   "our",
+   "ours"
+  ],
+  "solution": [
+   "flours",
+   "fours",
+   "ours",
+   "our",
+   "or"
+  ]
+ },
+ "2027-06-08": {
+  "start": "forced",
+  "goal": 2,
+  "band": "easy",
+  "words": [
+   "foe",
+   "for",
+   "force",
+   "forced",
+   "fore",
+   "or",
+   "ore"
+  ],
+  "solution": [
+   "forced",
+   "force",
+   "fore",
+   "ore",
+   "or"
+  ]
+ },
+ "2027-06-09": {
+  "start": "catchers",
+  "goal": 3,
+  "band": "medium",
   "words": [
    "ace",
    "aces",
    "ache",
    "aches",
-   "archer",
-   "archers",
-   "arches"
+   "cache",
+   "caches",
+   "catcher",
+   "catchers",
+   "catches"
   ],
   "solution": [
-   "archers",
-   "arches",
+   "catchers",
+   "catches",
+   "caches",
    "aches",
    "aces",
    "ace"
   ]
  },
- "2027-03-28": {
-  "start": "grapes",
+ "2027-06-10": {
+  "start": "spines",
   "goal": 1,
-  "band": "brutal",
+  "band": "medium",
   "words": [
-   "a",
-   "ape",
-   "apes",
-   "as",
-   "gap",
-   "gape",
-   "gapes",
-   "gaps",
-   "gas",
-   "grape",
-   "grapes"
-  ],
-  "solution": [
-   "grapes",
-   "gapes",
-   "gaps",
-   "gas",
-   "as",
-   "a"
-  ]
- },
- "2027-03-29": {
-  "start": "dinners",
-  "goal": 1,
-  "band": "easy",
-  "words": [
-   "din",
-   "dine",
-   "diner",
-   "diners",
-   "dines",
-   "dinner",
-   "dinners",
-   "dins",
    "i",
    "in",
-   "inner"
+   "pie",
+   "pies",
+   "pin",
+   "pine",
+   "pines",
+   "pins",
+   "sin",
+   "sins",
+   "spies",
+   "spin",
+   "spine",
+   "spines",
+   "spins"
   ],
   "solution": [
-   "dinners",
-   "diners",
-   "dines",
-   "dins",
-   "din",
+   "spines",
+   "pines",
+   "pins",
+   "pin",
    "in",
    "i"
   ]
  },
- "2027-03-30": {
-  "start": "splices",
-  "goal": 3,
-  "band": "easy",
+ "2027-06-11": {
+  "start": "globes",
+  "goal": 2,
+  "band": "hard",
   "words": [
-   "ice",
-   "lice",
-   "lie",
-   "pie",
-   "pies",
-   "slice",
-   "slices",
-   "spice",
-   "spices",
-   "spies",
-   "splice",
-   "splices"
+   "glob",
+   "globe",
+   "globes",
+   "globs",
+   "go",
+   "gob",
+   "gobs",
+   "lob",
+   "lobe",
+   "lobes",
+   "lobs"
   ],
   "solution": [
-   "splices",
-   "slices",
-   "slice",
-   "lice",
-   "ice"
+   "globes",
+   "globs",
+   "gobs",
+   "gob",
+   "go"
   ]
  },
- "2027-03-31": {
-  "start": "gripped",
-  "goal": 3,
-  "band": "medium",
-  "words": [
-   "grip",
-   "gripe",
-   "griped",
-   "gripped",
-   "rip",
-   "ripe",
-   "ripped"
-  ],
-  "solution": [
-   "gripped",
-   "griped",
-   "gripe",
-   "ripe",
-   "rip"
-  ]
- },
- "2027-04-01": {
-  "start": "grasped",
-  "goal": 3,
-  "band": "medium",
-  "words": [
-   "ape",
-   "aped",
-   "gap",
-   "gape",
-   "gaped",
-   "gasped",
-   "grasped",
-   "rasped"
-  ],
-  "solution": [
-   "grasped",
-   "gasped",
-   "gaped",
-   "aped",
-   "ape"
-  ]
- },
- "2027-04-02": {
-  "start": "grasps",
+ "2027-06-12": {
+  "start": "charms",
   "goal": 1,
   "band": "hard",
   "words": [
    "a",
+   "am",
+   "arm",
+   "arms",
    "as",
-   "gap",
-   "gaps",
-   "gas",
-   "gasp",
-   "gasps",
-   "grasp",
-   "grasps",
-   "grass",
-   "rap",
-   "raps",
-   "rasp",
-   "rasps"
+   "car",
+   "cars",
+   "char",
+   "charm",
+   "charms",
+   "chars",
+   "ham",
+   "hams",
+   "harm",
+   "harms",
+   "has"
   ],
   "solution": [
-   "grasps",
-   "gasps",
-   "gaps",
-   "gas",
-   "as",
+   "charms",
+   "harms",
+   "arms",
+   "arm",
+   "am",
    "a"
   ]
  },
- "2027-04-03": {
-  "start": "beards",
+ "2027-06-13": {
+  "start": "tweedy",
   "goal": 2,
-  "band": "hard",
+  "band": "brutal",
   "words": [
-   "bad",
-   "bar",
-   "bard",
-   "bards",
-   "bars",
-   "be",
-   "bead",
-   "beads",
-   "bear",
-   "beard",
-   "beards",
-   "bears",
-   "bed",
-   "beds",
-   "ear",
-   "ears"
+   "tee",
+   "teed",
+   "twee",
+   "tweed",
+   "tweedy",
+   "we",
+   "wee",
+   "weedy"
   ],
   "solution": [
-   "beards",
-   "beads",
-   "beds",
+   "tweedy",
+   "tweed",
+   "twee",
+   "wee",
+   "we"
+  ]
+ },
+ "2027-06-14": {
+  "start": "bellies",
+  "goal": 4,
+  "band": "easy",
+  "words": [
+   "belie",
+   "belies",
+   "bell",
+   "belle",
+   "belles",
+   "bellies",
+   "bells"
+  ],
+  "solution": [
+   "bellies",
+   "belles",
+   "bells",
+   "bell"
+  ]
+ },
+ "2027-06-15": {
+  "start": "swings",
+  "goal": 1,
+  "band": "easy",
+  "words": [
+   "i",
+   "in",
+   "sin",
+   "sing",
+   "sings",
+   "sins",
+   "swigs",
+   "swing",
+   "swings",
+   "wig",
+   "wigs",
+   "win",
+   "wing",
+   "wings",
+   "wins"
+  ],
+  "solution": [
+   "swings",
+   "wings",
+   "wins",
+   "win",
+   "in",
+   "i"
+  ]
+ },
+ "2027-06-16": {
+  "start": "upends",
+  "goal": 3,
+  "band": "medium",
+  "words": [
+   "end",
+   "ends",
+   "pen",
+   "pends",
+   "pens",
+   "upend",
+   "upends"
+  ],
+  "solution": [
+   "upends",
+   "pends",
+   "ends",
+   "end"
+  ]
+ },
+ "2027-06-17": {
+  "start": "barking",
+  "goal": 3,
+  "band": "medium",
+  "words": [
+   "baking",
+   "baring",
+   "barking",
+   "big",
+   "brig",
+   "bring",
+   "rig",
+   "ring"
+  ],
+  "solution": [
+   "barking",
+   "baring",
+   "bring",
+   "ring",
+   "rig"
+  ]
+ },
+ "2027-06-18": {
+  "start": "swarms",
+  "goal": 1,
+  "band": "hard",
+  "words": [
+   "a",
+   "am",
+   "arm",
+   "arms",
+   "as",
+   "swam",
+   "swarm",
+   "swarms",
+   "war",
+   "warm",
+   "warms",
+   "wars",
+   "was"
+  ],
+  "solution": [
+   "swarms",
+   "warms",
+   "arms",
+   "arm",
+   "am",
+   "a"
+  ]
+ },
+ "2027-06-19": {
+  "start": "bloats",
+  "goal": 1,
+  "band": "hard",
+  "words": [
+   "a",
+   "at",
+   "bat",
+   "bats",
+   "bloat",
+   "bloats",
+   "blot",
+   "blots",
+   "boa",
+   "boas",
+   "boat",
+   "boats",
+   "lot",
+   "lots",
+   "oat",
+   "oats"
+  ],
+  "solution": [
+   "bloats",
+   "boats",
+   "oats",
+   "oat",
+   "at",
+   "a"
+  ]
+ },
+ "2027-06-20": {
+  "start": "bailed",
+  "goal": 2,
+  "band": "brutal",
+  "words": [
+   "ailed",
+   "ale",
+   "bad",
+   "bailed",
+   "bald",
+   "bale",
+   "baled",
+   "be",
+   "bed",
+   "bled",
+   "led"
+  ],
+  "solution": [
+   "bailed",
+   "baled",
+   "bled",
    "bed",
    "be"
   ]
  },
- "2027-04-04": {
-  "start": "glades",
-  "goal": 1,
-  "band": "brutal",
-  "words": [
-   "a",
-   "ads",
-   "as",
-   "glad",
-   "glade",
-   "glades",
-   "glads",
-   "lad",
-   "lads"
-  ],
-  "solution": [
-   "glades",
-   "glads",
-   "lads",
-   "ads",
-   "as",
-   "a"
-  ]
- },
- "2027-04-05": {
-  "start": "lounged",
-  "goal": 3,
+ "2027-06-21": {
+  "start": "droves",
+  "goal": 2,
   "band": "easy",
   "words": [
-   "longed",
-   "lounge",
-   "lounged",
-   "lug",
-   "lung",
-   "lunge",
-   "lunged"
+   "do",
+   "doe",
+   "does",
+   "dos",
+   "dove",
+   "doves",
+   "drove",
+   "droves",
+   "roe",
+   "roes",
+   "rove",
+   "roves"
   ],
   "solution": [
-   "lounged",
-   "lunged",
-   "lunge",
-   "lung",
-   "lug"
+   "droves",
+   "doves",
+   "does",
+   "dos",
+   "do"
   ]
  },
- "2027-04-06": {
-  "start": "hearth",
+ "2027-06-22": {
+  "start": "scampi",
   "goal": 1,
   "band": "easy",
   "words": [
    "a",
-   "at",
-   "ear",
-   "earth",
-   "eat",
-   "hat",
-   "he",
-   "hear",
-   "heart",
-   "hearth",
-   "heat",
-   "heath",
-   "her"
+   "am",
+   "amp",
+   "cam",
+   "camp",
+   "cap",
+   "scam",
+   "scamp",
+   "scampi"
   ],
   "solution": [
-   "hearth",
-   "heath",
-   "heat",
-   "eat",
-   "at",
+   "scampi",
+   "scamp",
+   "camp",
+   "amp",
+   "am",
    "a"
   ]
  },
- "2027-04-07": {
+ "2027-06-23": {
   "start": "touted",
   "goal": 2,
   "band": "medium",
@@ -3049,75 +4887,255 @@
    "to"
   ]
  },
- "2027-04-08": {
-  "start": "bustled",
-  "goal": 2,
+ "2027-06-24": {
+  "start": "shames",
+  "goal": 1,
   "band": "medium",
   "words": [
-   "bused",
-   "busted",
-   "bustle",
-   "bustled",
-   "us",
-   "use",
-   "used"
+   "a",
+   "am",
+   "as",
+   "ham",
+   "hams",
+   "has",
+   "same",
+   "sames",
+   "sham",
+   "shame",
+   "shames",
+   "shams"
   ],
   "solution": [
-   "bustled",
-   "busted",
-   "bused",
-   "used",
-   "use",
-   "us"
+   "shames",
+   "shams",
+   "hams",
+   "has",
+   "as",
+   "a"
   ]
  },
- "2027-04-09": {
-  "start": "corded",
-  "goal": 2,
-  "band": "hard",
-  "words": [
-   "cod",
-   "code",
-   "coded",
-   "cord",
-   "corded",
-   "core",
-   "cored",
-   "ode",
-   "or",
-   "ore"
-  ],
-  "solution": [
-   "corded",
-   "cored",
-   "core",
-   "ore",
-   "or"
-  ]
- },
- "2027-04-10": {
-  "start": "trapped",
+ "2027-06-25": {
+  "start": "slicker",
   "goal": 3,
   "band": "hard",
   "words": [
-   "ape",
-   "aped",
-   "rapped",
-   "tap",
-   "tape",
-   "taped",
-   "tapped",
-   "trapped"
+   "ice",
+   "lice",
+   "lie",
+   "sicker",
+   "slice",
+   "slicer",
+   "slicker",
+   "slier"
   ],
   "solution": [
-   "trapped",
-   "tapped",
-   "taped",
-   "aped",
-   "ape"
+   "slicker",
+   "slicer",
+   "slice",
+   "lice",
+   "ice"
   ]
  },
- "2027-04-11": {
+ "2027-06-26": {
+  "start": "flatters",
+  "goal": 1,
+  "band": "hard",
+  "words": [
+   "a",
+   "at",
+   "ate",
+   "fatter",
+   "flatter",
+   "flatters",
+   "late",
+   "later",
+   "latte",
+   "latter"
+  ],
+  "solution": [
+   "flatters",
+   "flatter",
+   "latter",
+   "later",
+   "late",
+   "ate",
+   "at",
+   "a"
+  ]
+ },
+ "2027-06-27": {
+  "start": "tarots",
+  "goal": 1,
+  "band": "brutal",
+  "words": [
+   "a",
+   "art",
+   "arts",
+   "at",
+   "rot",
+   "rots",
+   "tar",
+   "taro",
+   "taros",
+   "tarot",
+   "tarots",
+   "tars",
+   "tart",
+   "tarts",
+   "to",
+   "tot",
+   "tots",
+   "trot",
+   "trots"
+  ],
+  "solution": [
+   "tarots",
+   "tarts",
+   "arts",
+   "art",
+   "at",
+   "a"
+  ]
+ },
+ "2027-06-28": {
+  "start": "rovers",
+  "goal": 3,
+  "band": "easy",
+  "words": [
+   "over",
+   "overs",
+   "roe",
+   "roes",
+   "rove",
+   "rover",
+   "rovers",
+   "roves"
+  ],
+  "solution": [
+   "rovers",
+   "roves",
+   "roes",
+   "roe"
+  ]
+ },
+ "2027-06-29": {
+  "start": "islanders",
+  "goal": 4,
+  "band": "easy",
+  "words": [
+   "islander",
+   "islanders",
+   "lander",
+   "sander",
+   "sanders",
+   "sane",
+   "saner",
+   "slander",
+   "slanders"
+  ],
+  "solution": [
+   "islanders",
+   "slanders",
+   "sanders",
+   "sander",
+   "saner",
+   "sane"
+  ]
+ },
+ "2027-06-30": {
+  "start": "meowed",
+  "goal": 2,
+  "band": "medium",
+  "words": [
+   "meowed",
+   "mewed",
+   "mowed",
+   "owe",
+   "owed",
+   "we",
+   "wed"
+  ],
+  "solution": [
+   "meowed",
+   "mowed",
+   "owed",
+   "wed",
+   "we"
+  ]
+ },
+ "2027-07-01": {
+  "start": "swatches",
+  "goal": 1,
+  "band": "medium",
+  "words": [
+   "a",
+   "at",
+   "sat",
+   "swat",
+   "swatches",
+   "swath",
+   "swathe",
+   "swathes",
+   "swaths",
+   "swats",
+   "watches"
+  ],
+  "solution": [
+   "swatches",
+   "swathes",
+   "swaths",
+   "swats",
+   "swat",
+   "sat",
+   "at",
+   "a"
+  ]
+ },
+ "2027-07-02": {
+  "start": "stolid",
+  "goal": 2,
+  "band": "hard",
+  "words": [
+   "lid",
+   "old",
+   "slid",
+   "so",
+   "sod",
+   "sold",
+   "solid",
+   "stolid"
+  ],
+  "solution": [
+   "stolid",
+   "solid",
+   "sold",
+   "sod",
+   "so"
+  ]
+ },
+ "2027-07-03": {
+  "start": "dozing",
+  "goal": 1,
+  "band": "hard",
+  "words": [
+   "dig",
+   "din",
+   "ding",
+   "doing",
+   "dozing",
+   "i",
+   "in"
+  ],
+  "solution": [
+   "dozing",
+   "doing",
+   "ding",
+   "din",
+   "in",
+   "i"
+  ]
+ },
+ "2027-07-04": {
   "start": "spears",
   "goal": 1,
   "band": "brutal",
@@ -3153,106 +5171,935 @@
    "a"
   ]
  },
- "2027-04-12": {
-  "start": "howled",
-  "goal": 2,
-  "band": "easy",
-  "words": [
-   "he",
-   "hoe",
-   "hoed",
-   "hold",
-   "hole",
-   "holed",
-   "howled",
-   "old"
-  ],
-  "solution": [
-   "howled",
-   "holed",
-   "hoed",
-   "hoe",
-   "he"
-  ]
- },
- "2027-04-13": {
-  "start": "brushing",
+ "2027-07-05": {
+  "start": "spawns",
   "goal": 1,
   "band": "easy",
   "words": [
-   "brushing",
-   "bushing",
-   "busing",
-   "i",
-   "in",
-   "rushing",
-   "sin",
-   "sing",
-   "using"
+   "a",
+   "an",
+   "as",
+   "pan",
+   "pans",
+   "pas",
+   "paw",
+   "pawn",
+   "pawns",
+   "paws",
+   "spa",
+   "span",
+   "spans",
+   "spas",
+   "spawn",
+   "spawns"
   ],
   "solution": [
-   "brushing",
-   "bushing",
-   "busing",
-   "using",
-   "sing",
-   "sin",
-   "in",
-   "i"
+   "spawns",
+   "pawns",
+   "pans",
+   "pas",
+   "as",
+   "a"
   ]
  },
- "2027-04-14": {
-  "start": "crater",
+ "2027-07-06": {
+  "start": "swamps",
+  "goal": 3,
+  "band": "easy",
+  "words": [
+   "sap",
+   "saps",
+   "swam",
+   "swamp",
+   "swamps",
+   "swap",
+   "swaps"
+  ],
+  "solution": [
+   "swamps",
+   "swaps",
+   "saps",
+   "sap"
+  ]
+ },
+ "2027-07-07": {
+  "start": "castes",
   "goal": 1,
   "band": "medium",
   "words": [
    "a",
    "at",
-   "ate",
-   "cater",
-   "crate",
-   "crater",
-   "rat",
-   "rate"
+   "case",
+   "cases",
+   "cast",
+   "caste",
+   "castes",
+   "casts",
+   "cat",
+   "cats"
   ],
   "solution": [
-   "crater",
-   "crate",
-   "rate",
+   "castes",
+   "casts",
+   "cats",
+   "cat",
+   "at",
+   "a"
+  ]
+ },
+ "2027-07-08": {
+  "start": "halves",
+  "goal": 3,
+  "band": "medium",
+  "words": [
+   "ale",
+   "ales",
+   "hale",
+   "hales",
+   "halve",
+   "halves",
+   "have",
+   "haves"
+  ],
+  "solution": [
+   "halves",
+   "hales",
+   "ales",
+   "ale"
+  ]
+ },
+ "2027-07-09": {
+  "start": "foiled",
+  "goal": 3,
+  "band": "hard",
+  "words": [
+   "fed",
+   "file",
+   "filed",
+   "fled",
+   "foiled",
+   "led",
+   "oiled"
+  ],
+  "solution": [
+   "foiled",
+   "filed",
+   "fled",
+   "led"
+  ]
+ },
+ "2027-07-10": {
+  "start": "spurns",
+  "goal": 3,
+  "band": "hard",
+  "words": [
+   "pun",
+   "spun",
+   "spur",
+   "spurn",
+   "spurns",
+   "spurs",
+   "sun"
+  ],
+  "solution": [
+   "spurns",
+   "spurn",
+   "spun",
+   "pun"
+  ]
+ },
+ "2027-07-11": {
+  "start": "starts",
+  "goal": 1,
+  "band": "brutal",
+  "words": [
+   "a",
+   "art",
+   "arts",
+   "at",
+   "star",
+   "stars",
+   "start",
+   "starts",
+   "stats",
+   "tar",
+   "tars",
+   "tart",
+   "tarts"
+  ],
+  "solution": [
+   "starts",
+   "tarts",
+   "arts",
+   "art",
+   "at",
+   "a"
+  ]
+ },
+ "2027-07-12": {
+  "start": "brindled",
+  "goal": 3,
+  "band": "easy",
+  "words": [
+   "bid",
+   "bide",
+   "bride",
+   "bridle",
+   "bridled",
+   "brie",
+   "brindled",
+   "rid",
+   "ride"
+  ],
+  "solution": [
+   "brindled",
+   "bridled",
+   "bridle",
+   "bride",
+   "ride",
+   "rid"
+  ]
+ },
+ "2027-07-13": {
+  "start": "scoots",
+  "goal": 3,
+  "band": "easy",
+  "words": [
+   "coo",
+   "coos",
+   "coot",
+   "coots",
+   "cot",
+   "cots",
+   "scoot",
+   "scoots",
+   "soot"
+  ],
+  "solution": [
+   "scoots",
+   "coots",
+   "cots",
+   "cot"
+  ]
+ },
+ "2027-07-14": {
+  "start": "kneels",
+  "goal": 3,
+  "band": "medium",
+  "words": [
+   "eel",
+   "eels",
+   "keel",
+   "keels",
+   "knee",
+   "kneel",
+   "kneels",
+   "knees"
+  ],
+  "solution": [
+   "kneels",
+   "keels",
+   "eels",
+   "eel"
+  ]
+ },
+ "2027-07-15": {
+  "start": "hearth",
+  "goal": 1,
+  "band": "medium",
+  "words": [
+   "a",
+   "at",
+   "ear",
+   "earth",
+   "eat",
+   "hat",
+   "he",
+   "hear",
+   "heart",
+   "hearth",
+   "heat",
+   "heath",
+   "her"
+  ],
+  "solution": [
+   "hearth",
+   "heath",
+   "heat",
+   "eat",
+   "at",
+   "a"
+  ]
+ },
+ "2027-07-16": {
+  "start": "minuted",
+  "goal": 3,
+  "band": "hard",
+  "words": [
+   "mid",
+   "mind",
+   "mine",
+   "mined",
+   "minted",
+   "minute",
+   "minuted"
+  ],
+  "solution": [
+   "minuted",
+   "minted",
+   "mined",
+   "mind",
+   "mid"
+  ]
+ },
+ "2027-07-17": {
+  "start": "stacks",
+  "goal": 3,
+  "band": "hard",
+  "words": [
+   "sac",
+   "sack",
+   "sacks",
+   "sacs",
+   "stack",
+   "stacks",
+   "tack",
+   "tacks"
+  ],
+  "solution": [
+   "stacks",
+   "sacks",
+   "sacs",
+   "sac"
+  ]
+ },
+ "2027-07-18": {
+  "start": "petals",
+  "goal": 1,
+  "band": "brutal",
+  "words": [
+   "a",
+   "as",
+   "pal",
+   "pals",
+   "pas",
+   "pea",
+   "peal",
+   "peals",
+   "peas",
+   "petal",
+   "petals"
+  ],
+  "solution": [
+   "petals",
+   "peals",
+   "pals",
+   "pas",
+   "as",
+   "a"
+  ]
+ },
+ "2027-07-19": {
+  "start": "clasps",
+  "goal": 3,
+  "band": "easy",
+  "words": [
+   "cap",
+   "caps",
+   "clap",
+   "claps",
+   "clasp",
+   "clasps",
+   "class",
+   "lap",
+   "laps",
+   "lass"
+  ],
+  "solution": [
+   "clasps",
+   "claps",
+   "laps",
+   "lap"
+  ]
+ },
+ "2027-07-20": {
+  "start": "fortes",
+  "goal": 2,
+  "band": "easy",
+  "words": [
+   "foe",
+   "foes",
+   "for",
+   "fore",
+   "fores",
+   "fort",
+   "forte",
+   "fortes",
+   "forts",
+   "or",
+   "ore",
+   "ores"
+  ],
+  "solution": [
+   "fortes",
+   "fores",
+   "ores",
+   "ore",
+   "or"
+  ]
+ },
+ "2027-07-21": {
+  "start": "tracking",
+  "goal": 5,
+  "band": "medium",
+  "words": [
+   "acing",
+   "racing",
+   "racking",
+   "raking",
+   "tacking",
+   "taking",
+   "tracing",
+   "tracking"
+  ],
+  "solution": [
+   "tracking",
+   "racking",
+   "racing",
+   "acing"
+  ]
+ },
+ "2027-07-22": {
+  "start": "proofs",
+  "goal": 3,
+  "band": "medium",
+  "words": [
+   "pro",
+   "prof",
+   "profs",
+   "proof",
+   "proofs",
+   "pros",
+   "roof",
+   "roofs"
+  ],
+  "solution": [
+   "proofs",
+   "profs",
+   "pros",
+   "pro"
+  ]
+ },
+ "2027-07-23": {
+  "start": "batched",
+  "goal": 1,
+  "band": "hard",
+  "words": [
+   "a",
+   "at",
+   "bah",
+   "bat",
+   "batched",
+   "bath",
+   "bathe",
+   "bathed"
+  ],
+  "solution": [
+   "batched",
+   "bathed",
+   "bathe",
+   "bath",
+   "bat",
+   "at",
+   "a"
+  ]
+ },
+ "2027-07-24": {
+  "start": "plowing",
+  "goal": 1,
+  "band": "hard",
+  "words": [
+   "i",
+   "in",
+   "lowing",
+   "owing",
+   "plowing",
+   "wig",
+   "win",
+   "wing"
+  ],
+  "solution": [
+   "plowing",
+   "lowing",
+   "owing",
+   "wing",
+   "win",
+   "in",
+   "i"
+  ]
+ },
+ "2027-07-25": {
+  "start": "brawled",
+  "goal": 2,
+  "band": "brutal",
+  "words": [
+   "ale",
+   "bad",
+   "bald",
+   "bale",
+   "baled",
+   "bawled",
+   "be",
+   "bed",
+   "bled",
+   "brawled",
+   "led"
+  ],
+  "solution": [
+   "brawled",
+   "bawled",
+   "baled",
+   "bled",
+   "bed",
+   "be"
+  ]
+ },
+ "2027-07-26": {
+  "start": "splices",
+  "goal": 3,
+  "band": "easy",
+  "words": [
+   "ice",
+   "lice",
+   "lie",
+   "pie",
+   "pies",
+   "slice",
+   "slices",
+   "spice",
+   "spices",
+   "spies",
+   "splice",
+   "splices"
+  ],
+  "solution": [
+   "splices",
+   "slices",
+   "slice",
+   "lice",
+   "ice"
+  ]
+ },
+ "2027-07-27": {
+  "start": "clouds",
+  "goal": 3,
+  "band": "easy",
+  "words": [
+   "clod",
+   "clods",
+   "cloud",
+   "clouds",
+   "cod",
+   "cods",
+   "loud"
+  ],
+  "solution": [
+   "clouds",
+   "clods",
+   "cods",
+   "cod"
+  ]
+ },
+ "2027-07-28": {
+  "start": "writers",
+  "goal": 1,
+  "band": "medium",
+  "words": [
+   "i",
+   "is",
+   "it",
+   "its",
+   "rite",
+   "rites",
+   "wit",
+   "wits",
+   "writ",
+   "write",
+   "writer",
+   "writers",
+   "writes",
+   "writs"
+  ],
+  "solution": [
+   "writers",
+   "writes",
+   "writs",
+   "wits",
+   "its",
+   "is",
+   "i"
+  ]
+ },
+ "2027-07-29": {
+  "start": "bushels",
+  "goal": 2,
+  "band": "medium",
+  "words": [
+   "buses",
+   "bushel",
+   "bushels",
+   "bushes",
+   "us",
+   "use",
+   "uses"
+  ],
+  "solution": [
+   "bushels",
+   "bushes",
+   "buses",
+   "uses",
+   "use",
+   "us"
+  ]
+ },
+ "2027-07-30": {
+  "start": "blushes",
+  "goal": 2,
+  "band": "hard",
+  "words": [
+   "blushes",
+   "buses",
+   "bushes",
+   "lushes",
+   "us",
+   "use",
+   "uses"
+  ],
+  "solution": [
+   "blushes",
+   "bushes",
+   "buses",
+   "uses",
+   "use",
+   "us"
+  ]
+ },
+ "2027-07-31": {
+  "start": "slumps",
+  "goal": 3,
+  "band": "hard",
+  "words": [
+   "lump",
+   "lumps",
+   "slum",
+   "slump",
+   "slumps",
+   "slums",
+   "sum",
+   "sums"
+  ],
+  "solution": [
+   "slumps",
+   "slums",
+   "sums",
+   "sum"
+  ]
+ },
+ "2027-08-01": {
+  "start": "corded",
+  "goal": 2,
+  "band": "brutal",
+  "words": [
+   "cod",
+   "code",
+   "coded",
+   "coed",
+   "cord",
+   "corded",
+   "core",
+   "cored",
+   "ode",
+   "or",
+   "ore"
+  ],
+  "solution": [
+   "corded",
+   "cored",
+   "core",
+   "ore",
+   "or"
+  ]
+ },
+ "2027-08-02": {
+  "start": "brushes",
+  "goal": 2,
+  "band": "easy",
+  "words": [
+   "brushes",
+   "buses",
+   "bushes",
+   "rue",
+   "rues",
+   "ruse",
+   "ruses",
+   "rushes",
+   "us",
+   "use",
+   "uses"
+  ],
+  "solution": [
+   "brushes",
+   "rushes",
+   "ruses",
+   "uses",
+   "use",
+   "us"
+  ]
+ },
+ "2027-08-03": {
+  "start": "partly",
+  "goal": 1,
+  "band": "easy",
+  "words": [
+   "a",
+   "art",
+   "arty",
+   "at",
+   "par",
+   "part",
+   "partly",
+   "party",
+   "pat"
+  ],
+  "solution": [
+   "partly",
+   "party",
+   "arty",
+   "art",
+   "at",
+   "a"
+  ]
+ },
+ "2027-08-04": {
+  "start": "hatreds",
+  "goal": 1,
+  "band": "medium",
+  "words": [
+   "a",
+   "are",
+   "at",
+   "ate",
+   "had",
+   "hard",
+   "hare",
+   "hared",
+   "hat",
+   "hate",
+   "hated",
+   "hatred",
+   "hatreds"
+  ],
+  "solution": [
+   "hatreds",
+   "hatred",
+   "hated",
+   "hate",
    "ate",
    "at",
    "a"
   ]
  },
- "2027-04-15": {
-  "start": "shorted",
-  "goal": 2,
+ "2027-08-05": {
+  "start": "bowling",
+  "goal": 1,
   "band": "medium",
   "words": [
-   "he",
-   "hoe",
-   "or",
-   "ore",
-   "she",
-   "shed",
-   "shoe",
-   "shore",
-   "shored",
-   "shorted",
-   "shred",
-   "sore",
-   "sorted"
+   "bowing",
+   "bowling",
+   "i",
+   "in",
+   "owing",
+   "wig",
+   "win",
+   "wing"
   ],
   "solution": [
-   "shorted",
-   "shored",
-   "shred",
-   "shed",
-   "she",
-   "he"
+   "bowling",
+   "bowing",
+   "owing",
+   "wing",
+   "win",
+   "in",
+   "i"
   ]
  },
- "2027-04-16": {
+ "2027-08-06": {
+  "start": "blinds",
+  "goal": 1,
+  "band": "hard",
+  "words": [
+   "bid",
+   "bids",
+   "bin",
+   "bind",
+   "binds",
+   "bins",
+   "blind",
+   "blinds",
+   "i",
+   "in"
+  ],
+  "solution": [
+   "blinds",
+   "binds",
+   "bins",
+   "bin",
+   "in",
+   "i"
+  ]
+ },
+ "2027-08-07": {
+  "start": "smites",
+  "goal": 1,
+  "band": "hard",
+  "words": [
+   "i",
+   "is",
+   "it",
+   "its",
+   "mite",
+   "mites",
+   "sit",
+   "site",
+   "sites",
+   "sits",
+   "smite",
+   "smites"
+  ],
+  "solution": [
+   "smites",
+   "sites",
+   "sits",
+   "its",
+   "is",
+   "i"
+  ]
+ },
+ "2027-08-08": {
+  "start": "sparse",
+  "goal": 1,
+  "band": "brutal",
+  "words": [
+   "a",
+   "are",
+   "as",
+   "par",
+   "pare",
+   "parse",
+   "pas",
+   "spa",
+   "spar",
+   "spare",
+   "spars",
+   "sparse",
+   "spas"
+  ],
+  "solution": [
+   "sparse",
+   "spars",
+   "spas",
+   "pas",
+   "as",
+   "a"
+  ]
+ },
+ "2027-08-09": {
+  "start": "replays",
+  "goal": 4,
+  "band": "easy",
+  "words": [
+   "relay",
+   "relays",
+   "rely",
+   "repay",
+   "repays",
+   "replay",
+   "replays",
+   "reply"
+  ],
+  "solution": [
+   "replays",
+   "relays",
+   "relay",
+   "rely"
+  ]
+ },
+ "2027-08-10": {
+  "start": "mainly",
+  "goal": 1,
+  "band": "easy",
+  "words": [
+   "a",
+   "an",
+   "any",
+   "mainly",
+   "man",
+   "manly",
+   "many",
+   "may",
+   "my"
+  ],
+  "solution": [
+   "mainly",
+   "manly",
+   "many",
+   "any",
+   "an",
+   "a"
+  ]
+ },
+ "2027-08-11": {
+  "start": "harmed",
+  "goal": 3,
+  "band": "medium",
+  "words": [
+   "are",
+   "armed",
+   "had",
+   "hard",
+   "hare",
+   "hared",
+   "harmed"
+  ],
+  "solution": [
+   "harmed",
+   "hared",
+   "hard",
+   "had"
+  ]
+ },
+ "2027-08-12": {
+  "start": "brooms",
+  "goal": 3,
+  "band": "medium",
+  "words": [
+   "boo",
+   "boom",
+   "booms",
+   "boos",
+   "broom",
+   "brooms",
+   "room",
+   "rooms"
+  ],
+  "solution": [
+   "brooms",
+   "booms",
+   "boos",
+   "boo"
+  ]
+ },
+ "2027-08-13": {
   "start": "beasts",
   "goal": 1,
   "band": "hard",
@@ -3283,82 +6130,172 @@
    "a"
   ]
  },
- "2027-04-17": {
-  "start": "trailed",
+ "2027-08-14": {
+  "start": "fencers",
   "goal": 3,
   "band": "hard",
   "words": [
-   "ailed",
-   "railed",
-   "rile",
-   "riled",
-   "tailed",
-   "tie",
-   "tied",
-   "tile",
-   "tiled",
-   "trailed"
+   "feces",
+   "fee",
+   "fees",
+   "fence",
+   "fencer",
+   "fencers",
+   "fences"
   ],
   "solution": [
-   "trailed",
-   "tailed",
-   "tiled",
-   "tied",
-   "tie"
+   "fencers",
+   "fences",
+   "feces",
+   "fees",
+   "fee"
   ]
  },
- "2027-04-18": {
-  "start": "sprays",
+ "2027-08-15": {
+  "start": "wanders",
   "goal": 1,
   "band": "brutal",
   "words": [
    "a",
+   "ads",
    "as",
-   "pas",
-   "pay",
-   "pays",
-   "pray",
-   "prays",
-   "pry",
-   "ray",
-   "rays",
-   "spray",
-   "sprays",
-   "spry",
-   "spy"
+   "wad",
+   "wade",
+   "wader",
+   "waders",
+   "wades",
+   "wads",
+   "wander",
+   "wanders",
+   "was"
   ],
   "solution": [
-   "sprays",
-   "prays",
-   "pays",
-   "pas",
+   "wanders",
+   "waders",
+   "wades",
+   "wads",
+   "ads",
    "as",
    "a"
   ]
  },
- "2027-04-19": {
-  "start": "spines",
+ "2027-08-16": {
+  "start": "forces",
+  "goal": 2,
+  "band": "easy",
+  "words": [
+   "foe",
+   "foes",
+   "for",
+   "force",
+   "forces",
+   "fore",
+   "fores",
+   "or",
+   "ore",
+   "ores"
+  ],
+  "solution": [
+   "forces",
+   "fores",
+   "ores",
+   "ore",
+   "or"
+  ]
+ },
+ "2027-08-17": {
+  "start": "brushing",
   "goal": 1,
   "band": "easy",
   "words": [
+   "brushing",
+   "bushing",
+   "busing",
    "i",
    "in",
+   "rushing",
+   "sin",
+   "sing",
+   "using"
+  ],
+  "solution": [
+   "brushing",
+   "bushing",
+   "busing",
+   "using",
+   "sing",
+   "sin",
+   "in",
+   "i"
+  ]
+ },
+ "2027-08-18": {
+  "start": "stripped",
+  "goal": 3,
+  "band": "medium",
+  "words": [
+   "rip",
+   "ripe",
+   "ripped",
+   "strip",
+   "stripe",
+   "striped",
+   "stripped",
+   "tip",
+   "tipped",
+   "trip",
+   "tripe",
+   "tripped"
+  ],
+  "solution": [
+   "stripped",
+   "striped",
+   "stripe",
+   "tripe",
+   "ripe",
+   "rip"
+  ]
+ },
+ "2027-08-19": {
+  "start": "brushed",
+  "goal": 2,
+  "band": "medium",
+  "words": [
+   "brushed",
+   "bused",
+   "bushed",
+   "rushed",
+   "us",
+   "use",
+   "used"
+  ],
+  "solution": [
+   "brushed",
+   "bushed",
+   "bused",
+   "used",
+   "use",
+   "us"
+  ]
+ },
+ "2027-08-20": {
+  "start": "opines",
+  "goal": 1,
+  "band": "hard",
+  "words": [
+   "i",
+   "in",
+   "opine",
+   "opines",
    "pie",
    "pies",
    "pin",
    "pine",
    "pines",
-   "pins",
-   "sin",
-   "sins",
-   "spies",
-   "spin",
-   "spine",
-   "spines",
-   "spins"
+   "pins"
   ],
   "solution": [
-   "spines",
+   "opines",
    "pines",
    "pins",
    "pin",
@@ -3366,55 +6303,176 @@
    "i"
   ]
  },
- "2027-04-20": {
-  "start": "charmed",
-  "goal": 3,
+ "2027-08-21": {
+  "start": "breads",
+  "goal": 2,
+  "band": "hard",
+  "words": [
+   "bad",
+   "be",
+   "bead",
+   "beads",
+   "bed",
+   "beds",
+   "bread",
+   "breads",
+   "bred",
+   "read",
+   "reads",
+   "red",
+   "reds"
+  ],
+  "solution": [
+   "breads",
+   "beads",
+   "beds",
+   "bed",
+   "be"
+  ]
+ },
+ "2027-08-22": {
+  "start": "psalms",
+  "goal": 1,
+  "band": "brutal",
+  "words": [
+   "a",
+   "alms",
+   "as",
+   "pal",
+   "palm",
+   "palms",
+   "pals",
+   "pas",
+   "psalm",
+   "psalms"
+  ],
+  "solution": [
+   "psalms",
+   "palms",
+   "pals",
+   "pas",
+   "as",
+   "a"
+  ]
+ },
+ "2027-08-23": {
+  "start": "forage",
+  "goal": 2,
   "band": "easy",
   "words": [
-   "are",
-   "armed",
-   "charmed",
-   "had",
-   "hard",
-   "hare",
-   "hared",
-   "harmed"
+   "foe",
+   "for",
+   "forage",
+   "fore",
+   "forge",
+   "or",
+   "ore"
   ],
   "solution": [
-   "charmed",
-   "harmed",
-   "hared",
-   "hard",
-   "had"
+   "forage",
+   "forge",
+   "fore",
+   "ore",
+   "or"
   ]
  },
- "2027-04-21": {
-  "start": "refused",
-  "goal": 2,
+ "2027-08-24": {
+  "start": "riffled",
+  "goal": 4,
+  "band": "easy",
+  "words": [
+   "rife",
+   "riffed",
+   "riffle",
+   "riffled",
+   "rifle",
+   "rifled",
+   "rile",
+   "riled"
+  ],
+  "solution": [
+   "riffled",
+   "rifled",
+   "riled",
+   "rile"
+  ]
+ },
+ "2027-08-25": {
+  "start": "yeasts",
+  "goal": 1,
   "band": "medium",
   "words": [
-   "refuse",
-   "refused",
-   "reuse",
-   "reused",
-   "rue",
-   "ruse",
-   "us",
-   "use"
+   "a",
+   "at",
+   "east",
+   "eat",
+   "yea",
+   "yeas",
+   "yeast",
+   "yeasts",
+   "yes"
   ],
   "solution": [
-   "refused",
-   "reused",
-   "reuse",
-   "ruse",
-   "use",
-   "us"
+   "yeasts",
+   "yeast",
+   "east",
+   "eat",
+   "at",
+   "a"
   ]
  },
- "2027-04-22": {
-  "start": "sparkled",
+ "2027-08-26": {
+  "start": "blacked",
   "goal": 3,
   "band": "medium",
+  "words": [
+   "ace",
+   "aced",
+   "backed",
+   "bake",
+   "baked",
+   "blacked",
+   "lace",
+   "laced",
+   "lacked"
+  ],
+  "solution": [
+   "blacked",
+   "lacked",
+   "laced",
+   "aced",
+   "ace"
+  ]
+ },
+ "2027-08-27": {
+  "start": "twangs",
+  "goal": 1,
+  "band": "hard",
+  "words": [
+   "a",
+   "an",
+   "tag",
+   "tags",
+   "tan",
+   "tang",
+   "tangs",
+   "tans",
+   "twang",
+   "twangs"
+  ],
+  "solution": [
+   "twangs",
+   "tangs",
+   "tans",
+   "tan",
+   "an",
+   "a"
+  ]
+ },
+ "2027-08-28": {
+  "start": "sparkled",
+  "goal": 3,
+  "band": "hard",
   "words": [
    "are",
    "par",
@@ -3438,29 +6496,990 @@
    "are"
   ]
  },
- "2027-04-23": {
-  "start": "erasers",
+ "2027-08-29": {
+  "start": "blunts",
+  "goal": 2,
+  "band": "brutal",
+  "words": [
+   "blunt",
+   "blunts",
+   "bun",
+   "buns",
+   "bunt",
+   "bunts",
+   "bus",
+   "but",
+   "us"
+  ],
+  "solution": [
+   "blunts",
+   "bunts",
+   "buns",
+   "bus",
+   "us"
+  ]
+ },
+ "2027-08-30": {
+  "start": "lanced",
+  "goal": 3,
+  "band": "easy",
+  "words": [
+   "ace",
+   "aced",
+   "lace",
+   "laced",
+   "lance",
+   "lanced",
+   "lane"
+  ],
+  "solution": [
+   "lanced",
+   "laced",
+   "aced",
+   "ace"
+  ]
+ },
+ "2027-08-31": {
+  "start": "slopped",
+  "goal": 3,
+  "band": "easy",
+  "words": [
+   "lop",
+   "lope",
+   "loped",
+   "lopped",
+   "slop",
+   "slope",
+   "sloped",
+   "slopped",
+   "sopped"
+  ],
+  "solution": [
+   "slopped",
+   "lopped",
+   "loped",
+   "lope",
+   "lop"
+  ]
+ },
+ "2027-09-01": {
+  "start": "leashes",
+  "goal": 4,
+  "band": "medium",
+  "words": [
+   "ashes",
+   "ease",
+   "eases",
+   "lashes",
+   "lease",
+   "leases",
+   "leashes"
+  ],
+  "solution": [
+   "leashes",
+   "leases",
+   "eases",
+   "ease"
+  ]
+ },
+ "2027-09-02": {
+  "start": "dyeing",
+  "goal": 1,
+  "band": "medium",
+  "words": [
+   "dig",
+   "din",
+   "ding",
+   "dyeing",
+   "dying",
+   "i",
+   "in"
+  ],
+  "solution": [
+   "dyeing",
+   "dying",
+   "ding",
+   "din",
+   "in",
+   "i"
+  ]
+ },
+ "2027-09-03": {
+  "start": "router",
   "goal": 3,
   "band": "hard",
   "words": [
-   "ease",
-   "eases",
-   "era",
-   "eras",
-   "erase",
-   "eraser",
-   "erasers",
-   "erases"
+   "out",
+   "outer",
+   "roe",
+   "rot",
+   "rote",
+   "rout",
+   "route",
+   "router",
+   "rut"
   ],
   "solution": [
-   "erasers",
-   "erases",
-   "erase",
-   "eras",
-   "era"
+   "router",
+   "route",
+   "rote",
+   "roe"
   ]
  },
- "2027-04-24": {
+ "2027-09-04": {
+  "start": "brewed",
+  "goal": 2,
+  "band": "hard",
+  "words": [
+   "be",
+   "bed",
+   "bred",
+   "breed",
+   "brewed",
+   "red",
+   "reed"
+  ],
+  "solution": [
+   "brewed",
+   "breed",
+   "bred",
+   "bed",
+   "be"
+  ]
+ },
+ "2027-09-05": {
+  "start": "pedals",
+  "goal": 1,
+  "band": "brutal",
+  "words": [
+   "a",
+   "as",
+   "pal",
+   "pals",
+   "pas",
+   "pea",
+   "peal",
+   "peals",
+   "peas",
+   "pedal",
+   "pedals"
+  ],
+  "solution": [
+   "pedals",
+   "peals",
+   "pals",
+   "pas",
+   "as",
+   "a"
+  ]
+ },
+ "2027-09-06": {
+  "start": "planks",
+  "goal": 1,
+  "band": "easy",
+  "words": [
+   "a",
+   "an",
+   "as",
+   "lank",
+   "pan",
+   "pans",
+   "pas",
+   "plan",
+   "plank",
+   "planks",
+   "plans"
+  ],
+  "solution": [
+   "planks",
+   "plans",
+   "pans",
+   "pas",
+   "as",
+   "a"
+  ]
+ },
+ "2027-09-07": {
+  "start": "coasts",
+  "goal": 1,
+  "band": "easy",
+  "words": [
+   "a",
+   "at",
+   "cast",
+   "casts",
+   "cat",
+   "cats",
+   "coast",
+   "coasts",
+   "coat",
+   "coats",
+   "cost",
+   "costs",
+   "cot",
+   "cots",
+   "oat",
+   "oats"
+  ],
+  "solution": [
+   "coasts",
+   "casts",
+   "cats",
+   "cat",
+   "at",
+   "a"
+  ]
+ },
+ "2027-09-08": {
+  "start": "amends",
+  "goal": 2,
+  "band": "medium",
+  "words": [
+   "amen",
+   "amend",
+   "amends",
+   "end",
+   "ends",
+   "me",
+   "men",
+   "mend",
+   "mends"
+  ],
+  "solution": [
+   "amends",
+   "mends",
+   "mend",
+   "men",
+   "me"
+  ]
+ },
+ "2027-09-09": {
+  "start": "routed",
+  "goal": 3,
+  "band": "medium",
+  "words": [
+   "out",
+   "outed",
+   "roe",
+   "rot",
+   "rote",
+   "rout",
+   "route",
+   "routed",
+   "rut"
+  ],
+  "solution": [
+   "routed",
+   "route",
+   "rote",
+   "roe"
+  ]
+ },
+ "2027-09-10": {
+  "start": "bodices",
+  "goal": 3,
+  "band": "hard",
+  "words": [
+   "bode",
+   "bodes",
+   "bodice",
+   "bodices",
+   "bodies",
+   "ode",
+   "odes"
+  ],
+  "solution": [
+   "bodices",
+   "bodies",
+   "bodes",
+   "odes",
+   "ode"
+  ]
+ },
+ "2027-09-11": {
+  "start": "tryouts",
+  "goal": 2,
+  "band": "hard",
+  "words": [
+   "out",
+   "outs",
+   "rot",
+   "rots",
+   "rout",
+   "routs",
+   "rut",
+   "ruts",
+   "to",
+   "tot",
+   "tots",
+   "tout",
+   "touts",
+   "trot",
+   "trots",
+   "trout",
+   "trouts",
+   "tryout",
+   "tryouts"
+  ],
+  "solution": [
+   "tryouts",
+   "trouts",
+   "touts",
+   "tots",
+   "tot",
+   "to"
+  ]
+ },
+ "2027-09-12": {
+  "start": "wagers",
+  "goal": 1,
+  "band": "brutal",
+  "words": [
+   "a",
+   "age",
+   "ages",
+   "as",
+   "wag",
+   "wage",
+   "wager",
+   "wagers",
+   "wages",
+   "wags",
+   "was"
+  ],
+  "solution": [
+   "wagers",
+   "wages",
+   "wags",
+   "was",
+   "as",
+   "a"
+  ]
+ },
+ "2027-09-13": {
+  "start": "spiked",
+  "goal": 3,
+  "band": "easy",
+  "words": [
+   "pie",
+   "pied",
+   "pike",
+   "piked",
+   "sped",
+   "spied",
+   "spike",
+   "spiked"
+  ],
+  "solution": [
+   "spiked",
+   "piked",
+   "pied",
+   "pie"
+  ]
+ },
+ "2027-09-14": {
+  "start": "skirts",
+  "goal": 1,
+  "band": "easy",
+  "words": [
+   "i",
+   "is",
+   "it",
+   "its",
+   "kit",
+   "kits",
+   "sit",
+   "sits",
+   "ski",
+   "skirt",
+   "skirts",
+   "skis",
+   "skit",
+   "skits"
+  ],
+  "solution": [
+   "skirts",
+   "skits",
+   "kits",
+   "its",
+   "is",
+   "i"
+  ]
+ },
+ "2027-09-15": {
+  "start": "awoken",
+  "goal": 2,
+  "band": "medium",
+  "words": [
+   "awoke",
+   "awoken",
+   "we",
+   "woe",
+   "wok",
+   "woke",
+   "woken"
+  ],
+  "solution": [
+   "awoken",
+   "woken",
+   "woke",
+   "woe",
+   "we"
+  ]
+ },
+ "2027-09-16": {
+  "start": "brooks",
+  "goal": 3,
+  "band": "medium",
+  "words": [
+   "boo",
+   "book",
+   "books",
+   "boos",
+   "brook",
+   "brooks",
+   "rook",
+   "rooks"
+  ],
+  "solution": [
+   "brooks",
+   "books",
+   "boos",
+   "boo"
+  ]
+ },
+ "2027-09-17": {
+  "start": "weaves",
+  "goal": 3,
+  "band": "hard",
+  "words": [
+   "eave",
+   "eaves",
+   "eve",
+   "eves",
+   "wave",
+   "waves",
+   "weave",
+   "weaves"
+  ],
+  "solution": [
+   "weaves",
+   "eaves",
+   "eves",
+   "eve"
+  ]
+ },
+ "2027-09-18": {
+  "start": "plumps",
+  "goal": 2,
+  "band": "hard",
+  "words": [
+   "lump",
+   "lumps",
+   "plum",
+   "plump",
+   "plumps",
+   "plums",
+   "plus",
+   "pump",
+   "pumps",
+   "pup",
+   "pups",
+   "up",
+   "ups",
+   "us"
+  ],
+  "solution": [
+   "plumps",
+   "pumps",
+   "pups",
+   "ups",
+   "us"
+  ]
+ },
+ "2027-09-19": {
+  "start": "pleases",
+  "goal": 1,
+  "band": "brutal",
+  "words": [
+   "a",
+   "as",
+   "ease",
+   "eases",
+   "lease",
+   "leases",
+   "pas",
+   "pea",
+   "peas",
+   "plea",
+   "pleas",
+   "please",
+   "pleases"
+  ],
+  "solution": [
+   "pleases",
+   "please",
+   "pleas",
+   "peas",
+   "pas",
+   "as",
+   "a"
+  ]
+ },
+ "2027-09-20": {
+  "start": "faunas",
+  "goal": 1,
+  "band": "easy",
+  "words": [
+   "a",
+   "an",
+   "fan",
+   "fans",
+   "faun",
+   "fauna",
+   "faunas",
+   "fauns",
+   "fun"
+  ],
+  "solution": [
+   "faunas",
+   "fauns",
+   "fans",
+   "fan",
+   "an",
+   "a"
+  ]
+ },
+ "2027-09-21": {
+  "start": "slivers",
+  "goal": 3,
+  "band": "easy",
+  "words": [
+   "lie",
+   "lies",
+   "live",
+   "liver",
+   "livers",
+   "lives",
+   "slier",
+   "sliver",
+   "slivers"
+  ],
+  "solution": [
+   "slivers",
+   "livers",
+   "lives",
+   "lies",
+   "lie"
+  ]
+ },
+ "2027-09-22": {
+  "start": "refused",
+  "goal": 2,
+  "band": "medium",
+  "words": [
+   "refuse",
+   "refused",
+   "reuse",
+   "reused",
+   "rue",
+   "ruse",
+   "us",
+   "use"
+  ],
+  "solution": [
+   "refused",
+   "reused",
+   "reuse",
+   "ruse",
+   "use",
+   "us"
+  ]
+ },
+ "2027-09-23": {
+  "start": "stilts",
+  "goal": 1,
+  "band": "medium",
+  "words": [
+   "i",
+   "is",
+   "it",
+   "its",
+   "silt",
+   "silts",
+   "sit",
+   "sits",
+   "stilt",
+   "stilts",
+   "tilt",
+   "tilts"
+  ],
+  "solution": [
+   "stilts",
+   "silts",
+   "sits",
+   "its",
+   "is",
+   "i"
+  ]
+ },
+ "2027-09-24": {
+  "start": "cranked",
+  "goal": 1,
+  "band": "hard",
+  "words": [
+   "a",
+   "an",
+   "can",
+   "cane",
+   "caned",
+   "crane",
+   "craned",
+   "cranked",
+   "rake",
+   "raked",
+   "ranked"
+  ],
+  "solution": [
+   "cranked",
+   "craned",
+   "caned",
+   "cane",
+   "can",
+   "an",
+   "a"
+  ]
+ },
+ "2027-09-25": {
+  "start": "flutes",
+  "goal": 3,
+  "band": "hard",
+  "words": [
+   "flu",
+   "flue",
+   "flues",
+   "flute",
+   "flutes",
+   "lute",
+   "lutes"
+  ],
+  "solution": [
+   "flutes",
+   "flues",
+   "flue",
+   "flu"
+  ]
+ },
+ "2027-09-26": {
+  "start": "grapes",
+  "goal": 1,
+  "band": "brutal",
+  "words": [
+   "a",
+   "ape",
+   "apes",
+   "as",
+   "gap",
+   "gape",
+   "gapes",
+   "gaps",
+   "gas",
+   "grape",
+   "grapes"
+  ],
+  "solution": [
+   "grapes",
+   "gapes",
+   "gaps",
+   "gas",
+   "as",
+   "a"
+  ]
+ },
+ "2027-09-27": {
+  "start": "yearns",
+  "goal": 3,
+  "band": "easy",
+  "words": [
+   "ear",
+   "earn",
+   "earns",
+   "ears",
+   "yarn",
+   "yarns",
+   "yea",
+   "year",
+   "yearn",
+   "yearns",
+   "years",
+   "yeas",
+   "yes"
+  ],
+  "solution": [
+   "yearns",
+   "earns",
+   "ears",
+   "ear"
+  ]
+ },
+ "2027-09-28": {
+  "start": "starves",
+  "goal": 3,
+  "band": "easy",
+  "words": [
+   "save",
+   "saves",
+   "star",
+   "stare",
+   "stares",
+   "stars",
+   "starve",
+   "starves",
+   "stave",
+   "staves",
+   "tar",
+   "tars"
+  ],
+  "solution": [
+   "starves",
+   "stares",
+   "stars",
+   "tars",
+   "tar"
+  ]
+ },
+ "2027-09-29": {
+  "start": "hearts",
+  "goal": 1,
+  "band": "medium",
+  "words": [
+   "a",
+   "as",
+   "at",
+   "ear",
+   "ears",
+   "eat",
+   "eats",
+   "has",
+   "hat",
+   "hats",
+   "he",
+   "hear",
+   "hears",
+   "heart",
+   "hearts",
+   "heat",
+   "heats",
+   "her",
+   "hers"
+  ],
+  "solution": [
+   "hearts",
+   "heats",
+   "eats",
+   "eat",
+   "at",
+   "a"
+  ]
+ },
+ "2027-09-30": {
+  "start": "belated",
+  "goal": 1,
+  "band": "medium",
+  "words": [
+   "a",
+   "at",
+   "ate",
+   "belated",
+   "belted",
+   "elate",
+   "elated",
+   "late"
+  ],
+  "solution": [
+   "belated",
+   "elated",
+   "elate",
+   "late",
+   "ate",
+   "at",
+   "a"
+  ]
+ },
+ "2027-10-01": {
+  "start": "writhed",
+  "goal": 1,
+  "band": "hard",
+  "words": [
+   "i",
+   "it",
+   "rite",
+   "wit",
+   "writ",
+   "write",
+   "writhe",
+   "writhed"
+  ],
+  "solution": [
+   "writhed",
+   "writhe",
+   "write",
+   "writ",
+   "wit",
+   "it",
+   "i"
+  ]
+ },
+ "2027-10-02": {
+  "start": "blends",
+  "goal": 2,
+  "band": "hard",
+  "words": [
+   "be",
+   "bed",
+   "beds",
+   "bend",
+   "bends",
+   "bled",
+   "blend",
+   "blends",
+   "end",
+   "ends",
+   "led",
+   "lend",
+   "lends",
+   "lens"
+  ],
+  "solution": [
+   "blends",
+   "bends",
+   "beds",
+   "bed",
+   "be"
+  ]
+ },
+ "2027-10-03": {
+  "start": "blared",
+  "goal": 2,
+  "band": "brutal",
+  "words": [
+   "are",
+   "bad",
+   "bar",
+   "bard",
+   "bare",
+   "bared",
+   "be",
+   "bed",
+   "blare",
+   "blared",
+   "bred",
+   "red"
+  ],
+  "solution": [
+   "blared",
+   "bared",
+   "bred",
+   "bed",
+   "be"
+  ]
+ },
+ "2027-10-04": {
+  "start": "brainy",
+  "goal": 1,
+  "band": "easy",
+  "words": [
+   "a",
+   "an",
+   "ban",
+   "brain",
+   "brainy",
+   "bran",
+   "briny",
+   "rain",
+   "rainy",
+   "ran"
+  ],
+  "solution": [
+   "brainy",
+   "rainy",
+   "rain",
+   "ran",
+   "an",
+   "a"
+  ]
+ },
+ "2027-10-05": {
+  "start": "starring",
+  "goal": 1,
+  "band": "easy",
+  "words": [
+   "i",
+   "in",
+   "sin",
+   "sing",
+   "staring",
+   "starring",
+   "sting",
+   "string",
+   "tarring"
+  ],
+  "solution": [
+   "starring",
+   "staring",
+   "string",
+   "sting",
+   "sing",
+   "sin",
+   "in",
+   "i"
+  ]
+ },
+ "2027-10-06": {
+  "start": "slicks",
+  "goal": 3,
+  "band": "medium",
+  "words": [
+   "lick",
+   "licks",
+   "sic",
+   "sick",
+   "sicks",
+   "sics",
+   "slick",
+   "slicks"
+  ],
+  "solution": [
+   "slicks",
+   "sicks",
+   "sics",
+   "sic"
+  ]
+ },
+ "2027-10-07": {
+  "start": "wields",
+  "goal": 2,
+  "band": "medium",
+  "words": [
+   "we",
+   "wed",
+   "weds",
+   "weld",
+   "welds",
+   "wield",
+   "wields",
+   "wild",
+   "wilds"
+  ],
+  "solution": [
+   "wields",
+   "welds",
+   "weds",
+   "wed",
+   "we"
+  ]
+ },
+ "2027-10-08": {
   "start": "spanks",
   "goal": 1,
   "band": "hard",
@@ -3488,7 +7507,31 @@
    "a"
   ]
  },
- "2027-04-25": {
+ "2027-10-09": {
+  "start": "wiring",
+  "goal": 1,
+  "band": "hard",
+  "words": [
+   "i",
+   "in",
+   "rig",
+   "ring",
+   "wig",
+   "win",
+   "wing",
+   "wiring",
+   "wring"
+  ],
+  "solution": [
+   "wiring",
+   "wring",
+   "wing",
+   "win",
+   "in",
+   "i"
+  ]
+ },
+ "2027-10-10": {
   "start": "cruisers",
   "goal": 4,
   "band": "brutal",
@@ -3510,130 +7553,104 @@
    "rise"
   ]
  },
- "2027-04-26": {
-  "start": "sported",
-  "goal": 2,
+ "2027-10-11": {
+  "start": "brandy",
+  "goal": 1,
   "band": "easy",
   "words": [
-   "or",
-   "ore",
-   "pore",
-   "pored",
-   "ported",
-   "sorted",
-   "sported"
+   "a",
+   "an",
+   "and",
+   "bad",
+   "ban",
+   "band",
+   "bandy",
+   "bran",
+   "brand",
+   "brandy",
+   "ran"
   ],
   "solution": [
-   "sported",
-   "ported",
-   "pored",
-   "pore",
-   "ore",
-   "or"
+   "brandy",
+   "bandy",
+   "band",
+   "and",
+   "an",
+   "a"
   ]
  },
- "2027-04-27": {
-  "start": "glanced",
+ "2027-10-12": {
+  "start": "spliced",
   "goal": 3,
   "band": "easy",
   "words": [
-   "ace",
-   "aced",
-   "glance",
-   "glanced",
-   "lace",
-   "laced",
-   "lance",
-   "lanced",
-   "lane"
+   "ice",
+   "lice",
+   "lie",
+   "pie",
+   "pied",
+   "slice",
+   "sliced",
+   "sped",
+   "spice",
+   "spiced",
+   "spied",
+   "splice",
+   "spliced"
   ],
   "solution": [
-   "glanced",
-   "lanced",
-   "laced",
-   "aced",
-   "ace"
+   "spliced",
+   "sliced",
+   "slice",
+   "lice",
+   "ice"
   ]
  },
- "2027-04-28": {
-  "start": "hatred",
-  "goal": 1,
+ "2027-10-13": {
+  "start": "curdled",
+  "goal": 3,
   "band": "medium",
   "words": [
-   "a",
-   "are",
-   "at",
-   "ate",
-   "had",
-   "hard",
-   "hare",
-   "hared",
-   "hat",
-   "hate",
-   "hated",
-   "hatred"
+   "cud",
+   "cue",
+   "cued",
+   "curd",
+   "curdle",
+   "curdled",
+   "cure",
+   "cured",
+   "curled"
   ],
   "solution": [
-   "hatred",
-   "hated",
-   "hate",
-   "ate",
-   "at",
-   "a"
+   "curdled",
+   "curled",
+   "cured",
+   "cued",
+   "cud"
   ]
  },
- "2027-04-29": {
-  "start": "bowling",
-  "goal": 1,
+ "2027-10-14": {
+  "start": "slacks",
+  "goal": 3,
   "band": "medium",
   "words": [
-   "bowing",
-   "bowling",
-   "i",
-   "in",
-   "owing",
-   "wig",
-   "win",
-   "wing"
+   "lack",
+   "lacks",
+   "sac",
+   "sack",
+   "sacks",
+   "sacs",
+   "slack",
+   "slacks"
   ],
   "solution": [
-   "bowling",
-   "bowing",
-   "owing",
-   "wing",
-   "win",
-   "in",
-   "i"
+   "slacks",
+   "sacks",
+   "sacs",
+   "sac"
   ]
  },
- "2027-04-30": {
-  "start": "starts",
-  "goal": 1,
-  "band": "hard",
-  "words": [
-   "a",
-   "art",
-   "arts",
-   "at",
-   "star",
-   "stars",
-   "start",
-   "starts",
-   "tar",
-   "tars",
-   "tart",
-   "tarts"
-  ],
-  "solution": [
-   "starts",
-   "tarts",
-   "arts",
-   "art",
-   "at",
-   "a"
-  ]
- },
- "2027-05-01": {
+ "2027-10-15": {
   "start": "slacked",
   "goal": 3,
   "band": "hard",
@@ -3658,31 +7675,3258 @@
    "ace"
   ]
  },
- "2027-05-02": {
-  "start": "scolds",
+ "2027-10-16": {
+  "start": "clefts",
+  "goal": 3,
+  "band": "hard",
+  "words": [
+   "clef",
+   "clefs",
+   "cleft",
+   "clefts",
+   "left",
+   "lefts",
+   "let",
+   "lets"
+  ],
+  "solution": [
+   "clefts",
+   "lefts",
+   "lets",
+   "let"
+  ]
+ },
+ "2027-10-17": {
+  "start": "swears",
+  "goal": 1,
+  "band": "brutal",
+  "words": [
+   "a",
+   "as",
+   "ear",
+   "ears",
+   "sea",
+   "sear",
+   "sears",
+   "seas",
+   "swear",
+   "swears",
+   "war",
+   "wars",
+   "was",
+   "wear",
+   "wears"
+  ],
+  "solution": [
+   "swears",
+   "wears",
+   "wars",
+   "was",
+   "as",
+   "a"
+  ]
+ },
+ "2027-10-18": {
+  "start": "prawns",
+  "goal": 1,
+  "band": "easy",
+  "words": [
+   "a",
+   "an",
+   "as",
+   "pan",
+   "pans",
+   "pas",
+   "paw",
+   "pawn",
+   "pawns",
+   "paws",
+   "prawn",
+   "prawns"
+  ],
+  "solution": [
+   "prawns",
+   "pawns",
+   "pans",
+   "pas",
+   "as",
+   "a"
+  ]
+ },
+ "2027-10-19": {
+  "start": "swatch",
+  "goal": 1,
+  "band": "easy",
+  "words": [
+   "a",
+   "at",
+   "sat",
+   "swat",
+   "swatch",
+   "swath",
+   "watch"
+  ],
+  "solution": [
+   "swatch",
+   "swath",
+   "swat",
+   "sat",
+   "at",
+   "a"
+  ]
+ },
+ "2027-10-20": {
+  "start": "twinned",
+  "goal": 1,
+  "band": "medium",
+  "words": [
+   "i",
+   "in",
+   "tin",
+   "tinned",
+   "twin",
+   "twine",
+   "twined",
+   "twinned",
+   "win"
+  ],
+  "solution": [
+   "twinned",
+   "twined",
+   "twine",
+   "twin",
+   "win",
+   "in",
+   "i"
+  ]
+ },
+ "2027-10-21": {
+  "start": "crooks",
+  "goal": 3,
+  "band": "medium",
+  "words": [
+   "coo",
+   "cook",
+   "cooks",
+   "coos",
+   "crook",
+   "crooks",
+   "rook",
+   "rooks"
+  ],
+  "solution": [
+   "crooks",
+   "cooks",
+   "coos",
+   "coo"
+  ]
+ },
+ "2027-10-22": {
+  "start": "spasms",
+  "goal": 1,
+  "band": "hard",
+  "words": [
+   "a",
+   "as",
+   "pas",
+   "spa",
+   "spam",
+   "spams",
+   "spas",
+   "spasm",
+   "spasms"
+  ],
+  "solution": [
+   "spasms",
+   "spams",
+   "spas",
+   "pas",
+   "as",
+   "a"
+  ]
+ },
+ "2027-10-23": {
+  "start": "wrests",
+  "goal": 2,
+  "band": "hard",
+  "words": [
+   "rest",
+   "rests",
+   "we",
+   "west",
+   "wet",
+   "wrest",
+   "wrests"
+  ],
+  "solution": [
+   "wrests",
+   "wrest",
+   "west",
+   "wet",
+   "we"
+  ]
+ },
+ "2027-10-24": {
+  "start": "sparks",
+  "goal": 1,
+  "band": "brutal",
+  "words": [
+   "a",
+   "ark",
+   "arks",
+   "as",
+   "par",
+   "park",
+   "parks",
+   "pas",
+   "spa",
+   "spar",
+   "spark",
+   "sparks",
+   "spars",
+   "spas"
+  ],
+  "solution": [
+   "sparks",
+   "spars",
+   "spas",
+   "pas",
+   "as",
+   "a"
+  ]
+ },
+ "2027-10-25": {
+  "start": "booths",
+  "goal": 3,
+  "band": "easy",
+  "words": [
+   "boo",
+   "boos",
+   "boot",
+   "booth",
+   "booths",
+   "boots",
+   "both"
+  ],
+  "solution": [
+   "booths",
+   "boots",
+   "boos",
+   "boo"
+  ]
+ },
+ "2027-10-26": {
+  "start": "forget",
+  "goal": 2,
+  "band": "easy",
+  "words": [
+   "foe",
+   "for",
+   "fore",
+   "forge",
+   "forget",
+   "or",
+   "ore"
+  ],
+  "solution": [
+   "forget",
+   "forge",
+   "fore",
+   "ore",
+   "or"
+  ]
+ },
+ "2027-10-27": {
+  "start": "bragged",
+  "goal": 3,
+  "band": "medium",
+  "words": [
+   "age",
+   "aged",
+   "bagged",
+   "bragged",
+   "rag",
+   "rage",
+   "raged",
+   "ragged"
+  ],
+  "solution": [
+   "bragged",
+   "ragged",
+   "raged",
+   "aged",
+   "age"
+  ]
+ },
+ "2027-10-28": {
+  "start": "clapped",
+  "goal": 3,
+  "band": "medium",
+  "words": [
+   "ape",
+   "aped",
+   "cap",
+   "cape",
+   "caped",
+   "capped",
+   "clapped",
+   "lapped"
+  ],
+  "solution": [
+   "clapped",
+   "capped",
+   "caped",
+   "aped",
+   "ape"
+  ]
+ },
+ "2027-10-29": {
+  "start": "sliders",
+  "goal": 3,
+  "band": "hard",
+  "words": [
+   "lid",
+   "side",
+   "sides",
+   "slid",
+   "slide",
+   "slider",
+   "sliders",
+   "slides",
+   "slier"
+  ],
+  "solution": [
+   "sliders",
+   "slides",
+   "slide",
+   "slid",
+   "lid"
+  ]
+ },
+ "2027-10-30": {
+  "start": "sparkling",
+  "goal": 5,
+  "band": "hard",
+  "words": [
+   "paring",
+   "parking",
+   "sparing",
+   "sparking",
+   "sparkling",
+   "sprig",
+   "spring"
+  ],
+  "solution": [
+   "sparkling",
+   "sparking",
+   "sparing",
+   "spring",
+   "sprig"
+  ]
+ },
+ "2027-10-31": {
+  "start": "speaks",
+  "goal": 1,
+  "band": "brutal",
+  "words": [
+   "a",
+   "as",
+   "pas",
+   "pea",
+   "peak",
+   "peaks",
+   "peas",
+   "speak",
+   "speaks"
+  ],
+  "solution": [
+   "speaks",
+   "peaks",
+   "peas",
+   "pas",
+   "as",
+   "a"
+  ]
+ },
+ "2027-11-01": {
+  "start": "smarts",
+  "goal": 1,
+  "band": "easy",
+  "words": [
+   "a",
+   "art",
+   "arts",
+   "at",
+   "mar",
+   "mars",
+   "mart",
+   "marts",
+   "mat",
+   "mats",
+   "smart",
+   "smarts"
+  ],
+  "solution": [
+   "smarts",
+   "marts",
+   "arts",
+   "art",
+   "at",
+   "a"
+  ]
+ },
+ "2027-11-02": {
+  "start": "forests",
+  "goal": 2,
+  "band": "easy",
+  "words": [
+   "foe",
+   "foes",
+   "for",
+   "fore",
+   "fores",
+   "forest",
+   "forests",
+   "or",
+   "ore",
+   "ores"
+  ],
+  "solution": [
+   "forests",
+   "forest",
+   "fores",
+   "ores",
+   "ore",
+   "or"
+  ]
+ },
+ "2027-11-03": {
+  "start": "copiers",
+  "goal": 3,
+  "band": "medium",
+  "words": [
+   "cop",
+   "cope",
+   "copes",
+   "copier",
+   "copiers",
+   "copies",
+   "cops"
+  ],
+  "solution": [
+   "copiers",
+   "copies",
+   "copes",
+   "cops",
+   "cop"
+  ]
+ },
+ "2027-11-04": {
+  "start": "steeps",
+  "goal": 3,
+  "band": "medium",
+  "words": [
+   "see",
+   "seep",
+   "seeps",
+   "sees",
+   "steep",
+   "steeps",
+   "step",
+   "steps"
+  ],
+  "solution": [
+   "steeps",
+   "seeps",
+   "sees",
+   "see"
+  ]
+ },
+ "2027-11-05": {
+  "start": "crackling",
+  "goal": 5,
+  "band": "hard",
+  "words": [
+   "acing",
+   "cackling",
+   "cracking",
+   "crackling",
+   "racing",
+   "racking",
+   "raking"
+  ],
+  "solution": [
+   "crackling",
+   "cracking",
+   "racking",
+   "racing",
+   "acing"
+  ]
+ },
+ "2027-11-06": {
+  "start": "snipped",
+  "goal": 3,
+  "band": "hard",
+  "words": [
+   "nip",
+   "nipped",
+   "sip",
+   "sipped",
+   "snip",
+   "snipe",
+   "sniped",
+   "snipped"
+  ],
+  "solution": [
+   "snipped",
+   "sniped",
+   "snipe",
+   "snip",
+   "nip"
+  ]
+ },
+ "2027-11-07": {
+  "start": "waggled",
+  "goal": 3,
+  "band": "hard",
+  "words": [
+   "age",
+   "aged",
+   "wag",
+   "wage",
+   "waged",
+   "wagged",
+   "waggle",
+   "waggled"
+  ],
+  "solution": [
+   "waggled",
+   "wagged",
+   "waged",
+   "aged",
+   "age"
+  ]
+ },
+ "2027-11-08": {
+  "start": "snorted",
+  "goal": 2,
+  "band": "easy",
+  "words": [
+   "or",
+   "ore",
+   "snore",
+   "snored",
+   "snorted",
+   "sore",
+   "sorted"
+  ],
+  "solution": [
+   "snorted",
+   "snored",
+   "snore",
+   "sore",
+   "ore",
+   "or"
+  ]
+ },
+ "2027-11-09": {
+  "start": "lounged",
+  "goal": 3,
+  "band": "easy",
+  "words": [
+   "longed",
+   "lounge",
+   "lounged",
+   "lug",
+   "luge",
+   "lung",
+   "lunge",
+   "lunged"
+  ],
+  "solution": [
+   "lounged",
+   "lunged",
+   "lunge",
+   "lung",
+   "lug"
+  ]
+ },
+ "2027-11-10": {
+  "start": "grasped",
+  "goal": 3,
+  "band": "medium",
+  "words": [
+   "ape",
+   "aped",
+   "gap",
+   "gape",
+   "gaped",
+   "gasped",
+   "grasped",
+   "rasped"
+  ],
+  "solution": [
+   "grasped",
+   "gasped",
+   "gaped",
+   "aped",
+   "ape"
+  ]
+ },
+ "2027-11-11": {
+  "start": "cowing",
+  "goal": 1,
+  "band": "medium",
+  "words": [
+   "cowing",
+   "i",
+   "in",
+   "owing",
+   "wig",
+   "win",
+   "wing"
+  ],
+  "solution": [
+   "cowing",
+   "owing",
+   "wing",
+   "win",
+   "in",
+   "i"
+  ]
+ },
+ "2027-11-12": {
+  "start": "slights",
+  "goal": 4,
+  "band": "medium",
+  "words": [
+   "light",
+   "lights",
+   "sigh",
+   "sighs",
+   "sight",
+   "sights",
+   "slight",
+   "slights"
+  ],
+  "solution": [
+   "slights",
+   "sights",
+   "sighs",
+   "sigh"
+  ]
+ },
+ "2027-11-13": {
+  "start": "craters",
+  "goal": 1,
+  "band": "medium",
+  "words": [
+   "a",
+   "at",
+   "ate",
+   "cater",
+   "caters",
+   "crate",
+   "crater",
+   "craters",
+   "crates",
+   "rat",
+   "rate",
+   "rates",
+   "rats"
+  ],
+  "solution": [
+   "craters",
+   "crates",
+   "rates",
+   "rats",
+   "rat",
+   "at",
+   "a"
+  ]
+ },
+ "2027-11-14": {
+  "start": "sweeps",
+  "goal": 2,
+  "band": "medium",
+  "words": [
+   "see",
+   "seep",
+   "seeps",
+   "sees",
+   "sweep",
+   "sweeps",
+   "we",
+   "wee",
+   "weep",
+   "weeps"
+  ],
+  "solution": [
+   "sweeps",
+   "weeps",
+   "weep",
+   "wee",
+   "we"
+  ]
+ },
+ "2027-11-15": {
+  "start": "thanks",
+  "goal": 1,
+  "band": "easy",
+  "words": [
+   "a",
+   "an",
+   "hank",
+   "hanks",
+   "tan",
+   "tank",
+   "tanks",
+   "tans",
+   "than",
+   "thank",
+   "thanks"
+  ],
+  "solution": [
+   "thanks",
+   "tanks",
+   "tans",
+   "tan",
+   "an",
+   "a"
+  ]
+ },
+ "2027-11-16": {
+  "start": "flanks",
+  "goal": 1,
+  "band": "easy",
+  "words": [
+   "a",
+   "an",
+   "fan",
+   "fans",
+   "flak",
+   "flan",
+   "flank",
+   "flanks",
+   "flans",
+   "lank"
+  ],
+  "solution": [
+   "flanks",
+   "flank",
+   "flan",
+   "fan",
+   "an",
+   "a"
+  ]
+ },
+ "2027-11-17": {
+  "start": "wowing",
+  "goal": 1,
+  "band": "medium",
+  "words": [
+   "i",
+   "in",
+   "owing",
+   "wig",
+   "win",
+   "wing",
+   "wowing"
+  ],
+  "solution": [
+   "wowing",
+   "owing",
+   "wing",
+   "win",
+   "in",
+   "i"
+  ]
+ },
+ "2027-11-18": {
+  "start": "finery",
+  "goal": 1,
+  "band": "medium",
+  "words": [
+   "fiery",
+   "fin",
+   "fine",
+   "finer",
+   "finery",
+   "i",
+   "in"
+  ],
+  "solution": [
+   "finery",
+   "finer",
+   "fine",
+   "fin",
+   "in",
+   "i"
+  ]
+ },
+ "2027-11-19": {
+  "start": "tramps",
+  "goal": 1,
+  "band": "easy",
+  "words": [
+   "a",
+   "am",
+   "amp",
+   "amps",
+   "ram",
+   "ramp",
+   "ramps",
+   "rams",
+   "rap",
+   "raps",
+   "tamp",
+   "tamps",
+   "tap",
+   "taps",
+   "tram",
+   "tramp",
+   "tramps",
+   "trams",
+   "trap",
+   "traps"
+  ],
+  "solution": [
+   "tramps",
+   "ramps",
+   "amps",
+   "amp",
+   "am",
+   "a"
+  ]
+ },
+ "2027-11-20": {
+  "start": "carved",
+  "goal": 3,
+  "band": "easy",
+  "words": [
+   "are",
+   "cad",
+   "car",
+   "card",
+   "care",
+   "cared",
+   "carve",
+   "carved",
+   "cave",
+   "caved"
+  ],
+  "solution": [
+   "carved",
+   "cared",
+   "card",
+   "cad"
+  ]
+ },
+ "2027-11-21": {
+  "start": "spates",
+  "goal": 1,
+  "band": "easy",
+  "words": [
+   "a",
+   "as",
+   "at",
+   "pas",
+   "pat",
+   "pats",
+   "sat",
+   "spa",
+   "spas",
+   "spat",
+   "spate",
+   "spates",
+   "spats"
+  ],
+  "solution": [
+   "spates",
+   "spats",
+   "pats",
+   "pas",
+   "as",
+   "a"
+  ]
+ },
+ "2027-11-22": {
+  "start": "forged",
+  "goal": 2,
+  "band": "easy",
+  "words": [
+   "foe",
+   "for",
+   "fore",
+   "forge",
+   "forged",
+   "or",
+   "ore"
+  ],
+  "solution": [
+   "forged",
+   "forge",
+   "fore",
+   "ore",
+   "or"
+  ]
+ },
+ "2027-11-23": {
+  "start": "fusses",
+  "goal": 2,
+  "band": "easy",
+  "words": [
+   "fuse",
+   "fuses",
+   "fuss",
+   "fusses",
+   "us",
+   "use",
+   "uses"
+  ],
+  "solution": [
+   "fusses",
+   "fuses",
+   "uses",
+   "use",
+   "us"
+  ]
+ },
+ "2027-11-24": {
+  "start": "speeds",
+  "goal": 3,
+  "band": "easy",
+  "words": [
+   "see",
+   "seed",
+   "seeds",
+   "sees",
+   "sped",
+   "speed",
+   "speeds"
+  ],
+  "solution": [
+   "speeds",
+   "seeds",
+   "sees",
+   "see"
+  ]
+ },
+ "2027-11-25": {
+  "start": "slicers",
+  "goal": 3,
+  "band": "easy",
+  "words": [
+   "ice",
+   "lice",
+   "lie",
+   "slice",
+   "slicer",
+   "slicers",
+   "slices",
+   "slier"
+  ],
+  "solution": [
+   "slicers",
+   "slices",
+   "slice",
+   "lice",
+   "ice"
+  ]
+ },
+ "2027-11-26": {
+  "start": "forger",
+  "goal": 2,
+  "band": "easy",
+  "words": [
+   "foe",
+   "for",
+   "fore",
+   "forge",
+   "forger",
+   "or",
+   "ore"
+  ],
+  "solution": [
+   "forger",
+   "forge",
+   "fore",
+   "ore",
+   "or"
+  ]
+ },
+ "2027-11-27": {
+  "start": "spends",
+  "goal": 3,
+  "band": "easy",
+  "words": [
+   "end",
+   "ends",
+   "pen",
+   "pends",
+   "pens",
+   "send",
+   "sends",
+   "sped",
+   "spend",
+   "spends"
+  ],
+  "solution": [
+   "spends",
+   "pends",
+   "ends",
+   "end"
+  ]
+ },
+ "2027-11-28": {
+  "start": "floury",
+  "goal": 2,
+  "band": "easy",
+  "words": [
+   "flour",
+   "floury",
+   "for",
+   "four",
+   "fur",
+   "or",
+   "our"
+  ],
+  "solution": [
+   "floury",
+   "flour",
+   "four",
+   "our",
+   "or"
+  ]
+ },
+ "2027-11-29": {
+  "start": "firsts",
+  "goal": 1,
+  "band": "easy",
+  "words": [
+   "fir",
+   "firs",
+   "first",
+   "firsts",
+   "fist",
+   "fists",
+   "fit",
+   "fits",
+   "i",
+   "is",
+   "it",
+   "its"
+  ],
+  "solution": [
+   "firsts",
+   "fists",
+   "fits",
+   "its",
+   "is",
+   "i"
+  ]
+ },
+ "2027-11-30": {
+  "start": "scored",
+  "goal": 2,
+  "band": "easy",
+  "words": [
+   "cod",
+   "coed",
+   "cord",
+   "core",
+   "cored",
+   "or",
+   "ore",
+   "score",
+   "scored",
+   "sore"
+  ],
+  "solution": [
+   "scored",
+   "cored",
+   "core",
+   "ore",
+   "or"
+  ]
+ },
+ "2027-12-01": {
+  "start": "spited",
+  "goal": 1,
+  "band": "medium",
+  "words": [
+   "i",
+   "it",
+   "pie",
+   "pied",
+   "pit",
+   "sit",
+   "site",
+   "sped",
+   "spied",
+   "spit",
+   "spite",
+   "spited"
+  ],
+  "solution": [
+   "spited",
+   "spite",
+   "site",
+   "sit",
+   "it",
+   "i"
+  ]
+ },
+ "2027-12-02": {
+  "start": "minced",
+  "goal": 3,
+  "band": "medium",
+  "words": [
+   "ice",
+   "mice",
+   "mid",
+   "mince",
+   "minced",
+   "mind",
+   "mine",
+   "mined"
+  ],
+  "solution": [
+   "minced",
+   "mined",
+   "mind",
+   "mid"
+  ]
+ },
+ "2027-12-03": {
+  "start": "pleats",
+  "goal": 1,
+  "band": "hard",
+  "words": [
+   "a",
+   "as",
+   "at",
+   "eat",
+   "pas",
+   "pat",
+   "pea",
+   "peas",
+   "peat",
+   "pet",
+   "plea",
+   "pleas",
+   "pleat",
+   "pleats"
+  ],
+  "solution": [
+   "pleats",
+   "pleas",
+   "peas",
+   "pas",
+   "as",
+   "a"
+  ]
+ },
+ "2027-12-04": {
+  "start": "rouses",
+  "goal": 2,
+  "band": "hard",
+  "words": [
+   "roe",
+   "roes",
+   "rose",
+   "roses",
+   "rouse",
+   "rouses",
+   "rue",
+   "rues",
+   "ruse",
+   "ruses",
+   "us",
+   "use",
+   "uses"
+  ],
+  "solution": [
+   "rouses",
+   "ruses",
+   "uses",
+   "use",
+   "us"
+  ]
+ },
+ "2027-12-05": {
+  "start": "painted",
+  "goal": 1,
+  "band": "brutal",
+  "words": [
+   "i",
+   "in",
+   "pained",
+   "painted",
+   "panted",
+   "pie",
+   "pied",
+   "pin",
+   "pine",
+   "pined"
+  ],
+  "solution": [
+   "painted",
+   "pained",
+   "pined",
+   "pine",
+   "pin",
+   "in",
+   "i"
+  ]
+ },
+ "2027-12-06": {
+  "start": "marchers",
+  "goal": 3,
+  "band": "easy",
+  "words": [
+   "ace",
+   "aces",
+   "ache",
+   "aches",
+   "archer",
+   "archers",
+   "arches",
+   "marcher",
+   "marchers",
+   "marches"
+  ],
+  "solution": [
+   "marchers",
+   "archers",
+   "arches",
+   "aches",
+   "aces",
+   "ace"
+  ]
+ },
+ "2027-12-07": {
+  "start": "musses",
+  "goal": 2,
+  "band": "easy",
+  "words": [
+   "muse",
+   "muses",
+   "muss",
+   "musses",
+   "us",
+   "use",
+   "uses"
+  ],
+  "solution": [
+   "musses",
+   "muses",
+   "uses",
+   "use",
+   "us"
+  ]
+ },
+ "2027-12-08": {
+  "start": "platter",
+  "goal": 1,
+  "band": "medium",
+  "words": [
+   "a",
+   "at",
+   "ate",
+   "late",
+   "later",
+   "latte",
+   "latter",
+   "patter",
+   "platter"
+  ],
+  "solution": [
+   "platter",
+   "latter",
+   "later",
+   "late",
+   "ate",
+   "at",
+   "a"
+  ]
+ },
+ "2027-12-09": {
+  "start": "overplays",
+  "goal": 6,
+  "band": "medium",
+  "words": [
+   "overlay",
+   "overlays",
+   "overly",
+   "overpay",
+   "overpays",
+   "overplay",
+   "overplays"
+  ],
+  "solution": [
+   "overplays",
+   "overlays",
+   "overlay",
+   "overly"
+  ]
+ },
+ "2027-12-10": {
+  "start": "preachers",
+  "goal": 3,
+  "band": "hard",
+  "words": [
+   "ace",
+   "aces",
+   "pace",
+   "paces",
+   "peace",
+   "peaces",
+   "peaches",
+   "preacher",
+   "preachers",
+   "preaches",
+   "reaches"
+  ],
+  "solution": [
+   "preachers",
+   "preaches",
+   "peaches",
+   "peaces",
+   "paces",
+   "aces",
+   "ace"
+  ]
+ },
+ "2027-12-11": {
+  "start": "roadsters",
+  "goal": 5,
+  "band": "hard",
+  "words": [
+   "aster",
+   "raster",
+   "roadster",
+   "roadsters",
+   "roaster",
+   "roasters",
+   "roster",
+   "rosters"
+  ],
+  "solution": [
+   "roadsters",
+   "roasters",
+   "roaster",
+   "raster",
+   "aster"
+  ]
+ },
+ "2027-12-12": {
+  "start": "pleased",
+  "goal": 1,
+  "band": "brutal",
+  "words": [
+   "a",
+   "as",
+   "ease",
+   "eased",
+   "lease",
+   "leased",
+   "pas",
+   "pea",
+   "peas",
+   "plea",
+   "pleas",
+   "please",
+   "pleased"
+  ],
+  "solution": [
+   "pleased",
+   "please",
+   "pleas",
+   "peas",
+   "pas",
+   "as",
+   "a"
+  ]
+ },
+ "2027-12-13": {
+  "start": "realms",
+  "goal": 1,
+  "band": "easy",
+  "words": [
+   "a",
+   "am",
+   "ram",
+   "rams",
+   "real",
+   "realm",
+   "realms",
+   "ream",
+   "reams"
+  ],
+  "solution": [
+   "realms",
+   "reams",
+   "rams",
+   "ram",
+   "am",
+   "a"
+  ]
+ },
+ "2027-12-14": {
+  "start": "tweeds",
+  "goal": 2,
+  "band": "easy",
+  "words": [
+   "tee",
+   "teed",
+   "twee",
+   "tweed",
+   "tweeds",
+   "we",
+   "wed",
+   "weds",
+   "wee",
+   "weeds"
+  ],
+  "solution": [
+   "tweeds",
+   "weeds",
+   "weds",
+   "wed",
+   "we"
+  ]
+ },
+ "2027-12-15": {
+  "start": "starved",
+  "goal": 3,
+  "band": "medium",
+  "words": [
+   "save",
+   "saved",
+   "star",
+   "stare",
+   "stared",
+   "starve",
+   "starved",
+   "stave",
+   "staved",
+   "tar"
+  ],
+  "solution": [
+   "starved",
+   "stared",
+   "stare",
+   "star",
+   "tar"
+  ]
+ },
+ "2027-12-16": {
+  "start": "refuses",
+  "goal": 2,
+  "band": "medium",
+  "words": [
+   "refuse",
+   "refuses",
+   "reuse",
+   "reuses",
+   "rue",
+   "rues",
+   "ruse",
+   "ruses",
+   "us",
+   "use",
+   "uses"
+  ],
+  "solution": [
+   "refuses",
+   "reuses",
+   "ruses",
+   "uses",
+   "use",
+   "us"
+  ]
+ },
+ "2027-12-17": {
+  "start": "raping",
+  "goal": 1,
+  "band": "hard",
+  "words": [
+   "aping",
+   "i",
+   "in",
+   "pig",
+   "pin",
+   "ping",
+   "raping"
+  ],
+  "solution": [
+   "raping",
+   "aping",
+   "ping",
+   "pin",
+   "in",
+   "i"
+  ]
+ },
+ "2027-12-18": {
+  "start": "meanly",
+  "goal": 1,
+  "band": "hard",
+  "words": [
+   "a",
+   "an",
+   "any",
+   "man",
+   "manly",
+   "many",
+   "may",
+   "meal",
+   "mealy",
+   "meanly",
+   "my"
+  ],
+  "solution": [
+   "meanly",
+   "manly",
+   "many",
+   "any",
+   "an",
+   "a"
+  ]
+ },
+ "2027-12-19": {
+  "start": "pleads",
+  "goal": 1,
+  "band": "brutal",
+  "words": [
+   "a",
+   "ads",
+   "as",
+   "lad",
+   "lads",
+   "lead",
+   "leads",
+   "led",
+   "pas",
+   "pea",
+   "peas",
+   "plea",
+   "plead",
+   "pleads",
+   "pleas"
+  ],
+  "solution": [
+   "pleads",
+   "leads",
+   "lads",
+   "ads",
+   "as",
+   "a"
+  ]
+ },
+ "2027-12-20": {
+  "start": "sports",
+  "goal": 3,
+  "band": "easy",
+  "words": [
+   "port",
+   "ports",
+   "pot",
+   "pots",
+   "sort",
+   "sorts",
+   "sport",
+   "sports",
+   "spot",
+   "spots"
+  ],
+  "solution": [
+   "sports",
+   "ports",
+   "pots",
+   "pot"
+  ]
+ },
+ "2027-12-21": {
+  "start": "shines",
+  "goal": 1,
+  "band": "easy",
+  "words": [
+   "i",
+   "in",
+   "shies",
+   "shin",
+   "shine",
+   "shines",
+   "shins",
+   "sin",
+   "sins"
+  ],
+  "solution": [
+   "shines",
+   "shins",
+   "sins",
+   "sin",
+   "in",
+   "i"
+  ]
+ },
+ "2027-12-22": {
+  "start": "switch",
+  "goal": 1,
+  "band": "medium",
+  "words": [
+   "i",
+   "it",
+   "itch",
+   "switch",
+   "wit",
+   "witch",
+   "with"
+  ],
+  "solution": [
+   "switch",
+   "witch",
+   "with",
+   "wit",
+   "it",
+   "i"
+  ]
+ },
+ "2027-12-23": {
+  "start": "gripped",
+  "goal": 3,
+  "band": "medium",
+  "words": [
+   "grip",
+   "gripe",
+   "griped",
+   "gripped",
+   "rip",
+   "ripe",
+   "ripped"
+  ],
+  "solution": [
+   "gripped",
+   "griped",
+   "gripe",
+   "ripe",
+   "rip"
+  ]
+ },
+ "2027-12-24": {
+  "start": "meowing",
+  "goal": 1,
+  "band": "hard",
+  "words": [
+   "i",
+   "in",
+   "meowing",
+   "mewing",
+   "mowing",
+   "owing",
+   "wig",
+   "win",
+   "wing"
+  ],
+  "solution": [
+   "meowing",
+   "mowing",
+   "owing",
+   "wing",
+   "win",
+   "in",
+   "i"
+  ]
+ },
+ "2027-12-25": {
+  "start": "doling",
+  "goal": 1,
+  "band": "hard",
+  "words": [
+   "dig",
+   "din",
+   "ding",
+   "doing",
+   "doling",
+   "i",
+   "in"
+  ],
+  "solution": [
+   "doling",
+   "doing",
+   "ding",
+   "din",
+   "in",
+   "i"
+  ]
+ },
+ "2027-12-26": {
+  "start": "rangers",
+  "goal": 1,
+  "band": "brutal",
+  "words": [
+   "a",
+   "age",
+   "ages",
+   "an",
+   "anger",
+   "angers",
+   "rag",
+   "rage",
+   "rages",
+   "rags",
+   "ran",
+   "rang",
+   "range",
+   "ranger",
+   "rangers",
+   "ranges"
+  ],
+  "solution": [
+   "rangers",
+   "ranges",
+   "range",
+   "rang",
+   "ran",
+   "an",
+   "a"
+  ]
+ },
+ "2027-12-27": {
+  "start": "foregoes",
+  "goal": 2,
+  "band": "easy",
+  "words": [
+   "foe",
+   "foes",
+   "for",
+   "fore",
+   "foregoes",
+   "fores",
+   "forge",
+   "forges",
+   "forgoes",
+   "or",
+   "ore",
+   "ores"
+  ],
+  "solution": [
+   "foregoes",
+   "forgoes",
+   "forges",
+   "fores",
+   "ores",
+   "ore",
+   "or"
+  ]
+ },
+ "2027-12-28": {
+  "start": "guests",
+  "goal": 3,
+  "band": "easy",
+  "words": [
+   "guess",
+   "guest",
+   "guests",
+   "gust",
+   "gusts",
+   "gut",
+   "guts"
+  ],
+  "solution": [
+   "guests",
+   "gusts",
+   "guts",
+   "gut"
+  ]
+ },
+ "2027-12-29": {
+  "start": "facets",
+  "goal": 1,
+  "band": "medium",
+  "words": [
+   "a",
+   "ace",
+   "aces",
+   "act",
+   "acts",
+   "at",
+   "face",
+   "faces",
+   "facet",
+   "facets",
+   "fact",
+   "facts",
+   "fat",
+   "fats"
+  ],
+  "solution": [
+   "facets",
+   "facts",
+   "acts",
+   "act",
+   "at",
+   "a"
+  ]
+ },
+ "2027-12-30": {
+  "start": "drying",
+  "goal": 1,
+  "band": "medium",
+  "words": [
+   "dig",
+   "din",
+   "ding",
+   "drying",
+   "dying",
+   "i",
+   "in"
+  ],
+  "solution": [
+   "drying",
+   "dying",
+   "ding",
+   "din",
+   "in",
+   "i"
+  ]
+ },
+ "2027-12-31": {
+  "start": "dousing",
+  "goal": 1,
+  "band": "hard",
+  "words": [
+   "dig",
+   "din",
+   "ding",
+   "doing",
+   "dosing",
+   "dousing",
+   "i",
+   "in"
+  ],
+  "solution": [
+   "dousing",
+   "dosing",
+   "doing",
+   "ding",
+   "din",
+   "in",
+   "i"
+  ]
+ },
+ "2028-01-01": {
+  "start": "startled",
+  "goal": 3,
+  "band": "hard",
+  "words": [
+   "star",
+   "stare",
+   "stared",
+   "started",
+   "startle",
+   "startled",
+   "state",
+   "stated",
+   "tar"
+  ],
+  "solution": [
+   "startled",
+   "started",
+   "stared",
+   "stare",
+   "star",
+   "tar"
+  ]
+ },
+ "2028-01-02": {
+  "start": "ranged",
+  "goal": 1,
+  "band": "brutal",
+  "words": [
+   "a",
+   "age",
+   "aged",
+   "an",
+   "rag",
+   "rage",
+   "raged",
+   "ran",
+   "rang",
+   "range",
+   "ranged"
+  ],
+  "solution": [
+   "ranged",
+   "range",
+   "rang",
+   "ran",
+   "an",
+   "a"
+  ]
+ },
+ "2028-01-03": {
+  "start": "grainy",
+  "goal": 1,
+  "band": "easy",
+  "words": [
+   "a",
+   "an",
+   "gain",
+   "grain",
+   "grainy",
+   "gran",
+   "grin",
+   "rain",
+   "rainy",
+   "ran"
+  ],
+  "solution": [
+   "grainy",
+   "rainy",
+   "rain",
+   "ran",
+   "an",
+   "a"
+  ]
+ },
+ "2028-01-04": {
+  "start": "sweats",
+  "goal": 1,
+  "band": "easy",
+  "words": [
+   "a",
+   "at",
+   "eat",
+   "eats",
+   "sat",
+   "sea",
+   "seas",
+   "seat",
+   "seats",
+   "set",
+   "sets",
+   "swat",
+   "swats",
+   "sweat",
+   "sweats"
+  ],
+  "solution": [
+   "sweats",
+   "seats",
+   "eats",
+   "eat",
+   "at",
+   "a"
+  ]
+ },
+ "2028-01-05": {
+  "start": "darted",
+  "goal": 1,
+  "band": "medium",
+  "words": [
+   "a",
+   "are",
+   "at",
+   "ate",
+   "dare",
+   "dared",
+   "darted",
+   "date",
+   "dated"
+  ],
+  "solution": [
+   "darted",
+   "dated",
+   "date",
+   "ate",
+   "at",
+   "a"
+  ]
+ },
+ "2028-01-06": {
+  "start": "learns",
+  "goal": 3,
+  "band": "medium",
+  "words": [
+   "ear",
+   "earn",
+   "earns",
+   "ears",
+   "lean",
+   "leans",
+   "learn",
+   "learns",
+   "lens"
+  ],
+  "solution": [
+   "learns",
+   "earns",
+   "ears",
+   "ear"
+  ]
+ },
+ "2028-01-07": {
+  "start": "doping",
+  "goal": 1,
+  "band": "hard",
+  "words": [
+   "dig",
+   "din",
+   "ding",
+   "doing",
+   "doping",
+   "i",
+   "in"
+  ],
+  "solution": [
+   "doping",
+   "doing",
+   "ding",
+   "din",
+   "in",
+   "i"
+  ]
+ },
+ "2028-01-08": {
+  "start": "grasps",
+  "goal": 1,
+  "band": "hard",
+  "words": [
+   "a",
+   "as",
+   "asp",
+   "asps",
+   "gap",
+   "gaps",
+   "gas",
+   "gasp",
+   "gasps",
+   "grasp",
+   "grasps",
+   "grass",
+   "rap",
+   "raps",
+   "rasp",
+   "rasps"
+  ],
+  "solution": [
+   "grasps",
+   "rasps",
+   "asps",
+   "asp",
+   "as",
+   "a"
+  ]
+ },
+ "2028-01-09": {
+  "start": "grouts",
   "goal": 2,
   "band": "brutal",
   "words": [
-   "cod",
-   "cods",
-   "cold",
-   "colds",
-   "old",
-   "scold",
-   "scolds",
-   "so",
-   "sod",
-   "sold"
+   "go",
+   "got",
+   "gout",
+   "grout",
+   "grouts",
+   "gut",
+   "out",
+   "outs",
+   "rot",
+   "rots",
+   "rout",
+   "routs",
+   "rut",
+   "ruts"
   ],
   "solution": [
-   "scolds",
-   "scold",
-   "sold",
-   "sod",
-   "so"
+   "grouts",
+   "grout",
+   "gout",
+   "got",
+   "go"
   ]
  },
- "2027-05-03": {
+ "2028-01-10": {
+  "start": "steamy",
+  "goal": 3,
+  "band": "easy",
+  "words": [
+   "sea",
+   "seam",
+   "steam",
+   "steamy",
+   "stem",
+   "tea",
+   "team"
+  ],
+  "solution": [
+   "steamy",
+   "steam",
+   "team",
+   "tea"
+  ]
+ },
+ "2028-01-11": {
+  "start": "stowing",
+  "goal": 1,
+  "band": "easy",
+  "words": [
+   "i",
+   "in",
+   "owing",
+   "sin",
+   "sing",
+   "sowing",
+   "stowing",
+   "swing",
+   "towing",
+   "wig",
+   "win",
+   "wing"
+  ],
+  "solution": [
+   "stowing",
+   "towing",
+   "owing",
+   "wing",
+   "win",
+   "in",
+   "i"
+  ]
+ },
+ "2028-01-12": {
+  "start": "tangos",
+  "goal": 1,
+  "band": "medium",
+  "words": [
+   "a",
+   "an",
+   "tag",
+   "tags",
+   "tan",
+   "tang",
+   "tango",
+   "tangos",
+   "tangs",
+   "tans"
+  ],
+  "solution": [
+   "tangos",
+   "tangs",
+   "tans",
+   "tan",
+   "an",
+   "a"
+  ]
+ },
+ "2028-01-13": {
+  "start": "shined",
+  "goal": 1,
+  "band": "medium",
+  "words": [
+   "he",
+   "i",
+   "in",
+   "she",
+   "shed",
+   "shied",
+   "shin",
+   "shine",
+   "shined",
+   "sin"
+  ],
+  "solution": [
+   "shined",
+   "shine",
+   "shin",
+   "sin",
+   "in",
+   "i"
+  ]
+ },
+ "2028-01-14": {
+  "start": "strapped",
+  "goal": 3,
+  "band": "hard",
+  "words": [
+   "ape",
+   "aped",
+   "rapped",
+   "strapped",
+   "tap",
+   "tape",
+   "taped",
+   "tapped",
+   "trapped"
+  ],
+  "solution": [
+   "strapped",
+   "trapped",
+   "tapped",
+   "taped",
+   "aped",
+   "ape"
+  ]
+ },
+ "2028-01-15": {
+  "start": "heavens",
+  "goal": 3,
+  "band": "hard",
+  "words": [
+   "eave",
+   "eaves",
+   "eve",
+   "eves",
+   "have",
+   "haven",
+   "havens",
+   "haves",
+   "heave",
+   "heaven",
+   "heavens",
+   "heaves"
+  ],
+  "solution": [
+   "heavens",
+   "heaves",
+   "eaves",
+   "eves",
+   "eve"
+  ]
+ },
+ "2028-01-16": {
+  "start": "stolider",
+  "goal": 3,
+  "band": "brutal",
+  "words": [
+   "lid",
+   "older",
+   "side",
+   "slid",
+   "slide",
+   "slider",
+   "slier",
+   "solder",
+   "solider",
+   "stolider"
+  ],
+  "solution": [
+   "stolider",
+   "solider",
+   "slider",
+   "slide",
+   "slid",
+   "lid"
+  ]
+ },
+ "2028-01-17": {
+  "start": "drivels",
+  "goal": 4,
+  "band": "easy",
+  "words": [
+   "dive",
+   "dives",
+   "dries",
+   "drive",
+   "drivel",
+   "drivels",
+   "drives"
+  ],
+  "solution": [
+   "drivels",
+   "drives",
+   "dives",
+   "dive"
+  ]
+ },
+ "2028-01-18": {
+  "start": "haired",
+  "goal": 3,
+  "band": "easy",
+  "words": [
+   "aired",
+   "are",
+   "had",
+   "haired",
+   "hard",
+   "hare",
+   "hared",
+   "hire",
+   "hired",
+   "ire"
+  ],
+  "solution": [
+   "haired",
+   "hired",
+   "hire",
+   "ire"
+  ]
+ },
+ "2028-01-19": {
+  "start": "mangier",
+  "goal": 1,
+  "band": "medium",
+  "words": [
+   "a",
+   "an",
+   "anger",
+   "man",
+   "mane",
+   "mange",
+   "manger",
+   "mangier"
+  ],
+  "solution": [
+   "mangier",
+   "manger",
+   "mange",
+   "mane",
+   "man",
+   "an",
+   "a"
+  ]
+ },
+ "2028-01-20": {
+  "start": "cashed",
+  "goal": 2,
+  "band": "medium",
+  "words": [
+   "ashed",
+   "case",
+   "cased",
+   "cashed",
+   "he",
+   "she",
+   "shed"
+  ],
+  "solution": [
+   "cashed",
+   "ashed",
+   "shed",
+   "she",
+   "he"
+  ]
+ },
+ "2028-01-21": {
+  "start": "glands",
+  "goal": 1,
+  "band": "hard",
+  "words": [
+   "a",
+   "ads",
+   "an",
+   "and",
+   "as",
+   "glad",
+   "glads",
+   "gland",
+   "glands",
+   "lad",
+   "lads",
+   "land",
+   "lands"
+  ],
+  "solution": [
+   "glands",
+   "lands",
+   "lads",
+   "ads",
+   "as",
+   "a"
+  ]
+ },
+ "2028-01-22": {
+  "start": "cutters",
+  "goal": 3,
+  "band": "hard",
+  "words": [
+   "cue",
+   "cut",
+   "cute",
+   "cuter",
+   "cutter",
+   "cutters",
+   "utter",
+   "utters"
+  ],
+  "solution": [
+   "cutters",
+   "cutter",
+   "cuter",
+   "cute",
+   "cue"
+  ]
+ },
+ "2028-01-23": {
+  "start": "swaddled",
+  "goal": 3,
+  "band": "brutal",
+  "words": [
+   "added",
+   "addle",
+   "addled",
+   "saddle",
+   "saddled",
+   "swaddle",
+   "swaddled",
+   "wad",
+   "wadded",
+   "waddle",
+   "waddled",
+   "wade",
+   "waded"
+  ],
+  "solution": [
+   "swaddled",
+   "waddled",
+   "wadded",
+   "waded",
+   "wade",
+   "wad"
+  ]
+ },
+ "2028-01-24": {
+  "start": "gushers",
+  "goal": 2,
+  "band": "easy",
+  "words": [
+   "gusher",
+   "gushers",
+   "gushes",
+   "us",
+   "use",
+   "user",
+   "users",
+   "uses",
+   "usher",
+   "ushers"
+  ],
+  "solution": [
+   "gushers",
+   "ushers",
+   "users",
+   "uses",
+   "use",
+   "us"
+  ]
+ },
+ "2028-01-25": {
+  "start": "crumbled",
+  "goal": 3,
+  "band": "easy",
+  "words": [
+   "crumbed",
+   "crumble",
+   "crumbled",
+   "rub",
+   "rube",
+   "ruble",
+   "rue",
+   "rule",
+   "rumble",
+   "rumbled"
+  ],
+  "solution": [
+   "crumbled",
+   "rumbled",
+   "rumble",
+   "ruble",
+   "rule",
+   "rue"
+  ]
+ },
+ "2028-01-26": {
+  "start": "morons",
+  "goal": 3,
+  "band": "medium",
+  "words": [
+   "moo",
+   "moon",
+   "moons",
+   "moos",
+   "morn",
+   "morns",
+   "moron",
+   "morons"
+  ],
+  "solution": [
+   "morons",
+   "moons",
+   "moos",
+   "moo"
+  ]
+ },
+ "2028-01-27": {
+  "start": "doming",
+  "goal": 1,
+  "band": "medium",
+  "words": [
+   "dig",
+   "din",
+   "ding",
+   "doing",
+   "doming",
+   "i",
+   "in"
+  ],
+  "solution": [
+   "doming",
+   "doing",
+   "ding",
+   "din",
+   "in",
+   "i"
+  ]
+ },
+ "2028-01-28": {
+  "start": "failed",
+  "goal": 3,
+  "band": "hard",
+  "words": [
+   "ailed",
+   "failed",
+   "fed",
+   "file",
+   "filed",
+   "fled",
+   "led"
+  ],
+  "solution": [
+   "failed",
+   "filed",
+   "fled",
+   "led"
+  ]
+ },
+ "2028-01-29": {
+  "start": "stacked",
+  "goal": 4,
+  "band": "hard",
+  "words": [
+   "sacked",
+   "sake",
+   "stacked",
+   "stake",
+   "staked",
+   "tacked",
+   "take"
+  ],
+  "solution": [
+   "stacked",
+   "staked",
+   "stake",
+   "take"
+  ]
+ },
+ "2028-01-30": {
+  "start": "arouse",
+  "goal": 2,
+  "band": "brutal",
+  "words": [
+   "arose",
+   "arouse",
+   "roe",
+   "rose",
+   "rouse",
+   "rue",
+   "ruse",
+   "us",
+   "use"
+  ],
+  "solution": [
+   "arouse",
+   "rouse",
+   "ruse",
+   "use",
+   "us"
+  ]
+ },
+ "2028-01-31": {
+  "start": "sported",
+  "goal": 2,
+  "band": "easy",
+  "words": [
+   "or",
+   "ore",
+   "pore",
+   "pored",
+   "ported",
+   "sorted",
+   "sported"
+  ],
+  "solution": [
+   "sported",
+   "ported",
+   "pored",
+   "pore",
+   "ore",
+   "or"
+  ]
+ },
+ "2028-02-01": {
+  "start": "taunts",
+  "goal": 1,
+  "band": "easy",
+  "words": [
+   "a",
+   "an",
+   "ant",
+   "ants",
+   "at",
+   "aunt",
+   "aunts",
+   "taunt",
+   "taunts",
+   "taut"
+  ],
+  "solution": [
+   "taunts",
+   "aunts",
+   "ants",
+   "ant",
+   "at",
+   "a"
+  ]
+ },
+ "2028-02-02": {
+  "start": "salves",
+  "goal": 3,
+  "band": "medium",
+  "words": [
+   "ale",
+   "ales",
+   "sale",
+   "sales",
+   "salve",
+   "salves",
+   "save",
+   "saves"
+  ],
+  "solution": [
+   "salves",
+   "sales",
+   "ales",
+   "ale"
+  ]
+ },
+ "2028-02-03": {
+  "start": "lances",
+  "goal": 3,
+  "band": "medium",
+  "words": [
+   "ace",
+   "aces",
+   "lace",
+   "laces",
+   "lance",
+   "lances",
+   "lane",
+   "lanes"
+  ],
+  "solution": [
+   "lances",
+   "laces",
+   "aces",
+   "ace"
+  ]
+ },
+ "2028-02-04": {
+  "start": "strikes",
+  "goal": 3,
+  "band": "hard",
+  "words": [
+   "strike",
+   "strikes",
+   "tie",
+   "ties",
+   "tries",
+   "trike",
+   "trikes"
+  ],
+  "solution": [
+   "strikes",
+   "trikes",
+   "tries",
+   "ties",
+   "tie"
+  ]
+ },
+ "2028-02-05": {
+  "start": "shorts",
+  "goal": 3,
+  "band": "hard",
+  "words": [
+   "hot",
+   "short",
+   "shorts",
+   "shot",
+   "shots",
+   "sort",
+   "sorts"
+  ],
+  "solution": [
+   "shorts",
+   "shots",
+   "shot",
+   "hot"
+  ]
+ },
+ "2028-02-06": {
+  "start": "pinked",
+  "goal": 1,
+  "band": "brutal",
+  "words": [
+   "i",
+   "in",
+   "inked",
+   "pie",
+   "pied",
+   "pike",
+   "piked",
+   "pin",
+   "pine",
+   "pined",
+   "pinked"
+  ],
+  "solution": [
+   "pinked",
+   "pined",
+   "pine",
+   "pin",
+   "in",
+   "i"
+  ]
+ },
+ "2028-02-07": {
+  "start": "planked",
+  "goal": 1,
+  "band": "easy",
+  "words": [
+   "a",
+   "an",
+   "lane",
+   "pan",
+   "pane",
+   "plan",
+   "plane",
+   "planed",
+   "planked"
+  ],
+  "solution": [
+   "planked",
+   "planed",
+   "plane",
+   "pane",
+   "pan",
+   "an",
+   "a"
+  ]
+ },
+ "2028-02-08": {
+  "start": "planet",
+  "goal": 1,
+  "band": "easy",
+  "words": [
+   "a",
+   "an",
+   "ant",
+   "at",
+   "lane",
+   "pan",
+   "pane",
+   "pant",
+   "pat",
+   "plan",
+   "plane",
+   "planet",
+   "plant"
+  ],
+  "solution": [
+   "planet",
+   "plant",
+   "pant",
+   "ant",
+   "at",
+   "a"
+  ]
+ },
+ "2028-02-09": {
+  "start": "marshy",
+  "goal": 1,
+  "band": "medium",
+  "words": [
+   "a",
+   "as",
+   "ash",
+   "mar",
+   "mars",
+   "marsh",
+   "marshy",
+   "mash"
+  ],
+  "solution": [
+   "marshy",
+   "marsh",
+   "mash",
+   "ash",
+   "as",
+   "a"
+  ]
+ },
+ "2028-02-10": {
+  "start": "vowing",
+  "goal": 1,
+  "band": "medium",
+  "words": [
+   "i",
+   "in",
+   "owing",
+   "vowing",
+   "wig",
+   "win",
+   "wing"
+  ],
+  "solution": [
+   "vowing",
+   "owing",
+   "wing",
+   "win",
+   "in",
+   "i"
+  ]
+ },
+ "2028-02-11": {
+  "start": "tamping",
+  "goal": 1,
+  "band": "hard",
+  "words": [
+   "aping",
+   "i",
+   "in",
+   "pig",
+   "pin",
+   "ping",
+   "taming",
+   "tamping",
+   "taping"
+  ],
+  "solution": [
+   "tamping",
+   "taping",
+   "aping",
+   "ping",
+   "pin",
+   "in",
+   "i"
+  ]
+ },
+ "2028-02-12": {
+  "start": "stamps",
+  "goal": 1,
+  "band": "hard",
+  "words": [
+   "a",
+   "am",
+   "amp",
+   "amps",
+   "stamp",
+   "stamps",
+   "tamp",
+   "tamps",
+   "tap",
+   "taps"
+  ],
+  "solution": [
+   "stamps",
+   "tamps",
+   "amps",
+   "amp",
+   "am",
+   "a"
+  ]
+ },
+ "2028-02-13": {
+  "start": "barged",
+  "goal": 2,
+  "band": "brutal",
+  "words": [
+   "are",
+   "bad",
+   "bar",
+   "bard",
+   "bare",
+   "bared",
+   "barge",
+   "barged",
+   "be",
+   "bed",
+   "bred",
+   "red"
+  ],
+  "solution": [
+   "barged",
+   "bared",
+   "bred",
+   "bed",
+   "be"
+  ]
+ },
+ "2028-02-14": {
+  "start": "campus",
+  "goal": 1,
+  "band": "easy",
+  "words": [
+   "a",
+   "am",
+   "amp",
+   "amps",
+   "cam",
+   "camp",
+   "camps",
+   "campus",
+   "cams",
+   "cap",
+   "caps"
+  ],
+  "solution": [
+   "campus",
+   "camps",
+   "amps",
+   "amp",
+   "am",
+   "a"
+  ]
+ },
+ "2028-02-15": {
+  "start": "themes",
+  "goal": 2,
+  "band": "easy",
+  "words": [
+   "he",
+   "hem",
+   "tee",
+   "the",
+   "thee",
+   "them",
+   "theme",
+   "themes"
+  ],
+  "solution": [
+   "themes",
+   "theme",
+   "thee",
+   "the",
+   "he"
+  ]
+ },
+ "2028-02-16": {
+  "start": "castled",
+  "goal": 1,
+  "band": "medium",
+  "words": [
+   "a",
+   "at",
+   "case",
+   "cast",
+   "caste",
+   "castle",
+   "castled",
+   "cat"
+  ],
+  "solution": [
+   "castled",
+   "castle",
+   "caste",
+   "cast",
+   "cat",
+   "at",
+   "a"
+  ]
+ },
+ "2028-02-17": {
+  "start": "flumes",
+  "goal": 3,
+  "band": "medium",
+  "words": [
+   "flu",
+   "flue",
+   "flues",
+   "flume",
+   "flumes",
+   "fume",
+   "fumes"
+  ],
+  "solution": [
+   "flumes",
+   "flues",
+   "flue",
+   "flu"
+  ]
+ },
+ "2028-02-18": {
+  "start": "hearses",
+  "goal": 2,
+  "band": "hard",
+  "words": [
+   "ear",
+   "ears",
+   "he",
+   "hear",
+   "hears",
+   "hearse",
+   "hearses",
+   "her",
+   "hers"
+  ],
+  "solution": [
+   "hearses",
+   "hearse",
+   "hears",
+   "hers",
+   "her",
+   "he"
+  ]
+ },
+ "2028-02-19": {
+  "start": "farmed",
+  "goal": 3,
+  "band": "hard",
+  "words": [
+   "are",
+   "armed",
+   "fame",
+   "famed",
+   "far",
+   "fare",
+   "fared",
+   "farmed"
+  ],
+  "solution": [
+   "farmed",
+   "fared",
+   "fare",
+   "are"
+  ]
+ },
+ "2028-02-20": {
+  "start": "gabbles",
+  "goal": 1,
+  "band": "brutal",
+  "words": [
+   "a",
+   "able",
+   "ale",
+   "ales",
+   "as",
+   "gabble",
+   "gabbles",
+   "gable",
+   "gables",
+   "gal",
+   "gale",
+   "gales",
+   "gals",
+   "gas"
+  ],
+  "solution": [
+   "gabbles",
+   "gables",
+   "gales",
+   "gals",
+   "gas",
+   "as",
+   "a"
+  ]
+ },
+ "2028-02-21": {
+  "start": "weaned",
+  "goal": 1,
+  "band": "easy",
+  "words": [
+   "a",
+   "an",
+   "and",
+   "wad",
+   "wan",
+   "wand",
+   "wane",
+   "waned",
+   "weaned"
+  ],
+  "solution": [
+   "weaned",
+   "waned",
+   "wand",
+   "and",
+   "an",
+   "a"
+  ]
+ },
+ "2028-02-22": {
+  "start": "dinghy",
+  "goal": 1,
+  "band": "easy",
+  "words": [
+   "dig",
+   "din",
+   "ding",
+   "dinghy",
+   "dingy",
+   "i",
+   "in"
+  ],
+  "solution": [
+   "dinghy",
+   "dingy",
+   "ding",
+   "din",
+   "in",
+   "i"
+  ]
+ },
+ "2028-02-23": {
+  "start": "ashamed",
+  "goal": 1,
+  "band": "medium",
+  "words": [
+   "a",
+   "am",
+   "ashamed",
+   "ham",
+   "same",
+   "sham",
+   "shame",
+   "shamed"
+  ],
+  "solution": [
+   "ashamed",
+   "shamed",
+   "shame",
+   "sham",
+   "ham",
+   "am",
+   "a"
+  ]
+ },
+ "2028-02-24": {
+  "start": "tampers",
+  "goal": 3,
+  "band": "medium",
+  "words": [
+   "ape",
+   "apes",
+   "tame",
+   "tamer",
+   "tamers",
+   "tames",
+   "tamper",
+   "tampers",
+   "tap",
+   "tape",
+   "taper",
+   "tapers",
+   "tapes",
+   "taps"
+  ],
+  "solution": [
+   "tampers",
+   "tapers",
+   "tapes",
+   "apes",
+   "ape"
+  ]
+ },
+ "2028-02-25": {
+  "start": "leashed",
+  "goal": 2,
+  "band": "hard",
+  "words": [
+   "ashed",
+   "ease",
+   "eased",
+   "he",
+   "lashed",
+   "lease",
+   "leased",
+   "leashed",
+   "she",
+   "shed"
+  ],
+  "solution": [
+   "leashed",
+   "lashed",
+   "ashed",
+   "shed",
+   "she",
+   "he"
+  ]
+ },
+ "2028-02-26": {
+  "start": "chaster",
+  "goal": 1,
+  "band": "hard",
+  "words": [
+   "a",
+   "aster",
+   "at",
+   "ate",
+   "case",
+   "cast",
+   "caste",
+   "caster",
+   "cat",
+   "cater",
+   "chase",
+   "chaser",
+   "chaste",
+   "chaster",
+   "haste",
+   "hat",
+   "hate"
+  ],
+  "solution": [
+   "chaster",
+   "caster",
+   "caste",
+   "cast",
+   "cat",
+   "at",
+   "a"
+  ]
+ },
+ "2028-02-27": {
+  "start": "sharked",
+  "goal": 2,
+  "band": "brutal",
+  "words": [
+   "are",
+   "had",
+   "hard",
+   "hare",
+   "hared",
+   "harked",
+   "he",
+   "shard",
+   "share",
+   "shared",
+   "sharked",
+   "she",
+   "shed",
+   "shred"
+  ],
+  "solution": [
+   "sharked",
+   "shared",
+   "shred",
+   "shed",
+   "she",
+   "he"
+  ]
+ },
+ "2028-02-28": {
   "start": "spites",
   "goal": 1,
   "band": "easy",
@@ -3714,372 +10958,467 @@
    "i"
   ]
  },
- "2027-05-04": {
-  "start": "spliced",
-  "goal": 3,
+ "2028-02-29": {
+  "start": "blanks",
+  "goal": 1,
   "band": "easy",
   "words": [
-   "ice",
-   "lice",
-   "lie",
-   "slice",
-   "sliced",
-   "sped",
-   "spice",
-   "spiced",
-   "spied",
-   "splice",
-   "spliced"
+   "a",
+   "an",
+   "ban",
+   "bank",
+   "banks",
+   "bans",
+   "blank",
+   "blanks",
+   "lank"
   ],
   "solution": [
-   "spliced",
-   "sliced",
-   "slice",
-   "lice",
-   "ice"
+   "blanks",
+   "banks",
+   "bans",
+   "ban",
+   "an",
+   "a"
   ]
  },
- "2027-05-05": {
-  "start": "servers",
-  "goal": 3,
+ "2028-03-01": {
+  "start": "crowned",
+  "goal": 2,
   "band": "medium",
   "words": [
-   "eve",
-   "ever",
-   "see",
-   "seer",
-   "serve",
-   "server",
-   "servers",
-   "serves",
-   "sever",
-   "severs"
+   "cod",
+   "coed",
+   "cow",
+   "cowed",
+   "crow",
+   "crowd",
+   "crowed",
+   "crowned",
+   "owe",
+   "owed",
+   "row",
+   "rowed",
+   "we",
+   "wed"
   ],
   "solution": [
-   "servers",
-   "severs",
-   "sever",
-   "ever",
-   "eve"
+   "crowned",
+   "crowed",
+   "rowed",
+   "owed",
+   "wed",
+   "we"
   ]
  },
- "2027-05-06": {
-  "start": "marshy",
+ "2028-03-02": {
+  "start": "shovel",
+  "goal": 2,
+  "band": "medium",
+  "words": [
+   "he",
+   "hoe",
+   "hovel",
+   "she",
+   "shoe",
+   "shove",
+   "shovel"
+  ],
+  "solution": [
+   "shovel",
+   "shove",
+   "shoe",
+   "hoe",
+   "he"
+  ]
+ },
+ "2028-03-03": {
+  "start": "cleanser",
+  "goal": 1,
+  "band": "hard",
+  "words": [
+   "a",
+   "an",
+   "can",
+   "cans",
+   "clan",
+   "clans",
+   "clean",
+   "cleaner",
+   "cleans",
+   "cleanse",
+   "cleanser",
+   "lean",
+   "leaner",
+   "leans",
+   "lens"
+  ],
+  "solution": [
+   "cleanser",
+   "cleanse",
+   "cleans",
+   "clans",
+   "cans",
+   "can",
+   "an",
+   "a"
+  ]
+ },
+ "2028-03-04": {
+  "start": "erasers",
+  "goal": 3,
+  "band": "hard",
+  "words": [
+   "ease",
+   "eases",
+   "era",
+   "eras",
+   "erase",
+   "eraser",
+   "erasers",
+   "erases"
+  ],
+  "solution": [
+   "erasers",
+   "erases",
+   "erase",
+   "eras",
+   "era"
+  ]
+ },
+ "2028-03-05": {
+  "start": "palest",
+  "goal": 1,
+  "band": "brutal",
+  "words": [
+   "a",
+   "ale",
+   "ales",
+   "as",
+   "pal",
+   "pale",
+   "pales",
+   "palest",
+   "pals",
+   "pas"
+  ],
+  "solution": [
+   "palest",
+   "pales",
+   "pals",
+   "pas",
+   "as",
+   "a"
+  ]
+ },
+ "2028-03-06": {
+  "start": "hooped",
+  "goal": 2,
+  "band": "easy",
+  "words": [
+   "he",
+   "hoe",
+   "hoed",
+   "hooped",
+   "hop",
+   "hope",
+   "hoped"
+  ],
+  "solution": [
+   "hooped",
+   "hoped",
+   "hoed",
+   "hoe",
+   "he"
+  ]
+ },
+ "2028-03-07": {
+  "start": "clanks",
+  "goal": 1,
+  "band": "easy",
+  "words": [
+   "a",
+   "an",
+   "can",
+   "cans",
+   "clan",
+   "clank",
+   "clanks",
+   "clans",
+   "lank"
+  ],
+  "solution": [
+   "clanks",
+   "clans",
+   "cans",
+   "can",
+   "an",
+   "a"
+  ]
+ },
+ "2028-03-08": {
+  "start": "theaters",
   "goal": 1,
   "band": "medium",
   "words": [
    "a",
    "as",
-   "ash",
-   "mar",
-   "mars",
-   "marsh",
-   "marshy",
-   "mash"
+   "at",
+   "ate",
+   "eater",
+   "eaters",
+   "has",
+   "hat",
+   "hate",
+   "hater",
+   "haters",
+   "hates",
+   "hats",
+   "heater",
+   "heaters",
+   "theater",
+   "theaters"
   ],
   "solution": [
-   "marshy",
-   "marsh",
-   "mash",
-   "ash",
+   "theaters",
+   "heaters",
+   "haters",
+   "hates",
+   "hats",
+   "has",
    "as",
    "a"
   ]
  },
- "2027-05-07": {
-  "start": "barred",
+ "2028-03-09": {
+  "start": "rattled",
+  "goal": 1,
+  "band": "medium",
+  "words": [
+   "a",
+   "at",
+   "ate",
+   "rat",
+   "rate",
+   "rated",
+   "ratted",
+   "rattle",
+   "rattled"
+  ],
+  "solution": [
+   "rattled",
+   "ratted",
+   "rated",
+   "rate",
+   "ate",
+   "at",
+   "a"
+  ]
+ },
+ "2028-03-10": {
+  "start": "trailed",
+  "goal": 3,
+  "band": "hard",
+  "words": [
+   "ailed",
+   "railed",
+   "rile",
+   "riled",
+   "tailed",
+   "tie",
+   "tied",
+   "tile",
+   "tiled",
+   "trailed"
+  ],
+  "solution": [
+   "trailed",
+   "tailed",
+   "tiled",
+   "tied",
+   "tie"
+  ]
+ },
+ "2028-03-11": {
+  "start": "shorted",
   "goal": 2,
   "band": "hard",
   "words": [
-   "are",
+   "he",
+   "hoe",
+   "or",
+   "ore",
+   "she",
+   "shed",
+   "shoe",
+   "shore",
+   "shored",
+   "shorted",
+   "shred",
+   "sore",
+   "sorted"
+  ],
+  "solution": [
+   "shorted",
+   "shored",
+   "shred",
+   "shed",
+   "she",
+   "he"
+  ]
+ },
+ "2028-03-12": {
+  "start": "aboard",
+  "goal": 2,
+  "band": "brutal",
+  "words": [
+   "aboard",
    "bad",
    "bar",
    "bard",
-   "bare",
-   "bared",
-   "barred",
-   "be",
-   "bed",
-   "bred",
-   "red"
-  ],
-  "solution": [
-   "barred",
-   "bared",
-   "bred",
-   "bed",
-   "be"
-  ]
- },
- "2027-05-08": {
-  "start": "swarms",
-  "goal": 1,
-  "band": "hard",
-  "words": [
-   "a",
-   "am",
-   "arm",
-   "arms",
-   "as",
-   "swam",
-   "swarm",
-   "swarms",
-   "war",
-   "warm",
-   "warms",
-   "wars",
-   "was"
-  ],
-  "solution": [
-   "swarms",
-   "warms",
-   "arms",
-   "arm",
-   "am",
-   "a"
-  ]
- },
- "2027-05-09": {
-  "start": "psalms",
-  "goal": 1,
-  "band": "brutal",
-  "words": [
-   "a",
-   "alms",
-   "as",
-   "pal",
-   "palm",
-   "palms",
-   "pals",
-   "pas",
-   "psalm",
-   "psalms"
-  ],
-  "solution": [
-   "psalms",
-   "palms",
-   "pals",
-   "pas",
-   "as",
-   "a"
-  ]
- },
- "2027-05-10": {
-  "start": "skirts",
-  "goal": 1,
-  "band": "easy",
-  "words": [
-   "i",
-   "is",
-   "it",
-   "its",
-   "kit",
-   "kits",
-   "sit",
-   "sits",
-   "ski",
-   "skirt",
-   "skirts",
-   "skis",
-   "skit",
-   "skits"
-  ],
-  "solution": [
-   "skirts",
-   "skits",
-   "kits",
-   "its",
-   "is",
-   "i"
-  ]
- },
- "2027-05-11": {
-  "start": "clinked",
-  "goal": 3,
-  "band": "easy",
-  "words": [
-   "clinked",
-   "inked",
-   "led",
-   "lid",
-   "lie",
-   "lied",
-   "like",
-   "liked",
-   "line",
-   "lined",
-   "linked"
-  ],
-  "solution": [
-   "clinked",
-   "linked",
-   "liked",
-   "lied",
-   "led"
-  ]
- },
- "2027-05-12": {
-  "start": "strains",
-  "goal": 1,
-  "band": "medium",
-  "words": [
-   "a",
-   "an",
-   "rain",
-   "rains",
-   "ran",
-   "stain",
-   "stains",
-   "strain",
-   "strains",
-   "train",
-   "trains"
-  ],
-  "solution": [
-   "strains",
-   "trains",
-   "rains",
-   "rain",
-   "ran",
-   "an",
-   "a"
-  ]
- },
- "2027-05-13": {
-  "start": "clapped",
-  "goal": 3,
-  "band": "medium",
-  "words": [
-   "ape",
-   "aped",
-   "cap",
-   "cape",
-   "caped",
-   "capped",
-   "clapped",
-   "lapped"
-  ],
-  "solution": [
-   "clapped",
-   "capped",
-   "caped",
-   "aped",
-   "ape"
-  ]
- },
- "2027-05-14": {
-  "start": "boasts",
-  "goal": 1,
-  "band": "hard",
-  "words": [
-   "a",
-   "at",
-   "bat",
-   "bats",
    "boa",
-   "boas",
-   "boast",
-   "boasts",
-   "boat",
-   "boats"
+   "boar",
+   "board",
+   "oar",
+   "or"
   ],
   "solution": [
-   "boasts",
-   "boats",
-   "bats",
-   "bat",
-   "at",
-   "a"
+   "aboard",
+   "board",
+   "boar",
+   "oar",
+   "or"
   ]
  },
- "2027-05-15": {
-  "start": "pleats",
-  "goal": 1,
-  "band": "hard",
-  "words": [
-   "a",
-   "as",
-   "at",
-   "eat",
-   "pas",
-   "pat",
-   "pea",
-   "peas",
-   "peat",
-   "pet",
-   "plea",
-   "pleas",
-   "pleat",
-   "pleats"
-  ],
-  "solution": [
-   "pleats",
-   "pleas",
-   "peas",
-   "pas",
-   "as",
-   "a"
-  ]
- },
- "2027-05-16": {
-  "start": "wagers",
-  "goal": 1,
-  "band": "brutal",
-  "words": [
-   "a",
-   "age",
-   "ages",
-   "as",
-   "wag",
-   "wage",
-   "wager",
-   "wagers",
-   "wages",
-   "wags",
-   "was"
-  ],
-  "solution": [
-   "wagers",
-   "wages",
-   "wags",
-   "was",
-   "as",
-   "a"
-  ]
- },
- "2027-05-17": {
-  "start": "streams",
+ "2028-03-13": {
+  "start": "scarves",
   "goal": 3,
   "band": "easy",
   "words": [
-   "sea",
-   "seam",
-   "seams",
-   "seas",
-   "steam",
-   "steams",
-   "stem",
-   "stems",
-   "stream",
-   "streams",
-   "tea",
-   "team",
-   "teams",
-   "teas"
+   "are",
+   "car",
+   "care",
+   "cares",
+   "cars",
+   "carve",
+   "carves",
+   "cave",
+   "caves",
+   "scar",
+   "scare",
+   "scares",
+   "scars",
+   "scarves"
   ],
   "solution": [
-   "streams",
-   "steams",
-   "teams",
+   "scarves",
+   "carves",
+   "cares",
+   "cars",
+   "car"
+  ]
+ },
+ "2028-03-14": {
+  "start": "tweaks",
+  "goal": 3,
+  "band": "easy",
+  "words": [
+   "tea",
+   "teak",
+   "teaks",
+   "teas",
+   "tweak",
+   "tweaks",
+   "weak"
+  ],
+  "solution": [
+   "tweaks",
+   "teaks",
    "teas",
    "tea"
   ]
  },
- "2027-05-18": {
-  "start": "bashed",
-  "goal": 2,
-  "band": "easy",
+ "2028-03-15": {
+  "start": "stilted",
+  "goal": 3,
+  "band": "medium",
   "words": [
+   "silted",
+   "stilted",
+   "tie",
+   "tied",
+   "tile",
+   "tiled",
+   "tilted"
+  ],
+  "solution": [
+   "stilted",
+   "tilted",
+   "tiled",
+   "tied",
+   "tie"
+  ]
+ },
+ "2028-03-16": {
+  "start": "bustled",
+  "goal": 2,
+  "band": "medium",
+  "words": [
+   "bused",
+   "busted",
+   "bustle",
+   "bustled",
+   "us",
+   "use",
+   "used"
+  ],
+  "solution": [
+   "bustled",
+   "busted",
+   "bused",
+   "used",
+   "use",
+   "us"
+  ]
+ },
+ "2028-03-17": {
+  "start": "beards",
+  "goal": 2,
+  "band": "hard",
+  "words": [
+   "bad",
+   "bar",
+   "bard",
+   "bards",
+   "bars",
+   "be",
+   "bead",
+   "beads",
+   "bear",
+   "beard",
+   "beards",
+   "bears",
+   "bed",
+   "beds",
+   "ear",
+   "ears"
+  ],
+  "solution": [
+   "beards",
+   "beads",
+   "beds",
+   "bed",
+   "be"
+  ]
+ },
+ "2028-03-18": {
+  "start": "abashed",
+  "goal": 2,
+  "band": "hard",
+  "words": [
+   "abase",
+   "abased",
+   "abashed",
    "ashed",
    "base",
    "based",
@@ -4089,6 +11428,7 @@
    "shed"
   ],
   "solution": [
+   "abashed",
    "bashed",
    "ashed",
    "shed",
@@ -4096,419 +11436,300 @@
    "he"
   ]
  },
- "2027-05-19": {
-  "start": "blacked",
-  "goal": 3,
-  "band": "medium",
+ "2028-03-19": {
+  "start": "glades",
+  "goal": 1,
+  "band": "brutal",
   "words": [
-   "ace",
-   "aced",
-   "backed",
-   "bake",
-   "baked",
-   "blacked",
-   "lace",
-   "laced",
-   "lacked"
+   "a",
+   "ads",
+   "as",
+   "glad",
+   "glade",
+   "glades",
+   "glads",
+   "lad",
+   "lads"
   ],
   "solution": [
-   "blacked",
-   "lacked",
-   "laced",
-   "aced",
-   "ace"
+   "glades",
+   "glads",
+   "lads",
+   "ads",
+   "as",
+   "a"
   ]
  },
- "2027-05-20": {
-  "start": "drafty",
+ "2028-03-20": {
+  "start": "shoots",
+  "goal": 3,
+  "band": "easy",
+  "words": [
+   "hoot",
+   "hoots",
+   "hot",
+   "shoo",
+   "shoos",
+   "shoot",
+   "shoots",
+   "shot",
+   "shots",
+   "soot"
+  ],
+  "solution": [
+   "shoots",
+   "hoots",
+   "hoot",
+   "hot"
+  ]
+ },
+ "2028-03-21": {
+  "start": "howled",
+  "goal": 2,
+  "band": "easy",
+  "words": [
+   "he",
+   "hoe",
+   "hoed",
+   "hold",
+   "hole",
+   "holed",
+   "howled",
+   "old"
+  ],
+  "solution": [
+   "howled",
+   "holed",
+   "hoed",
+   "hoe",
+   "he"
+  ]
+ },
+ "2028-03-22": {
+  "start": "haunts",
   "goal": 1,
   "band": "medium",
   "words": [
    "a",
+   "an",
+   "ant",
+   "ants",
    "at",
-   "daft",
-   "draft",
-   "drafty",
-   "raft",
-   "rat"
+   "aunt",
+   "aunts",
+   "haunt",
+   "haunts",
+   "hunt",
+   "hunts",
+   "hut",
+   "huts"
   ],
   "solution": [
-   "drafty",
-   "draft",
-   "raft",
-   "rat",
+   "haunts",
+   "aunts",
+   "ants",
+   "ant",
    "at",
    "a"
   ]
  },
- "2027-05-21": {
-  "start": "meowing",
+ "2028-03-23": {
+  "start": "tamped",
+  "goal": 3,
+  "band": "medium",
+  "words": [
+   "ape",
+   "aped",
+   "tame",
+   "tamed",
+   "tamped",
+   "tap",
+   "tape",
+   "taped"
+  ],
+  "solution": [
+   "tamped",
+   "taped",
+   "aped",
+   "ape"
+  ]
+ },
+ "2028-03-24": {
+  "start": "thorns",
+  "goal": 2,
+  "band": "hard",
+  "words": [
+   "horn",
+   "horns",
+   "on",
+   "thorn",
+   "thorns",
+   "to",
+   "ton",
+   "torn"
+  ],
+  "solution": [
+   "thorns",
+   "thorn",
+   "torn",
+   "ton",
+   "on"
+  ]
+ },
+ "2028-03-25": {
+  "start": "busying",
   "goal": 1,
   "band": "hard",
   "words": [
+   "busing",
+   "busying",
+   "buying",
    "i",
    "in",
-   "meowing",
-   "mewing",
-   "mowing",
-   "owing",
-   "wig",
-   "win",
-   "wing"
+   "sin",
+   "sing",
+   "using"
   ],
   "solution": [
-   "meowing",
-   "mowing",
-   "owing",
-   "wing",
-   "win",
+   "busying",
+   "busing",
+   "using",
+   "sing",
+   "sin",
    "in",
    "i"
   ]
  },
- "2027-05-22": {
-  "start": "snipped",
-  "goal": 3,
-  "band": "hard",
-  "words": [
-   "nip",
-   "nipped",
-   "sip",
-   "sipped",
-   "snip",
-   "snipe",
-   "sniped",
-   "snipped"
-  ],
-  "solution": [
-   "snipped",
-   "sniped",
-   "snipe",
-   "snip",
-   "nip"
-  ]
- },
- "2027-05-23": {
-  "start": "swears",
+ "2028-03-26": {
+  "start": "splays",
   "goal": 1,
   "band": "brutal",
   "words": [
    "a",
    "as",
-   "ear",
-   "ears",
-   "sea",
-   "sear",
-   "sears",
-   "seas",
-   "swear",
-   "swears",
-   "war",
-   "wars",
-   "was",
-   "wear",
-   "wears"
+   "lay",
+   "lays",
+   "pas",
+   "pay",
+   "pays",
+   "play",
+   "plays",
+   "ply",
+   "say",
+   "says",
+   "slay",
+   "slays",
+   "sly",
+   "splay",
+   "splays"
   ],
   "solution": [
-   "swears",
-   "wears",
-   "wars",
-   "was",
+   "splays",
+   "plays",
+   "pays",
+   "pas",
    "as",
    "a"
   ]
  },
- "2027-05-24": {
-  "start": "brainy",
+ "2028-03-27": {
+  "start": "planes",
   "goal": 1,
   "band": "easy",
   "words": [
    "a",
    "an",
-   "ban",
-   "brain",
-   "brainy",
-   "bran",
-   "briny",
-   "rain",
-   "rainy",
-   "ran"
+   "as",
+   "lane",
+   "lanes",
+   "pan",
+   "pane",
+   "panes",
+   "pans",
+   "pas",
+   "plan",
+   "plane",
+   "planes",
+   "plans"
   ],
   "solution": [
-   "brainy",
-   "rainy",
-   "rain",
-   "ran",
-   "an",
+   "planes",
+   "panes",
+   "pans",
+   "pas",
+   "as",
    "a"
   ]
  },
- "2027-05-25": {
-  "start": "realms",
+ "2028-03-28": {
+  "start": "dotting",
   "goal": 1,
   "band": "easy",
   "words": [
-   "a",
-   "am",
-   "ram",
-   "rams",
-   "real",
-   "realm",
-   "realms",
-   "ream",
-   "reams"
-  ],
-  "solution": [
-   "realms",
-   "reams",
-   "rams",
-   "ram",
-   "am",
-   "a"
-  ]
- },
- "2027-05-26": {
-  "start": "darted",
-  "goal": 1,
-  "band": "medium",
-  "words": [
-   "a",
-   "are",
-   "at",
-   "ate",
-   "dare",
-   "dared",
-   "darted",
-   "date",
-   "dated"
-  ],
-  "solution": [
-   "darted",
-   "dated",
-   "date",
-   "ate",
-   "at",
-   "a"
-  ]
- },
- "2027-05-27": {
-  "start": "blinds",
-  "goal": 1,
-  "band": "medium",
-  "words": [
-   "bid",
-   "bids",
-   "bin",
-   "bind",
-   "binds",
-   "bins",
-   "blind",
-   "blinds",
+   "dig",
+   "din",
+   "ding",
+   "doing",
+   "doting",
+   "dotting",
    "i",
    "in"
   ],
   "solution": [
-   "blinds",
-   "binds",
-   "bins",
-   "bin",
+   "dotting",
+   "doting",
+   "doing",
+   "ding",
+   "din",
    "in",
    "i"
   ]
  },
- "2027-05-28": {
-  "start": "wrests",
-  "goal": 2,
-  "band": "hard",
-  "words": [
-   "rest",
-   "rests",
-   "we",
-   "west",
-   "wet",
-   "wrest",
-   "wrests"
-  ],
-  "solution": [
-   "wrests",
-   "wrest",
-   "west",
-   "wet",
-   "we"
-  ]
- },
- "2027-05-29": {
-  "start": "flailed",
-  "goal": 3,
-  "band": "hard",
-  "words": [
-   "ailed",
-   "failed",
-   "fed",
-   "file",
-   "filed",
-   "flailed",
-   "fled",
-   "led"
-  ],
-  "solution": [
-   "flailed",
-   "failed",
-   "filed",
-   "fled",
-   "led"
-  ]
- },
- "2027-05-30": {
-  "start": "threats",
-  "goal": 1,
-  "band": "brutal",
-  "words": [
-   "a",
-   "at",
-   "eat",
-   "eats",
-   "tea",
-   "teas",
-   "teats",
-   "threat",
-   "threats",
-   "treat",
-   "treats"
-  ],
-  "solution": [
-   "threats",
-   "treats",
-   "teats",
-   "eats",
-   "eat",
-   "at",
-   "a"
-  ]
- },
- "2027-05-31": {
-  "start": "smarts",
-  "goal": 1,
-  "band": "easy",
-  "words": [
-   "a",
-   "art",
-   "arts",
-   "at",
-   "mar",
-   "mars",
-   "mart",
-   "marts",
-   "mat",
-   "mats",
-   "smart",
-   "smarts"
-  ],
-  "solution": [
-   "smarts",
-   "marts",
-   "arts",
-   "art",
-   "at",
-   "a"
-  ]
- },
- "2027-06-01": {
-  "start": "spasms",
-  "goal": 1,
-  "band": "easy",
-  "words": [
-   "a",
-   "as",
-   "pas",
-   "spa",
-   "spas",
-   "spasm",
-   "spasms"
-  ],
-  "solution": [
-   "spasms",
-   "spasm",
-   "spas",
-   "pas",
-   "as",
-   "a"
-  ]
- },
- "2027-06-02": {
-  "start": "wields",
+ "2028-03-29": {
+  "start": "goodly",
   "goal": 2,
   "band": "medium",
   "words": [
-   "we",
-   "wed",
-   "weds",
-   "weld",
-   "welds",
-   "wield",
-   "wields",
-   "wild",
-   "wilds"
+   "go",
+   "god",
+   "godly",
+   "goo",
+   "good",
+   "goodly",
+   "goody"
   ],
   "solution": [
-   "wields",
-   "welds",
-   "weds",
-   "wed",
-   "we"
+   "goodly",
+   "goody",
+   "good",
+   "god",
+   "go"
   ]
  },
- "2027-06-03": {
-  "start": "barons",
+ "2028-03-30": {
+  "start": "twinge",
   "goal": 1,
   "band": "medium",
   "words": [
-   "a",
-   "an",
-   "ban",
-   "bans",
-   "bar",
-   "barn",
-   "barns",
-   "baron",
-   "barons",
-   "bars"
+   "i",
+   "in",
+   "tin",
+   "tinge",
+   "twin",
+   "twine",
+   "twinge",
+   "win"
   ],
   "solution": [
-   "barons",
-   "barns",
-   "bans",
-   "ban",
-   "an",
-   "a"
+   "twinge",
+   "twine",
+   "twin",
+   "win",
+   "in",
+   "i"
   ]
  },
- "2027-06-04": {
-  "start": "shammed",
-  "goal": 1,
-  "band": "hard",
-  "words": [
-   "a",
-   "am",
-   "ham",
-   "hammed",
-   "same",
-   "sham",
-   "shame",
-   "shamed",
-   "shammed"
-  ],
-  "solution": [
-   "shammed",
-   "shamed",
-   "shame",
-   "sham",
-   "ham",
-   "am",
-   "a"
-  ]
- },
- "2027-06-05": {
+ "2028-03-31": {
   "start": "rudders",
   "goal": 3,
   "band": "hard",
@@ -4527,128 +11748,6 @@
    "ruder",
    "rude",
    "rue"
-  ]
- },
- "2027-06-06": {
-  "start": "sparkling",
-  "goal": 5,
-  "band": "hard",
-  "words": [
-   "paring",
-   "parking",
-   "sparing",
-   "sparking",
-   "sparkling",
-   "sprig",
-   "spring"
-  ],
-  "solution": [
-   "sparkling",
-   "sparking",
-   "sparing",
-   "spring",
-   "sprig"
-  ]
- },
- "2027-06-07": {
-  "start": "pinked",
-  "goal": 1,
-  "band": "hard",
-  "words": [
-   "i",
-   "in",
-   "inked",
-   "pie",
-   "pike",
-   "piked",
-   "pin",
-   "pine",
-   "pined",
-   "pinked"
-  ],
-  "solution": [
-   "pinked",
-   "pined",
-   "pine",
-   "pin",
-   "in",
-   "i"
-  ]
- },
- "2027-06-08": {
-  "start": "smites",
-  "goal": 1,
-  "band": "hard",
-  "words": [
-   "i",
-   "is",
-   "it",
-   "its",
-   "mite",
-   "mites",
-   "sit",
-   "site",
-   "sites",
-   "sits",
-   "smite",
-   "smites"
-  ],
-  "solution": [
-   "smites",
-   "sites",
-   "sits",
-   "its",
-   "is",
-   "i"
-  ]
- },
- "2027-06-09": {
-  "start": "bodices",
-  "goal": 3,
-  "band": "hard",
-  "words": [
-   "bode",
-   "bodes",
-   "bodice",
-   "bodices",
-   "bodies",
-   "ode",
-   "odes"
-  ],
-  "solution": [
-   "bodices",
-   "bodies",
-   "bodes",
-   "odes",
-   "ode"
-  ]
- },
- "2027-06-10": {
-  "start": "blends",
-  "goal": 2,
-  "band": "hard",
-  "words": [
-   "be",
-   "bed",
-   "beds",
-   "bend",
-   "bends",
-   "bled",
-   "blend",
-   "blends",
-   "end",
-   "ends",
-   "led",
-   "lend",
-   "lends",
-   "lens"
-  ],
-  "solution": [
-   "blends",
-   "bends",
-   "beds",
-   "bed",
-   "be"
   ]
  }
 }
