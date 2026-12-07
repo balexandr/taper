@@ -1,6 +1,6 @@
 # Taper: Design Doc
 
-**Status**: built 2026-12-07, not shipped yet. Puzzle #1 = 2026-12-08.
+**Status**: shipped 2026-12-07. Puzzle #1 = 2026-12-08 (user chose to open the day after launch).
 
 ## How we got here (2026-12-07)
 
