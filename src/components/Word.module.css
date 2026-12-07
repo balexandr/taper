@@ -1,0 +1,105 @@
+/* The word: a row of cream tiles that fits up to 9 letters on a phone. */
+.word {
+  --gap: 6px;
+  --size: min(52px, calc((min(100vw, 480px) - 32px - (var(--n) - 1) * var(--gap)) / var(--n)));
+  display: flex;
+  justify-content: center;
+  gap: var(--gap);
+  padding: 8px 0;
+  min-height: calc(var(--size) * 1.3 + 16px);
+}
+
+.tile {
+  width: var(--size);
+  height: calc(var(--size) * 1.3);
+  display: grid;
+  place-items: center;
+  border-radius: calc(var(--size) * 0.22);
+  background: var(--tile);
+  color: var(--tile-ink);
+  font-family: 'Fredoka', sans-serif;
+  font-weight: 600;
+  font-size: calc(var(--size) * 0.62);
+  text-transform: uppercase;
+  line-height: 1;
+  box-shadow: inset 0 -4px 0 var(--tile-edge), var(--shadow-md);
+  transition: transform 260ms cubic-bezier(.2, .8, .2, 1), background 200ms, color 200ms, box-shadow 200ms;
+  touch-action: manipulation;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .tile:not(:disabled):hover { transform: translateY(-4px); }
+}
+
+.tile:not(:disabled):active { transform: translateY(-2px) scale(0.95); }
+.tile:disabled { cursor: default; }
+
+.hint {
+  box-shadow: inset 0 -4px 0 var(--tile-edge), 0 0 0 3px #fbbf24, 0 0 22px rgba(251, 191, 36, 0.55);
+  animation: hintPulse 1.4s ease-in-out infinite;
+}
+
+@keyframes hintPulse {
+  50% { transform: translateY(-3px); }
+}
+
+/* Tap that doesn't leave a word: a quick no-shake of that one tile. */
+.wiggle {
+  display: inline-block;
+  animation: wiggle 360ms ease;
+}
+
+.miss { background: #f6d9d0; }
+
+@keyframes wiggle {
+  20% { transform: translateX(-4px) rotate(-6deg); }
+  45% { transform: translateX(4px) rotate(6deg); }
+  70% { transform: translateX(-2px) rotate(-2deg); }
+}
+
+/* Nothing left to pluck: the word goes dusky red until you put one back. */
+.stuck .tile {
+  background: #3b2622;
+  color: #ffd4cb;
+  box-shadow: inset 0 -4px 0 #2a1916, var(--shadow-md);
+}
+
+/* Reached the goal: tiles turn green and pop, one after another. */
+.done .tile {
+  background: var(--accent);
+  color: var(--on-accent);
+  box-shadow: inset 0 -4px 0 #22a85a, 0 0 26px var(--accent-glow);
+  animation: pop 520ms cubic-bezier(.2, 1.6, .4, 1) both;
+}
+
+@keyframes pop {
+  40% { transform: scale(1.22) translateY(-6px); }
+}
+
+/* The plucked letter flies up and off. Fixed so it escapes the row. */
+.ghost {
+  position: fixed;
+  z-index: 50;
+  pointer-events: none;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: var(--tile);
+  color: var(--tile-ink);
+  font-family: 'Fredoka', sans-serif;
+  font-weight: 600;
+  font-size: 1.6rem;
+  text-transform: uppercase;
+  box-shadow: var(--shadow-lg);
+  animation: flyOff 650ms cubic-bezier(.3, .6, .4, 1) forwards;
+}
+
+@keyframes flyOff {
+  0% { transform: translateY(0) rotate(0); opacity: 1; }
+  35% { transform: translateY(-64px) rotate(-12deg); opacity: 1; }
+  100% { transform: translate(54px, -30px) rotate(38deg) scale(0.4); opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hint, .done .tile, .wiggle { animation: none; }
+}

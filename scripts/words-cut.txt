@@ -1,0 +1,8 @@
+# Real words Taper won't use: abbreviations, archaic or rare forms, jargon,
+# crude or edgy. Read by hand from scripts/review-words.txt (2026-12-07).
+chi cur hes ins mas pis pus sop gin shes
+ares buss buts butt butts coke coked gins hick hicks lade lades lath laths lathe lathes lathed pars sops spay spays spayed swig teat ting tings wees hart harts hove sine pate pates
+haler haled reals sited siting skein skeins snot snots tripos sicked piking colones ricing riced staled totted sorer sorest spriest sparest pasties unities spitted sharped chowing garbed awing acutes acutest huger parsec parsecs discuses soling soled
+harem harems abuse abuses abuser abusers
+wined
+aids
