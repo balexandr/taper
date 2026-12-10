@@ -3,6 +3,7 @@ import { IconClose, IconCheckmark, IconShare, IconStar, IconLeaderboard } from '
 import styles from './WinScreen.module.css';
 import { formatTime, msUntilNextEtMidnight } from '../utils/game';
 import { shareOrCopy } from '../utils/share';
+import PlayNext from './PlayNext';
 
 // Next puzzle drops at midnight New York time, wherever the player is.
 function getTimeToMidnight() {
@@ -120,6 +121,7 @@ export default function WinScreen({ puzzle, puzzleNumber, trail, slips, stars, h
           <IconLeaderboard size={16} /> View today's leaderboard
         </button>
 
+        <PlayNext current="taper" />
         <div className={styles.countdown}>
           <span className={styles.countdownLabel}>Next puzzle in</span>
           <span className={styles.countdownTime}>
