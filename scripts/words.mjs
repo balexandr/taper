@@ -17,9 +17,11 @@ const tier = (ts) => new Set(
 // these are hand picked.
 export const SHORT = new Set('a i am an as at be by do go he hi if in is it me my no of oh on or so to up us we'.split(' '));
 
-// Words ruled out anywhere in a puzzle. Matched as whole words or word
+// Words ruled out anywhere in a puzzle. Everyday words with a second
+// meaning (weed, beer, wine, die, dead, bust) stay in: 2026-12-22, a player
+// hit WEED blocked while WEEDS worked. Matched as whole words or word
 // starts, so CLASS, SHELL, NIGHT, SKILL and GRAPE stay in.
-const BLOCK_START = /^(sex|ass$|asses$|hell$|hells$|damn|rape$|raped$|rapes$|rapist|nazi|slut|whore|bitch|crap|piss|dick$|dicks$|cock$|cocks$|tit$|tits$|titty|fag|scrot|genital|anal$|anus|porn|kill|dead|die$|died$|dies$|murder|suicid|gun$|guns$|gunned|drug|bomb|corpse|nude|naked|breast|penis|vagin|sperm|semen|cum$|poop|turd|fart|puke|vomit|booze|drunk|beer|wine$|wines$|cigar|weed$|hooker|pimp|fetish|kink|lust$|lusts$|lusty|horny|bra$|bras$|bust$|busts$|wank|spic$|spics$|coon$|coons$|arse$|arses$|arsed$|barf|frack)/;
+const BLOCK_START = /^(sex|ass$|asses$|hell$|hells$|damn|rape$|raped$|rapes$|rapist|nazi|slut|whore|bitch|crap|piss|dick$|dicks$|cock$|cocks$|tit$|tits$|titty|fag|scrot|genital|anal$|anus|porn|kill|murder|suicid|gun$|guns$|gunned|drug|bomb|corpse|nude|naked|breast|penis|vagin|sperm|semen|cum$|poop|turd|fart|puke|vomit|booze|drunk|cigar|hooker|pimp|fetish|kink|lust$|lusts$|lusty|horny|bra$|bras$|wank|spic$|spics$|coon$|coons$|arse$|arses$|arsed$|barf|frack)/;
 const BLOCK_ANY = /(fuck|shit|cunt|nigger|whore|slut|porn|bitch|penis|vagina|dildo|faggot)/;
 const blocked = (x) => BLOCK_START.test(x) || BLOCK_ANY.test(x);
 

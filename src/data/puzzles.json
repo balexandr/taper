@@ -1197,22 +1197,30 @@
  },
  "2027-01-25": {
   "start": "drivels",
-  "goal": 4,
+  "goal": 1,
   "band": "easy",
   "words": [
+   "die",
+   "dies",
+   "dis",
    "dive",
    "dives",
    "dries",
    "drive",
    "drivel",
    "drivels",
-   "drives"
+   "drives",
+   "i",
+   "is"
   ],
   "solution": [
    "drivels",
    "drives",
    "dives",
-   "dive"
+   "dies",
+   "dis",
+   "is",
+   "i"
   ]
  },
  "2027-01-26": {
@@ -2991,7 +2999,8 @@
    "twin",
    "twine",
    "twinge",
-   "win"
+   "win",
+   "wine"
   ],
   "solution": [
    "twinge",
@@ -3274,6 +3283,8 @@
   "goal": 1,
   "band": "easy",
   "words": [
+   "die",
+   "dies",
    "din",
    "dine",
    "diner",
@@ -4628,7 +4639,9 @@
    "tweed",
    "tweedy",
    "we",
+   "wed",
    "wee",
+   "weed",
    "weedy"
   ],
   "solution": [
@@ -7788,7 +7801,8 @@
    "twine",
    "twined",
    "twinned",
-   "win"
+   "win",
+   "wine"
   ],
   "solution": [
    "twinned",
@@ -9087,6 +9101,7 @@
    "wed",
    "weds",
    "wee",
+   "weed",
    "weeds"
   ],
   "solution": [
@@ -9924,22 +9939,30 @@
  },
  "2028-01-17": {
   "start": "drivels",
-  "goal": 4,
+  "goal": 1,
   "band": "easy",
   "words": [
+   "die",
+   "dies",
+   "dis",
    "dive",
    "dives",
    "dries",
    "drive",
    "drivel",
    "drivels",
-   "drives"
+   "drives",
+   "i",
+   "is"
   ],
   "solution": [
    "drivels",
    "drives",
    "dives",
-   "dive"
+   "dies",
+   "dis",
+   "is",
+   "i"
   ]
  },
  "2028-01-18": {
@@ -11718,7 +11741,8 @@
    "twin",
    "twine",
    "twinge",
-   "win"
+   "win",
+   "wine"
   ],
   "solution": [
    "twinge",

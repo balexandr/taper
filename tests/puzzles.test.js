@@ -49,6 +49,11 @@ describe('puzzle calendar', () => {
   });
 });
 
+// Days already live when the dictionary changed keep their word list (a save
+// only loads when the list matches, so editing a live day resets everyone).
+// Each entry: words the current dictionary allows that the day doesn't have.
+const FROZEN = { '2026-12-22': ['weed'] };
+
 describe.each(entries)('%s', (date, p) => {
   it('is a well-formed puzzle', () => {
     expect(p.start).toMatch(/^[a-z]{6,10}$/);
@@ -59,7 +64,8 @@ describe.each(entries)('%s', (date, p) => {
   it('has the true shortest goal and exactly the reachable words', () => {
     const { seen, shortest } = explore(p.start);
     expect(p.goal).toBe(shortest);
-    expect([...seen].sort()).toEqual([...p.words].sort());
+    const expected = [...seen].filter((w) => !(FROZEN[date] || []).includes(w));
+    expect(expected.sort()).toEqual([...p.words].sort());
   });
 
   it('has a legal solution that reaches the goal', () => {
